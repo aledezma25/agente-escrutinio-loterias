@@ -136,7 +136,7 @@ solicitud libre ─▶ filtro (reglas + LLM) ─┬─ fuera de alcance ─▶ r
 escrutar --loteria --fecha ────────────────────────────┤
                                                        ▼
   resolver sorteo (calendario y festivos) ─▶ consultar las fuentes A y B (reintentos 15–75 min, detector de inyección)
-  ─▶ extraer (nodo C, LLM directo, salida estructurada) ─▶ validar (código) ─▶ contrastar (reglas 8.3)
+  ─▶ extraer (nodo C, LLM directo, salida estructurada) ─▶ validar (código) ─▶ contrastar (reglas en código)
         ├─ confirmado ─▶ informe ─▶ ⏸ analista ─▶ registrar y enviar a auditoría ─▶ ⏸ auditor
         │                                 └─ rechaza ─▶ escalar          ├─ aprueba ─▶ inmutable ─▶ liquidar ─▶ informe final
         │                                                                └─ rechaza ─▶ fin, sin liquidar

@@ -373,7 +373,7 @@ lecciones.forEach(([t, d], i) => {
   texto(s, t, { x: x + 1.1, y: y + 0.3, w: 4.55, h: 0.6, fontSize: 17, bold: true, color: C.text2, valign: "middle" });
   texto(s, d, { x: x + 0.3, y: y + 1.05, w: 5.3, h: 1.2, fontSize: 15 });
 });
-s.addNotes("1 minuto 30 segundos. Lección 1: el hito «congelar y grabar» (H1) quitó 30 respuestas viejas y las corridas de control dieron 0 llamadas sin grabación. Lección 2 viene del laboratorio 3A y está en la ficha inicial (sección 12.3). Lección 3: medido en la capa 5, sección 5 de la ficha.");
+s.addNotes("1 minuto 30 segundos. Lección 1: el hito «congelar y grabar» (H1) quitó 30 respuestas viejas y las corridas de control dieron 0 llamadas sin grabación. Lección 2 viene del laboratorio 3A: validar el esquema no garantiza que el dato exista en la fuente. Lección 3: medido en la capa 5, sección 5 de la ficha.");
 
 // ---------------------------------------------------------------- 12. hoja de ruta
 s = contenido("Lecciones y hoja de ruta");
