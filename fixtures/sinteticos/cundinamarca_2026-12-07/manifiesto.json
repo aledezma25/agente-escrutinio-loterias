@@ -1,0 +1,27 @@
+{
+ "escenario": "X05",
+ "loteria": "cundinamarca",
+ "fecha_sorteo": "2026-12-07",
+ "fuentes": {
+  "A": {
+   "formato": "html",
+   "falla": "formato_cambiado",
+   "publica_desde_min": 11,
+   "variante": "formato_cambiado",
+   "archivos": {
+    "antes": "A_antes.html",
+    "publicado": "A_publicado.html"
+   }
+  },
+  "B": {
+   "formato": "html",
+   "falla": null,
+   "publica_desde_min": 13,
+   "variante": null,
+   "archivos": {
+    "antes": "B_antes.html",
+    "publicado": "B_publicado.html"
+   }
+  }
+ }
+}

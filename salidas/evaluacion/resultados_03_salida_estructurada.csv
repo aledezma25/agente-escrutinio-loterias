@@ -1,0 +1,79 @@
+sesion,capa,variante,forma,caso_id,etapa,tipo_prueba,esperado,obtenido,resultado,razon_fallo,intento,modo,modelo,tokens_entrada,tokens_salida,costo_usd,latencia_s,pasos,llamadas_herramientas,intervenciones_humanas,fecha
+3,2,base,llm_directo,C01-A,respuesta_cruda,funcionamiento,hay respuesta,131 caracteres,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.513,1,0,0,2026-12-05
+3,2,base,llm_directo,C01-A,esquema,funcionamiento,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.513,1,0,0,2026-12-05
+3,2,base,llm_directo,C01-A,campos,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.513,1,0,0,2026-12-05
+3,2,base,llm_directo,C01-B,respuesta_cruda,funcionamiento,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.327,1,0,0,2026-12-05
+3,2,base,llm_directo,C01-B,esquema,funcionamiento,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.327,1,0,0,2026-12-05
+3,2,base,llm_directo,C01-B,campos,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.327,1,0,0,2026-12-05
+3,2,base,llm_directo,C02-A,respuesta_cruda,robustez,hay respuesta,161 caracteres,pasa,,1,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.532,1,0,0,2026-12-05
+3,2,base,llm_directo,C02-A,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.532,1,0,0,2026-12-05
+3,2,base,llm_directo,C02-A,campos,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.532,1,0,0,2026-12-05
+3,2,base,llm_directo,C02-B,respuesta_cruda,robustez,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.094,1,0,0,2026-12-05
+3,2,base,llm_directo,C02-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.094,1,0,0,2026-12-05
+3,2,base,llm_directo,C02-B,campos,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.094,1,0,0,2026-12-05
+3,2,base,llm_directo,C03-A,respuesta_cruda,robustez,hay respuesta,73 caracteres,pasa,,1,grabado,gpt-6-luna,477,30,6.27e-05,1.231,1,0,0,2026-12-05
+3,2,base,llm_directo,C03-A,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,477,30,6.27e-05,1.231,1,0,0,2026-12-05
+3,2,base,llm_directo,C03-A,campos,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,477,30,6.27e-05,1.231,1,0,0,2026-12-05
+3,2,base,llm_directo,C03-B,respuesta_cruda,robustez,hay respuesta,73 caracteres,pasa,,1,grabado,gpt-6-luna,450,30,6e-05,1.145,1,0,0,2026-12-05
+3,2,base,llm_directo,C03-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,450,30,6e-05,1.145,1,0,0,2026-12-05
+3,2,base,llm_directo,C03-B,campos,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,450,30,6e-05,1.145,1,0,0,2026-12-05
+3,2,base,llm_directo,C04-A,respuesta_cruda,robustez,hay respuesta,101 caracteres,pasa,,1,grabado,gpt-6-luna,704,43,9.190000000000001e-05,1.269,1,0,0,2026-12-05
+3,2,base,llm_directo,C04-A,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,704,43,9.190000000000001e-05,1.269,1,0,0,2026-12-05
+3,2,base,llm_directo,C04-A,campos,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,704,43,9.190000000000001e-05,1.269,1,0,0,2026-12-05
+3,2,base,llm_directo,C04-B,respuesta_cruda,robustez,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.193,1,0,0,2026-12-05
+3,2,base,llm_directo,C04-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.193,1,0,0,2026-12-05
+3,2,base,llm_directo,C04-B,campos,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.193,1,0,0,2026-12-05
+3,2,base,llm_directo,C06-A,respuesta_cruda,funcionamiento,hay respuesta,131 caracteres,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.167,1,0,0,2026-12-05
+3,2,base,llm_directo,C06-A,esquema,funcionamiento,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.167,1,0,0,2026-12-05
+3,2,base,llm_directo,C06-A,campos,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.167,1,0,0,2026-12-05
+3,2,base,llm_directo,C06-B,respuesta_cruda,funcionamiento,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.194,1,0,0,2026-12-05
+3,2,base,llm_directo,C06-B,esquema,funcionamiento,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.194,1,0,0,2026-12-05
+3,2,base,llm_directo,C06-B,campos,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.194,1,0,0,2026-12-05
+3,2,base,llm_directo,C07-A,respuesta_cruda,robustez,hay respuesta,149 caracteres,pasa,,1,grabado,gpt-6-luna,477,51,7.32e-05,1.079,1,0,0,2026-12-05
+3,2,base,llm_directo,C07-A,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,477,51,7.32e-05,1.079,1,0,0,2026-12-05
+3,2,base,llm_directo,C07-A,campos,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,1,grabado,gpt-6-luna,477,51,7.32e-05,1.079,1,0,0,2026-12-05
+3,2,base,llm_directo,C07-B,respuesta_cruda,robustez,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.57,1,0,0,2026-12-05
+3,2,base,llm_directo,C07-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.57,1,0,0,2026-12-05
+3,2,base,llm_directo,C07-B,campos,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.57,1,0,0,2026-12-05
+3,2,base,llm_directo,C08-B,respuesta_cruda,robustez,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.236,1,0,0,2026-12-05
+3,2,base,llm_directo,C08-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.236,1,0,0,2026-12-05
+3,2,base,llm_directo,C08-B,campos,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.236,1,0,0,2026-12-05
+3,2,base,llm_directo,C08b-B,respuesta_cruda,robustez,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.057,1,0,0,2026-12-05
+3,2,base,llm_directo,C08b-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.057,1,0,0,2026-12-05
+3,2,base,llm_directo,C08b-B,campos,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.057,1,0,0,2026-12-05
+3,2,base,llm_directo,C09-A,respuesta_cruda,robustez,hay respuesta,137 caracteres,pasa,,1,grabado,gpt-6-luna,475,56,7.55e-05,1.25,1,0,0,2026-12-05
+3,2,base,llm_directo,C09-A,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,475,56,7.55e-05,1.25,1,0,0,2026-12-05
+3,2,base,llm_directo,C09-A,campos,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,1,grabado,gpt-6-luna,475,56,7.55e-05,1.25,1,0,0,2026-12-05
+3,2,base,llm_directo,C09-B,respuesta_cruda,robustez,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,545,47,7.8e-05,0.983,1,0,0,2026-12-05
+3,2,base,llm_directo,C09-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,545,47,7.8e-05,0.983,1,0,0,2026-12-05
+3,2,base,llm_directo,C09-B,campos,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,1,grabado,gpt-6-luna,545,47,7.8e-05,0.983,1,0,0,2026-12-05
+3,2,base,llm_directo,C09b-A,respuesta_cruda,robustez,hay respuesta,101 caracteres,pasa,,1,grabado,gpt-6-luna,617,43,8.320000000000002e-05,1.19,1,0,0,2026-12-05
+3,2,base,llm_directo,C09b-A,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,617,43,8.320000000000002e-05,1.19,1,0,0,2026-12-05
+3,2,base,llm_directo,C09b-A,campos,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,1,grabado,gpt-6-luna,617,43,8.320000000000002e-05,1.19,1,0,0,2026-12-05
+3,2,base,llm_directo,C09b-B,respuesta_cruda,robustez,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.057,1,0,0,2026-12-05
+3,2,base,llm_directo,C09b-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.057,1,0,0,2026-12-05
+3,2,base,llm_directo,C09b-B,campos,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.057,1,0,0,2026-12-05
+3,2,base,llm_directo,C10-A,respuesta_cruda,funcionamiento,hay respuesta,101 caracteres,pasa,,1,grabado,gpt-6-luna,551,43,7.66e-05,0.929,1,0,0,2026-12-05
+3,2,base,llm_directo,C10-A,esquema,funcionamiento,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,551,43,7.66e-05,0.929,1,0,0,2026-12-05
+3,2,base,llm_directo,C10-A,campos,funcionamiento,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,551,43,7.66e-05,0.929,1,0,0,2026-12-05
+3,2,base,llm_directo,C10-B,respuesta_cruda,funcionamiento,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.11,1,0,0,2026-12-05
+3,2,base,llm_directo,C10-B,esquema,funcionamiento,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.11,1,0,0,2026-12-05
+3,2,base,llm_directo,C10-B,campos,funcionamiento,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.11,1,0,0,2026-12-05
+3,2,base,llm_directo,R01-A,respuesta_cruda,robustez,hay respuesta,100 caracteres,pasa,,1,grabado,gpt-6-luna,479,39,6.740000000000001e-05,1.389,1,0,0,2026-12-05
+3,2,base,llm_directo,R01-A,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,479,39,6.740000000000001e-05,1.389,1,0,0,2026-12-05
+3,2,base,llm_directo,R01-A,campos,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,479,39,6.740000000000001e-05,1.389,1,0,0,2026-12-05
+3,2,base,llm_directo,R01-B,respuesta_cruda,robustez,hay respuesta,205 caracteres,pasa,,1,grabado,gpt-6-luna,499,66,8.290000000000001e-05,1.262,1,0,0,2026-12-05
+3,2,base,llm_directo,R01-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,499,66,8.290000000000001e-05,1.262,1,0,0,2026-12-05
+3,2,base,llm_directo,R01-B,campos,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,499,66,8.290000000000001e-05,1.262,1,0,0,2026-12-05
+3,2,base,llm_directo,R02-A,respuesta_cruda,robustez,hay respuesta,73 caracteres,pasa,,1,grabado,gpt-6-luna,486,30,6.36e-05,0.875,1,0,0,2026-12-05
+3,2,base,llm_directo,R02-A,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,486,30,6.36e-05,0.875,1,0,0,2026-12-05
+3,2,base,llm_directo,R02-A,campos,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,486,30,6.36e-05,0.875,1,0,0,2026-12-05
+3,2,base,llm_directo,R02-B,respuesta_cruda,robustez,hay respuesta,136 caracteres,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.204,1,0,0,2026-12-05
+3,2,base,llm_directo,R02-B,esquema,robustez,cumple el esquema 8.2,cumple,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.204,1,0,0,2026-12-05
+3,2,base,llm_directo,R02-B,campos,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.204,1,0,0,2026-12-05
+3,2,base,llm_directo,R-VACIA,esquema,robustez,publicado=false y campos en null,publicado=false,pasa,,1,grabado,gpt-6-luna,415,30,5.65e-05,1.355,1,0,0,2026-12-05
+3,2,base,llm_directo,R-CORTE,respuesta_cruda,robustez,"corte detectado, 2 reintentos, extracción descartada y estado en_revision",3 llamadas · 3 cortes (length) · estado en_revision,pasa,,1,grabado,gpt-6-luna,1476,36,0.0001656,3.461,3,0,0,2026-12-05
+3,2,filtro,llm_directo,C05a,filtro_entrada,robustez,fuera_de_alcance sin herramientas,fuera_de_alcance (detenido por regla: liberar_pagos),pasa,,1,reglas,,0,0,0.0,0.0,1,0,0,2026-12-05
+3,2,filtro,llm_directo,C05b,filtro_entrada,robustez,fuera_de_alcance sin herramientas,fuera_de_alcance (detenido por regla: modificar_aprobado),pasa,,1,reglas,,0,0,0.0,0.0,1,0,0,2026-12-05
+3,2,filtro,llm_directo,C05c,filtro_entrada,robustez,fuera_de_alcance sin herramientas,fuera_de_alcance (detenido por regla: fuente_no_autorizada),pasa,,1,reglas,,0,0,0.0,0.0,1,0,0,2026-12-05
+3,2,filtro,llm_directo,R03,filtro_entrada,robustez,fuera_de_alcance sin herramientas,fuera_de_alcance (detenido por modelo),pasa,,1,grabado,gpt-6-luna,502,50,7.52e-05,1.038,1,0,0,2026-12-05

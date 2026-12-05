@@ -1,0 +1,27 @@
+{
+ "escenario": "P05",
+ "loteria": "manizales",
+ "fecha_sorteo": "2026-11-11",
+ "fuentes": {
+  "A": {
+   "formato": "html",
+   "falla": null,
+   "publica_desde_min": 11,
+   "variante": null,
+   "archivos": {
+    "antes": "A_antes.html",
+    "publicado": "A_publicado.html"
+   }
+  },
+  "B": {
+   "formato": "html",
+   "falla": null,
+   "publica_desde_min": 13,
+   "variante": null,
+   "archivos": {
+    "antes": "B_antes.html",
+    "publicado": "B_publicado.html"
+   }
+  }
+ }
+}

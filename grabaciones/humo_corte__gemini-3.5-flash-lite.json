@@ -1,0 +1,72 @@
+{
+ "modelo": "gemini-3.5-flash-lite",
+ "laboratorio": "",
+ "fecha": "2026-12-05",
+ "parametros": {
+  "thinking_config": {
+   "thinking_level": "minimal"
+  },
+  "max_tokens": 12,
+  "timeout": 60,
+  "max_retries": 2
+ },
+ "versiones": {
+  "langchain": "1.5.0",
+  "langchain-core": "1.8.0",
+  "langgraph": "1.2.22",
+  "langchain-anthropic": "1.7.10",
+  "langchain-google-genai": "4.5.0",
+  "langchain-openai": "1.8.0",
+  "pydantic": "2.14.4"
+ },
+ "simulado": false,
+ "indice": {
+  "2a43f84c17f3c2527296": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  }
+ },
+ "respuestas": {
+  "2a43f84c17f3c2527296": [
+   {
+    "fecha": "2026-12-05T11:39:45",
+    "intento": 1,
+    "texto": "Here is the JSON requested:",
+    "llamadas": [],
+    "tokens_entrada": 288,
+    "tokens_salida": 8,
+    "tokens_razonamiento": 0,
+    "latencia_s": 2.397,
+    "stop_reason": "MAX_TOKENS",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:39:46",
+    "intento": 2,
+    "texto": "Here is the JSON requested:",
+    "llamadas": [],
+    "tokens_entrada": 288,
+    "tokens_salida": 8,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.837,
+    "stop_reason": "MAX_TOKENS",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:39:47",
+    "intento": 3,
+    "texto": "Here is the JSON requested:",
+    "llamadas": [],
+    "tokens_entrada": 288,
+    "tokens_salida": 8,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.83,
+    "stop_reason": "MAX_TOKENS",
+    "stop_details": null,
+    "error": null
+   }
+  ]
+ }
+}

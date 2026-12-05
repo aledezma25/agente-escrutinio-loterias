@@ -1,0 +1,11 @@
+# Modelos que se comparan en la capa 1 (sección 3 del prompt) y el modelo del proyecto.
+candidatos:
+  - openai:gpt-6-luna
+  - google_genai:gemini-3.5-flash-lite
+respaldo: anthropic:claude-haiku-5-5   # solo si la clave de OpenAI no sirve y el grupo lo aprueba
+# Lo fija la capa 1 (notebook 02, sección 11.1). Hasta entonces es null.
+modelo_proyecto: openai:gpt-6-luna
+variante_proyecto: base   # la fija la capa 2 (notebook 04)
+max_tokens: 512
+timeout_s: 60
+max_retries: 2

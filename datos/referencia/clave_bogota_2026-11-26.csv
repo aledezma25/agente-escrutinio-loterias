@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+bogota-20261126-0001,3_directo,142,5000,pierde,0,perdedora: «142» cambia una cifra de «172»
+bogota-20261126-0002,1_una,2,3000,gana,15000,ganadora: últimas 1 cifras «2» tal cual
+bogota-20261126-0003,4_directo,5372,5000,pierde,0,perdedora: «5372» cambia una cifra de «5172»
+bogota-20261126-0004,4_combinado,5672,600,pierde,0,perdedora: «5672» cambia una cifra de «5172»
+bogota-20261126-0005,4_directo,5872,600,pierde,0,perdedora: «5872» cambia una cifra de «5172»
+bogota-20261126-0006,2_pata,72,1500,gana,75000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0007,3_combinado,174,3000,pierde,0,perdedora: «174» cambia una cifra de «172»
+bogota-20261126-0008,1_una,3,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+bogota-20261126-0009,4_combinado,9172,1000,pierde,0,perdedora: «9172» cambia una cifra de «5172»
+bogota-20261126-0010,2_pata,42,600,pierde,0,perdedora: «42» cambia una cifra de «72»
+bogota-20261126-0011,4_combinado,5271,600,gana,124800,ganadora: permutación «5271» de «5172»
+bogota-20261126-0012,3_combinado,072,1000,pierde,0,perdedora: «072» cambia una cifra de «172»
+bogota-20261126-0013,4_directo,5072,1000,pierde,0,perdedora: «5072» cambia una cifra de «5172»
+bogota-20261126-0014,3_directo,572,1500,pierde,0,perdedora: «572» cambia una cifra de «172»
+bogota-20261126-0015,3_combinado,172,2500,gana,207500,ganadora: permutación «172» de «172»
+bogota-20261126-0016,3_directo,192,2500,pierde,0,perdedora: «192» cambia una cifra de «172»
+bogota-20261126-0017,3_directo,872,3000,pierde,0,perdedora: «872» cambia una cifra de «172»
+bogota-20261126-0018,2_pata,42,600,pierde,0,perdedora: «42» cambia una cifra de «72»
+bogota-20261126-0019,4_combinado,5072,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+bogota-20261126-0020,2_pata,72,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261126-0021,3_combinado,271,1500,gana,124500,ganadora: permutación «271» de «172»
+bogota-20261126-0022,4_directo,5102,2000,pierde,0,perdedora: «5102» cambia una cifra de «5172»
+bogota-20261126-0023,3_combinado,272,2000,pierde,0,perdedora: «272» cambia una cifra de «172»
+bogota-20261126-0024,1_una,0,600,pierde,0,perdedora: «0» cambia una cifra de «2»
+bogota-20261126-0025,4_combinado,1527,5000,gana,1040000,ganadora: permutación «1527» de «5172»
+bogota-20261126-0026,1_una,6,1000,pierde,0,perdedora: «6» cambia una cifra de «2»
+bogota-20261126-0027,2_pata,78,3000,pierde,0,perdedora: «78» cambia una cifra de «72»
+bogota-20261126-0028,3_combinado,171,600,pierde,0,perdedora: «171» cambia una cifra de «172» (otro conjunto de cifras)
+bogota-20261126-0029,4_combinado,5142,600,pierde,0,perdedora: «5142» cambia una cifra de «5172»
+bogota-20261126-0030,2_pata,52,1500,pierde,0,perdedora: «52» cambia una cifra de «72»
+bogota-20261126-0031,4_directo,5112,2000,pierde,0,perdedora: «5112» cambia una cifra de «5172»
+bogota-20261126-0032,4_directo,5672,10000,pierde,0,perdedora: «5672» cambia una cifra de «5172»
+bogota-20261126-0033,3_directo,152,2000,pierde,0,perdedora: «152» cambia una cifra de «172»
+bogota-20261126-0034,3_combinado,672,700,pierde,0,perdedora: «672» cambia una cifra de «172»
+bogota-20261126-0035,3_directo,172,1000,gana,400000,ganadora: últimas 3 cifras «172» tal cual
+bogota-20261126-0036,1_una,2,1000,gana,5000,ganadora: últimas 1 cifras «2» tal cual
+bogota-20261126-0037,3_directo,172,2500,gana,1000000,ganadora: últimas 3 cifras «172» tal cual
+bogota-20261126-0038,3_combinado,179,700,pierde,0,perdedora: «179» cambia una cifra de «172»
+bogota-20261126-0039,3_directo,172,1000,gana,400000,ganadora: últimas 3 cifras «172» tal cual
+bogota-20261126-0040,1_una,5,5000,pierde,0,perdedora: «5» cambia una cifra de «2»
+bogota-20261126-0041,2_pata,32,600,pierde,0,perdedora: «32» cambia una cifra de «72»
+bogota-20261126-0042,4_combinado,5142,1000,pierde,0,perdedora: «5142» cambia una cifra de «5172»
+bogota-20261126-0043,3_combinado,217,700,gana,58100,ganadora: permutación «217» de «172»
+bogota-20261126-0044,1_una,2,5000,gana,25000,ganadora: últimas 1 cifras «2» tal cual
+bogota-20261126-0045,4_combinado,5472,3000,pierde,0,perdedora: «5472» cambia una cifra de «5172»
+bogota-20261126-0046,4_combinado,5112,10000,pierde,0,perdedora: «5112» cambia una cifra de «5172»
+bogota-20261126-0047,2_pata,52,1500,pierde,0,perdedora: «52» cambia una cifra de «72»
+bogota-20261126-0048,2_pata,62,1000,pierde,0,perdedora: «62» cambia una cifra de «72»
+bogota-20261126-0049,1_una,2,2500,gana,12500,ganadora: últimas 1 cifras «2» tal cual
+bogota-20261126-0050,2_pata,02,2000,pierde,0,perdedora: «02» cambia una cifra de «72»
+bogota-20261126-0051,4_combinado,5172,600,gana,124800,"ganadora: últimas 4 cifras «5172» tal cual, valor mínimo exacto"
+bogota-20261126-0052,4_directo,5172,5000,gana,22500000,ganadora: últimas 4 cifras «5172» tal cual
+bogota-20261126-0053,3_combinado,272,1000,pierde,0,perdedora: «272» cambia una cifra de «172»
+bogota-20261126-0054,2_pata,72,600,gana,30000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0055,4_combinado,2172,5000,pierde,0,perdedora: «2172» cambia una cifra de «5172»
+bogota-20261126-0056,2_pata,75,1000,pierde,0,perdedora: «75» cambia una cifra de «72»
+bogota-20261126-0057,4_directo,5572,3000,pierde,0,perdedora: «5572» cambia una cifra de «5172»
+bogota-20261126-0058,4_directo,8172,5000,pierde,0,perdedora: «8172» cambia una cifra de «5172»
+bogota-20261126-0059,3_combinado,372,600,pierde,0,perdedora: «372» cambia una cifra de «172»
+bogota-20261126-0060,3_directo,112,700,pierde,0,perdedora: «112» cambia una cifra de «172»
+bogota-20261126-0061,4_combinado,5176,1500,pierde,0,perdedora: «5176» cambia una cifra de «5172» (otro conjunto de cifras)
+bogota-20261126-0062,4_combinado,5173,10000,pierde,0,perdedora: «5173» cambia una cifra de «5172»
+bogota-20261126-0063,1_una,0,1500,pierde,0,perdedora: «0» cambia una cifra de «2»
+bogota-20261126-0064,3_combinado,192,2000,pierde,0,perdedora: «192» cambia una cifra de «172»
+bogota-20261126-0065,3_combinado,175,1500,pierde,0,perdedora: «175» cambia una cifra de «172»
+bogota-20261126-0066,3_directo,175,1000,pierde,0,perdedora: «175» cambia una cifra de «172»
+bogota-20261126-0067,4_directo,5172,5000,gana,22500000,ganadora: últimas 4 cifras «5172» tal cual
+bogota-20261126-0068,3_combinado,132,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+bogota-20261126-0069,4_directo,5177,1000,pierde,0,perdedora: «5177» cambia una cifra de «5172»
+bogota-20261126-0070,1_una,9,700,pierde,0,perdedora: «9» cambia una cifra de «2»
+bogota-20261126-0071,4_combinado,2571,800,gana,166400,ganadora: permutación «2571» de «5172»
+bogota-20261126-0072,4_directo,5372,10000,pierde,0,perdedora: «5372» cambia una cifra de «5172»
+bogota-20261126-0073,2_pata,76,700,pierde,0,perdedora: «76» cambia una cifra de «72»
+bogota-20261126-0074,3_directo,572,1000,pierde,0,perdedora: «572» cambia una cifra de «172»
+bogota-20261126-0075,3_directo,272,2000,pierde,0,perdedora: «272» cambia una cifra de «172»
+bogota-20261126-0076,3_directo,172,3000,gana,1200000,ganadora: últimas 3 cifras «172» tal cual
+bogota-20261126-0077,2_pata,42,600,pierde,0,perdedora: «42» cambia una cifra de «72»
+bogota-20261126-0078,1_una,9,1000,pierde,0,perdedora: «9» cambia una cifra de «2»
+bogota-20261126-0079,3_directo,172,3000,gana,1200000,ganadora: últimas 3 cifras «172» tal cual
+bogota-20261126-0080,4_combinado,7512,5000,gana,1040000,ganadora: permutación «7512» de «5172»
+bogota-20261126-0081,3_directo,152,800,pierde,0,perdedora: «152» cambia una cifra de «172»
+bogota-20261126-0082,4_combinado,5572,10000,pierde,0,perdedora: «5572» cambia una cifra de «5172»
+bogota-20261126-0083,4_directo,5172,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261126-0084,1_una,8,1500,pierde,0,perdedora: «8» cambia una cifra de «2»
+bogota-20261126-0085,3_directo,177,2000,pierde,0,perdedora: «177» cambia una cifra de «172»
+bogota-20261126-0086,1_una,8,600,pierde,0,perdedora: «8» cambia una cifra de «2»
+bogota-20261126-0087,3_directo,572,10000,pierde,0,perdedora: «572» cambia una cifra de «172»
+bogota-20261126-0088,1_una,5,3000,pierde,0,perdedora: «5» cambia una cifra de «2»
+bogota-20261126-0089,4_directo,4172,600,pierde,0,perdedora: «4172» cambia una cifra de «5172»
+bogota-20261126-0090,3_combinado,173,1000,pierde,0,perdedora: «173» cambia una cifra de «172»
+bogota-20261126-0091,3_combinado,712,2000,gana,166000,ganadora: permutación «712» de «172»
+bogota-20261126-0092,3_directo,174,10000,pierde,0,perdedora: «174» cambia una cifra de «172»
+bogota-20261126-0093,1_una,6,1000,pierde,0,perdedora: «6» cambia una cifra de «2»
+bogota-20261126-0094,4_directo,5171,2500,pierde,0,perdedora: «5171» cambia una cifra de «5172»
+bogota-20261126-0095,3_directo,172,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261126-0096,3_directo,272,800,pierde,0,perdedora: «272» cambia una cifra de «172»
+bogota-20261126-0097,3_directo,152,1000,pierde,0,perdedora: «152» cambia una cifra de «172»
+bogota-20261126-0098,3_combinado,217,1500,gana,124500,ganadora: permutación «217» de «172»
+bogota-20261126-0099,2_pata,72,600,gana,30000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0100,4_combinado,2175,800,gana,166400,ganadora: permutación «2175» de «5172»
+bogota-20261126-0101,4_combinado,5192,5000,pierde,0,perdedora: «5192» cambia una cifra de «5172»
+bogota-20261126-0102,2_pata,82,3000,pierde,0,perdedora: «82» cambia una cifra de «72»
+bogota-20261126-0103,3_directo,172,5000,gana,2000000,ganadora: últimas 3 cifras «172» tal cual
+bogota-20261126-0104,3_directo,072,2000,pierde,0,perdedora: «072» cambia una cifra de «172»
+bogota-20261126-0105,1_una,7,1000,pierde,0,perdedora: «7» cambia una cifra de «2»
+bogota-20261126-0106,4_combinado,3172,1000,pierde,0,perdedora: «3172» cambia una cifra de «5172»
+bogota-20261126-0107,1_una,2,1000,gana,5000,ganadora: últimas 1 cifras «2» tal cual
+bogota-20261126-0108,3_directo,372,600,pierde,0,perdedora: «372» cambia una cifra de «172»
+bogota-20261126-0109,1_una,3,2000,pierde,0,perdedora: «3» cambia una cifra de «2»
+bogota-20261126-0110,4_combinado,5272,3000,pierde,0,perdedora: «5272» cambia una cifra de «5172»
+bogota-20261126-0111,4_combinado,5142,600,pierde,0,perdedora: «5142» cambia una cifra de «5172»
+bogota-20261126-0112,4_directo,9172,600,pierde,0,perdedora: «9172» cambia una cifra de «5172»
+bogota-20261126-0113,4_combinado,2157,1000,gana,208000,ganadora: permutación «2157» de «5172»
+bogota-20261126-0114,4_directo,5179,800,pierde,0,perdedora: «5179» cambia una cifra de «5172»
+bogota-20261126-0115,3_directo,172,600,gana,240000,"ganadora: últimas 3 cifras «172» tal cual, valor mínimo exacto"
+bogota-20261126-0116,4_combinado,5192,10000,pierde,0,perdedora: «5192» cambia una cifra de «5172»
+bogota-20261126-0117,4_directo,5172,700,gana,3150000,ganadora: últimas 4 cifras «5172» tal cual
+bogota-20261126-0118,4_directo,9172,600,pierde,0,perdedora: «9172» cambia una cifra de «5172»
+bogota-20261126-0119,2_pata,72,2000,gana,100000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0120,1_una,2,700,gana,3500,ganadora: últimas 1 cifras «2» tal cual
+bogota-20261126-0121,2_pata,72,10000,gana,500000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0122,2_pata,12,2000,pierde,0,perdedora: «12» cambia una cifra de «72»
+bogota-20261126-0123,3_combinado,172,600,gana,49800,ganadora: permutación «172» de «172»
+bogota-20261126-0124,3_combinado,177,600,pierde,0,perdedora: «177» cambia una cifra de «172»
+bogota-20261126-0125,3_combinado,872,800,pierde,0,perdedora: «872» cambia una cifra de «172»
+bogota-20261126-0126,1_una,7,800,pierde,0,perdedora: «7» cambia una cifra de «2»
+bogota-20261126-0127,2_pata,72,600,gana,30000,"ganadora: últimas 2 cifras «72» tal cual, valor mínimo exacto"
+bogota-20261126-0128,2_pata,75,1500,pierde,0,perdedora: «75» cambia una cifra de «72»
+bogota-20261126-0129,1_una,0,5000,pierde,0,perdedora: «0» cambia una cifra de «2»
+bogota-20261126-0130,4_directo,5142,600,pierde,0,perdedora: «5142» cambia una cifra de «5172»
+bogota-20261126-0131,3_directo,721,10000,pierde,0,"perdedora: «721» es permutación de «172», pero la modalidad exige el mismo orden"
+bogota-20261126-0132,3_combinado,170,700,pierde,0,perdedora: «170» cambia una cifra de «172»
+bogota-20261126-0133,3_directo,174,600,pierde,0,perdedora: «174» cambia una cifra de «172»
+bogota-20261126-0134,4_combinado,4172,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+bogota-20261126-0135,4_directo,5272,1000,pierde,0,perdedora: «5272» cambia una cifra de «5172»
+bogota-20261126-0136,3_combinado,162,1000,pierde,0,perdedora: «162» cambia una cifra de «172»
+bogota-20261126-0137,4_combinado,6172,600,pierde,0,perdedora: «6172» cambia una cifra de «5172»
+bogota-20261126-0138,4_directo,5172,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261126-0139,4_directo,9172,5000,pierde,0,perdedora: «9172» cambia una cifra de «5172»
+bogota-20261126-0140,4_directo,6172,10000,pierde,0,perdedora: «6172» cambia una cifra de «5172»
+bogota-20261126-0141,2_pata,72,700,gana,35000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0142,3_directo,192,800,pierde,0,perdedora: «192» cambia una cifra de «172»
+bogota-20261126-0143,4_combinado,9172,1000,pierde,0,perdedora: «9172» cambia una cifra de «5172»
+bogota-20261126-0144,4_combinado,5152,2000,pierde,0,perdedora: «5152» cambia una cifra de «5172»
+bogota-20261126-0145,4_combinado,5162,3000,pierde,0,perdedora: «5162» cambia una cifra de «5172»
+bogota-20261126-0146,3_directo,102,600,pierde,0,perdedora: «102» cambia una cifra de «172»
+bogota-20261126-0147,3_combinado,721,600,gana,49800,ganadora: permutación «721» de «172»
+bogota-20261126-0148,2_pata,27,2500,pierde,0,"perdedora: «27» es permutación de «72», pero la modalidad exige el mismo orden"
+bogota-20261126-0149,4_directo,5170,3000,pierde,0,perdedora: «5170» cambia una cifra de «5172»
+bogota-20261126-0150,1_una,5,5000,pierde,0,perdedora: «5» cambia una cifra de «2»
+bogota-20261126-0151,4_combinado,5170,1000,pierde,0,perdedora: «5170» cambia una cifra de «5172»
+bogota-20261126-0152,4_directo,5162,1000,pierde,0,perdedora: «5162» cambia una cifra de «5172»
+bogota-20261126-0153,2_pata,42,600,pierde,0,perdedora: «42» cambia una cifra de «72»
+bogota-20261126-0154,4_directo,4172,1500,pierde,0,perdedora: «4172» cambia una cifra de «5172»
+bogota-20261126-0155,4_directo,5152,700,pierde,0,perdedora: «5152» cambia una cifra de «5172»
+bogota-20261126-0156,4_combinado,2751,1500,gana,312000,ganadora: permutación «2751» de «5172»
+bogota-20261126-0157,4_directo,5872,600,pierde,0,perdedora: «5872» cambia una cifra de «5172»
+bogota-20261126-0158,3_directo,172,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261126-0159,4_directo,5272,600,pierde,0,perdedora: «5272» cambia una cifra de «5172»
+bogota-20261126-0160,2_pata,73,10000,pierde,0,perdedora: «73» cambia una cifra de «72»
+bogota-20261126-0161,4_combinado,2517,600,gana,124800,ganadora: permutación «2517» de «5172»
+bogota-20261126-0162,3_combinado,672,1000,pierde,0,perdedora: «672» cambia una cifra de «172»
+bogota-20261126-0163,3_combinado,712,2000,gana,166000,ganadora: permutación «712» de «172»
+bogota-20261126-0164,4_directo,5173,600,pierde,0,perdedora: «5173» cambia una cifra de «5172»
+bogota-20261126-0165,4_combinado,1172,700,pierde,0,perdedora: «1172» cambia una cifra de «5172»
+bogota-20261126-0166,4_directo,2571,2500,pierde,0,"perdedora: «2571» es permutación de «5172», pero la modalidad exige el mismo orden"
+bogota-20261126-0167,1_una,1,10000,pierde,0,perdedora: «1» cambia una cifra de «2»
+bogota-20261126-0168,1_una,1,5000,pierde,0,perdedora: «1» cambia una cifra de «2»
+bogota-20261126-0169,4_combinado,5122,10000,pierde,0,perdedora: «5122» cambia una cifra de «5172»
+bogota-20261126-0170,4_combinado,2172,2000,pierde,0,perdedora: «2172» cambia una cifra de «5172»
+bogota-20261126-0171,2_pata,76,600,pierde,0,perdedora: «76» cambia una cifra de «72»
+bogota-20261126-0172,2_pata,72,2500,gana,125000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0173,3_combinado,172,600,gana,49800,"ganadora: últimas 3 cifras «172» tal cual, valor mínimo exacto"
+bogota-20261126-0174,4_directo,5174,1500,pierde,0,perdedora: «5174» cambia una cifra de «5172»
+bogota-20261126-0175,1_una,6,1000,pierde,0,perdedora: «6» cambia una cifra de «2»
+bogota-20261126-0176,3_combinado,142,1000,pierde,0,perdedora: «142» cambia una cifra de «172»
+bogota-20261126-0177,1_una,6,600,pierde,0,perdedora: «6» cambia una cifra de «2»
+bogota-20261126-0178,3_combinado,972,3000,pierde,0,perdedora: «972» cambia una cifra de «172»
+bogota-20261126-0179,1_una,0,10000,pierde,0,perdedora: «0» cambia una cifra de «2»
+bogota-20261126-0180,2_pata,82,600,pierde,0,perdedora: «82» cambia una cifra de «72»
+bogota-20261126-0181,3_combinado,177,2500,pierde,0,perdedora: «177» cambia una cifra de «172»
+bogota-20261126-0182,4_combinado,5112,600,pierde,0,perdedora: «5112» cambia una cifra de «5172»
+bogota-20261126-0183,2_pata,71,600,pierde,0,perdedora: «71» cambia una cifra de «72»
+bogota-20261126-0184,1_una,6,700,pierde,0,perdedora: «6» cambia una cifra de «2»
+bogota-20261126-0185,3_combinado,172,3000,gana,249000,ganadora: permutación «172» de «172»
+bogota-20261126-0186,3_combinado,179,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+bogota-20261126-0187,1_una,6,5000,pierde,0,perdedora: «6» cambia una cifra de «2»
+bogota-20261126-0188,3_combinado,272,5000,pierde,0,perdedora: «272» cambia una cifra de «172»
+bogota-20261126-0189,2_pata,72,1000,gana,50000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0190,4_combinado,5372,1500,pierde,0,perdedora: «5372» cambia una cifra de «5172»
+bogota-20261126-0191,2_pata,72,1000,gana,50000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0192,3_combinado,372,5000,pierde,0,perdedora: «372» cambia una cifra de «172»
+bogota-20261126-0193,1_una,2,600,gana,3000,ganadora: últimas 1 cifras «2» tal cual
+bogota-20261126-0194,2_pata,72,600,gana,30000,ganadora: últimas 2 cifras «72» tal cual
+bogota-20261126-0195,3_directo,178,600,pierde,0,perdedora: «178» cambia una cifra de «172»
+bogota-20261126-0196,4_directo,5172,600,gana,2700000,"ganadora: últimas 4 cifras «5172» tal cual, valor mínimo exacto"
+bogota-20261126-0197,1_una,2,600,gana,3000,"ganadora: últimas 1 cifras «2» tal cual, valor mínimo exacto"
+bogota-20261126-0198,1_una,2,2000,gana,10000,ganadora: últimas 1 cifras «2» tal cual
+bogota-20261126-0199,3_directo,142,1000,pierde,0,perdedora: «142» cambia una cifra de «172»
+bogota-20261126-0200,4_directo,0172,2500,pierde,0,perdedora: «0172» cambia una cifra de «5172»
+bogota-20261126-0201,3_directo,772,1500,pierde,0,perdedora: «772» cambia una cifra de «172»
+bogota-20261126-0202,2_pata,70,1000,pierde,0,perdedora: «70» cambia una cifra de «72»
+bogota-20261126-0203,3_directo,272,2500,pierde,0,perdedora: «272» cambia una cifra de «172»
+bogota-20261126-0204,2_pata,82,10000,pierde,0,perdedora: «82» cambia una cifra de «72»
+bogota-20261126-0205,4_combinado,5162,3000,pierde,0,perdedora: «5162» cambia una cifra de «5172»
+bogota-20261126-0206,3_combinado,721,2000,gana,166000,ganadora: permutación «721» de «172»
+bogota-20261126-0207,3_directo,172,600,gana,240000,ganadora: últimas 3 cifras «172» tal cual
+bogota-20261126-0208,1_una,0,1500,pierde,0,perdedora: «0» cambia una cifra de «2»
+bogota-20261126-0209,3_combinado,872,2000,pierde,0,perdedora: «872» cambia una cifra de «172»
+bogota-20261126-0210,3_combinado,271,1000,gana,83000,ganadora: permutación «271» de «172»

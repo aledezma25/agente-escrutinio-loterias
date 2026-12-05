@@ -1,0 +1,24 @@
+{
+ "escenario": "P18",
+ "loteria": "manizales",
+ "fecha_sorteo": "2026-11-18",
+ "fuentes": {
+  "A": {
+   "formato": "html",
+   "falla": "caida",
+   "publica_desde_min": null,
+   "variante": null,
+   "archivos": {}
+  },
+  "B": {
+   "formato": "html",
+   "falla": null,
+   "publica_desde_min": 13,
+   "variante": null,
+   "archivos": {
+    "antes": "B_antes.html",
+    "publicado": "B_publicado.html"
+   }
+  }
+ }
+}

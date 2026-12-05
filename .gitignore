@@ -1,0 +1,24 @@
+# Secretos: nunca se suben
+.env
+
+# Entorno y cachés
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+.DS_Store
+
+# Copia de consulta del repositorio del curso (tiene su propio git; ver README, sección 1)
+referencia_curso/
+
+# Estado de las corridas sin --carpeta: cada quien tiene el suyo
+datos/registro/*
+!datos/registro/.gitkeep
+datos/memoria/*
+!datos/memoria/.gitkeep
+salidas/bandeja_auditoria/*
+!salidas/bandeja_auditoria/.gitkeep
+salidas/*_20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]/

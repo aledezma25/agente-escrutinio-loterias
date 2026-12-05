@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-05",
+ "nota": "Hito H1. Cambiar una pieza obliga a volver a grabar sus llamadas y a congelar otra vez con --fijar.",
+ "piezas": {
+  "prompt.nodo_c.base": "8270dcd560d23d4c",
+  "prompt.nodo_c.definiciones": "23621b70dfb0d68a",
+  "prompt.nodo_c.ejemplos_registro": "330d103c3697fe70",
+  "prompt.nodo_c.humano": "d7f60b286f676b67",
+  "prompt.filtro": "b5acafbf6b993edb",
+  "prompt.nodo_q": "7fc44a59d9d8df36",
+  "prompt.agente": "27c985ab68eaba43",
+  "esquema.nodo_c": "dc8fde568b93bcb0",
+  "esquema.filtro": "d71315d0c9d98227",
+  "esquema.nodo_q": "bcc809481ca4da0b",
+  "herramienta.consultar_fuente_oficial_a": "2adb590222d2b96d",
+  "herramienta.consultar_fuente_oficial_b": "fa418ebfe4c78dcd",
+  "herramienta.buscar_documentos": "5723168820143cd0",
+  "herramienta.leer_memoria_incidencias": "6eb5d43cab15d449",
+  "herramienta.escalar_a_auditoria": "452d50d02fea2c68",
+  "modelo_proyecto": "openai:gpt-6-luna",
+  "variante_proyecto": "base",
+  "limite_agente": "5",
+  "largo_maximo_herramientas": "2000"
+ }
+}

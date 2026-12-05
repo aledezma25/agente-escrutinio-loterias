@@ -1,0 +1,4 @@
+Variante,% de campos correctos,Falsos publicado,Tokens (ent / sal),Costo / mil aciertos (USD),Latencia media (s),pass^3,"Falsos ""confirmado"" (extremo a extremo)"
+base,100.0,0,35373 / 3293,0.071997,1.108,1.00,0
+definiciones,100.0,0,47685 / 3088,0.087674,1.011,1.00,0
+ejemplos_registro,100.0,0,74181 / 3147,0.124883,0.912,1.00,0

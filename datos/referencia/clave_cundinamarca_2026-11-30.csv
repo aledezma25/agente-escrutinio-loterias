@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+cundinamarca-20261130-0001,4_combinado,6692,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+cundinamarca-20261130-0002,2_pata,18,600,pierde,0,perdedora: «18» cambia una cifra de «12»
+cundinamarca-20261130-0003,4_directo,2612,600,pierde,0,perdedora: «2612» cambia una cifra de «6612»
+cundinamarca-20261130-0004,3_combinado,602,2000,pierde,0,perdedora: «602» cambia una cifra de «612»
+cundinamarca-20261130-0005,1_una,5,2500,pierde,0,perdedora: «5» cambia una cifra de «2»
+cundinamarca-20261130-0006,2_pata,92,1000,pierde,0,perdedora: «92» cambia una cifra de «12»
+cundinamarca-20261130-0007,3_combinado,621,10000,gana,830000,ganadora: permutación «621» de «612»
+cundinamarca-20261130-0008,4_combinado,2166,2500,gana,520000,ganadora: permutación «2166» de «6612»
+cundinamarca-20261130-0009,2_pata,22,1000,pierde,0,perdedora: «22» cambia una cifra de «12»
+cundinamarca-20261130-0010,3_directo,612,600,gana,240000,"ganadora: últimas 3 cifras «612» tal cual, valor mínimo exacto"
+cundinamarca-20261130-0011,3_directo,312,5000,pierde,0,perdedora: «312» cambia una cifra de «612»
+cundinamarca-20261130-0012,3_directo,618,3000,pierde,0,perdedora: «618» cambia una cifra de «612»
+cundinamarca-20261130-0013,3_combinado,512,3000,pierde,0,perdedora: «512» cambia una cifra de «612»
+cundinamarca-20261130-0014,4_directo,6610,700,pierde,0,perdedora: «6610» cambia una cifra de «6612»
+cundinamarca-20261130-0015,4_directo,1612,10000,pierde,0,perdedora: «1612» cambia una cifra de «6612»
+cundinamarca-20261130-0016,3_combinado,612,600,gana,49800,ganadora: permutación «612» de «612»
+cundinamarca-20261130-0017,1_una,7,700,pierde,0,perdedora: «7» cambia una cifra de «2»
+cundinamarca-20261130-0018,4_combinado,0612,2000,pierde,0,perdedora: «0612» cambia una cifra de «6612»
+cundinamarca-20261130-0019,4_combinado,6682,1000,pierde,0,perdedora: «6682» cambia una cifra de «6612»
+cundinamarca-20261130-0020,3_directo,612,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cundinamarca-20261130-0021,3_combinado,312,10000,pierde,0,perdedora: «312» cambia una cifra de «612»
+cundinamarca-20261130-0022,4_combinado,1612,600,pierde,0,perdedora: «1612» cambia una cifra de «6612»
+cundinamarca-20261130-0023,1_una,5,700,pierde,0,perdedora: «5» cambia una cifra de «2»
+cundinamarca-20261130-0024,2_pata,17,600,pierde,0,perdedora: «17» cambia una cifra de «12»
+cundinamarca-20261130-0025,4_directo,6632,600,pierde,0,perdedora: «6632» cambia una cifra de «6612»
+cundinamarca-20261130-0026,1_una,2,700,gana,3500,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0027,4_combinado,6622,2500,pierde,0,perdedora: «6622» cambia una cifra de «6612»
+cundinamarca-20261130-0028,4_directo,6612,600,gana,2700000,ganadora: últimas 4 cifras «6612» tal cual
+cundinamarca-20261130-0029,1_una,2,1000,gana,5000,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0030,4_combinado,1266,700,gana,145600,ganadora: permutación «1266» de «6612»
+cundinamarca-20261130-0031,3_combinado,610,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+cundinamarca-20261130-0032,4_directo,6682,1500,pierde,0,perdedora: «6682» cambia una cifra de «6612»
+cundinamarca-20261130-0033,3_combinado,126,600,gana,49800,ganadora: permutación «126» de «612»
+cundinamarca-20261130-0034,2_pata,82,2000,pierde,0,perdedora: «82» cambia una cifra de «12»
+cundinamarca-20261130-0035,1_una,2,600,gana,3000,"ganadora: últimas 1 cifras «2» tal cual, valor mínimo exacto"
+cundinamarca-20261130-0036,4_directo,6612,3000,gana,13500000,ganadora: últimas 4 cifras «6612» tal cual
+cundinamarca-20261130-0037,3_directo,621,1500,pierde,0,"perdedora: «621» es permutación de «612», pero la modalidad exige el mismo orden"
+cundinamarca-20261130-0038,3_combinado,617,800,pierde,0,perdedora: «617» cambia una cifra de «612»
+cundinamarca-20261130-0039,4_directo,4612,2500,pierde,0,perdedora: «4612» cambia una cifra de «6612»
+cundinamarca-20261130-0040,2_pata,12,700,gana,35000,ganadora: últimas 2 cifras «12» tal cual
+cundinamarca-20261130-0041,2_pata,92,1000,pierde,0,perdedora: «92» cambia una cifra de «12»
+cundinamarca-20261130-0042,3_combinado,212,10000,pierde,0,perdedora: «212» cambia una cifra de «612»
+cundinamarca-20261130-0043,1_una,2,600,gana,3000,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0044,3_combinado,126,1500,gana,124500,ganadora: permutación «126» de «612»
+cundinamarca-20261130-0045,3_combinado,619,2500,pierde,0,perdedora: «619» cambia una cifra de «612»
+cundinamarca-20261130-0046,3_combinado,662,5000,pierde,0,perdedora: «662» cambia una cifra de «612»
+cundinamarca-20261130-0047,4_directo,6642,700,pierde,0,perdedora: «6642» cambia una cifra de «6612»
+cundinamarca-20261130-0048,2_pata,42,2000,pierde,0,perdedora: «42» cambia una cifra de «12»
+cundinamarca-20261130-0049,2_pata,82,10000,pierde,0,perdedora: «82» cambia una cifra de «12»
+cundinamarca-20261130-0050,3_directo,614,2000,pierde,0,perdedora: «614» cambia una cifra de «612»
+cundinamarca-20261130-0051,4_combinado,3612,600,pierde,0,perdedora: «3612» cambia una cifra de «6612»
+cundinamarca-20261130-0052,4_combinado,6652,2500,pierde,0,perdedora: «6652» cambia una cifra de «6612»
+cundinamarca-20261130-0053,4_directo,6612,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cundinamarca-20261130-0054,1_una,0,1000,pierde,0,perdedora: «0» cambia una cifra de «2»
+cundinamarca-20261130-0055,1_una,2,600,gana,3000,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0056,4_directo,7612,1000,pierde,0,perdedora: «7612» cambia una cifra de «6612»
+cundinamarca-20261130-0057,3_directo,613,800,pierde,0,perdedora: «613» cambia una cifra de «612»
+cundinamarca-20261130-0058,4_combinado,6652,10000,pierde,0,perdedora: «6652» cambia una cifra de «6612»
+cundinamarca-20261130-0059,4_directo,2612,10000,pierde,0,perdedora: «2612» cambia una cifra de «6612»
+cundinamarca-20261130-0060,3_combinado,652,1000,pierde,0,perdedora: «652» cambia una cifra de «612»
+cundinamarca-20261130-0061,3_combinado,662,800,pierde,0,perdedora: «662» cambia una cifra de «612»
+cundinamarca-20261130-0062,3_directo,812,1000,pierde,0,perdedora: «812» cambia una cifra de «612»
+cundinamarca-20261130-0063,3_directo,618,1500,pierde,0,perdedora: «618» cambia una cifra de «612»
+cundinamarca-20261130-0064,4_directo,0612,5000,pierde,0,perdedora: «0612» cambia una cifra de «6612»
+cundinamarca-20261130-0065,3_directo,682,1000,pierde,0,perdedora: «682» cambia una cifra de «612»
+cundinamarca-20261130-0066,3_directo,617,1000,pierde,0,perdedora: «617» cambia una cifra de «612»
+cundinamarca-20261130-0067,4_directo,6614,1000,pierde,0,perdedora: «6614» cambia una cifra de «6612»
+cundinamarca-20261130-0068,4_combinado,2661,1000,gana,208000,ganadora: permutación «2661» de «6612»
+cundinamarca-20261130-0069,4_combinado,1626,1000,gana,208000,ganadora: permutación «1626» de «6612»
+cundinamarca-20261130-0070,4_directo,6610,700,pierde,0,perdedora: «6610» cambia una cifra de «6612»
+cundinamarca-20261130-0071,4_combinado,6112,600,pierde,0,perdedora: «6112» cambia una cifra de «6612»
+cundinamarca-20261130-0072,3_combinado,126,5000,gana,415000,ganadora: permutación «126» de «612»
+cundinamarca-20261130-0073,4_combinado,1612,2500,pierde,0,perdedora: «1612» cambia una cifra de «6612»
+cundinamarca-20261130-0074,4_directo,6619,600,pierde,0,perdedora: «6619» cambia una cifra de «6612»
+cundinamarca-20261130-0075,4_combinado,6412,5000,pierde,0,perdedora: «6412» cambia una cifra de «6612»
+cundinamarca-20261130-0076,4_combinado,2616,600,gana,124800,ganadora: permutación «2616» de «6612»
+cundinamarca-20261130-0077,4_combinado,6632,1500,pierde,0,perdedora: «6632» cambia una cifra de «6612»
+cundinamarca-20261130-0078,1_una,7,2000,pierde,0,perdedora: «7» cambia una cifra de «2»
+cundinamarca-20261130-0079,2_pata,12,10000,gana,500000,ganadora: últimas 2 cifras «12» tal cual
+cundinamarca-20261130-0080,3_combinado,812,1500,pierde,0,perdedora: «812» cambia una cifra de «612»
+cundinamarca-20261130-0081,3_combinado,162,600,gana,49800,ganadora: permutación «162» de «612»
+cundinamarca-20261130-0082,1_una,6,600,pierde,0,perdedora: «6» cambia una cifra de «2»
+cundinamarca-20261130-0083,3_combinado,621,10000,gana,830000,ganadora: permutación «621» de «612»
+cundinamarca-20261130-0084,3_combinado,614,5000,pierde,0,perdedora: «614» cambia una cifra de «612»
+cundinamarca-20261130-0085,1_una,2,2000,gana,10000,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0086,3_combinado,619,1500,pierde,0,perdedora: «619» cambia una cifra de «612»
+cundinamarca-20261130-0087,4_directo,6212,5000,pierde,0,perdedora: «6212» cambia una cifra de «6612»
+cundinamarca-20261130-0088,3_directo,612,5000,gana,2000000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0089,3_directo,612,2500,gana,1000000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0090,2_pata,14,800,pierde,0,perdedora: «14» cambia una cifra de «12»
+cundinamarca-20261130-0091,3_directo,642,700,pierde,0,perdedora: «642» cambia una cifra de «612»
+cundinamarca-20261130-0092,4_combinado,6621,2500,gana,520000,ganadora: permutación «6621» de «6612»
+cundinamarca-20261130-0093,2_pata,16,800,pierde,0,perdedora: «16» cambia una cifra de «12»
+cundinamarca-20261130-0094,3_combinado,692,1000,pierde,0,perdedora: «692» cambia una cifra de «612»
+cundinamarca-20261130-0095,1_una,5,2000,pierde,0,perdedora: «5» cambia una cifra de «2»
+cundinamarca-20261130-0096,2_pata,12,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cundinamarca-20261130-0097,2_pata,42,700,pierde,0,perdedora: «42» cambia una cifra de «12»
+cundinamarca-20261130-0098,4_directo,6672,800,pierde,0,perdedora: «6672» cambia una cifra de «6612»
+cundinamarca-20261130-0099,4_combinado,4612,1000,pierde,0,perdedora: «4612» cambia una cifra de «6612»
+cundinamarca-20261130-0100,4_directo,6615,1000,pierde,0,perdedora: «6615» cambia una cifra de «6612»
+cundinamarca-20261130-0101,3_combinado,612,600,gana,49800,"ganadora: últimas 3 cifras «612» tal cual, valor mínimo exacto"
+cundinamarca-20261130-0102,2_pata,32,5000,pierde,0,perdedora: «32» cambia una cifra de «12»
+cundinamarca-20261130-0103,3_combinado,512,1000,pierde,0,perdedora: «512» cambia una cifra de «612»
+cundinamarca-20261130-0104,3_directo,612,600,gana,240000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0105,3_directo,612,5000,gana,2000000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0106,2_pata,18,2000,pierde,0,perdedora: «18» cambia una cifra de «12»
+cundinamarca-20261130-0107,3_combinado,602,10000,pierde,0,perdedora: «602» cambia una cifra de «612»
+cundinamarca-20261130-0108,4_directo,6617,2500,pierde,0,perdedora: «6617» cambia una cifra de «6612»
+cundinamarca-20261130-0109,3_directo,618,2500,pierde,0,perdedora: «618» cambia una cifra de «612»
+cundinamarca-20261130-0110,3_combinado,216,1500,gana,124500,ganadora: permutación «216» de «612»
+cundinamarca-20261130-0111,4_directo,6682,1500,pierde,0,perdedora: «6682» cambia una cifra de «6612»
+cundinamarca-20261130-0112,1_una,2,700,gana,3500,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0113,3_combinado,412,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+cundinamarca-20261130-0114,1_una,3,5000,pierde,0,perdedora: «3» cambia una cifra de «2»
+cundinamarca-20261130-0115,3_directo,672,700,pierde,0,perdedora: «672» cambia una cifra de «612»
+cundinamarca-20261130-0116,3_directo,612,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cundinamarca-20261130-0117,1_una,7,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+cundinamarca-20261130-0118,4_directo,6615,600,pierde,0,perdedora: «6615» cambia una cifra de «6612»
+cundinamarca-20261130-0119,1_una,8,2500,pierde,0,perdedora: «8» cambia una cifra de «2»
+cundinamarca-20261130-0120,1_una,7,3000,pierde,0,perdedora: «7» cambia una cifra de «2»
+cundinamarca-20261130-0121,2_pata,12,700,gana,35000,ganadora: últimas 2 cifras «12» tal cual
+cundinamarca-20261130-0122,1_una,2,700,gana,3500,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0123,4_combinado,6612,10000,gana,2080000,ganadora: permutación «6612» de «6612»
+cundinamarca-20261130-0124,4_combinado,6642,10000,pierde,0,perdedora: «6642» cambia una cifra de «6612»
+cundinamarca-20261130-0125,4_directo,6612,800,gana,3600000,ganadora: últimas 4 cifras «6612» tal cual
+cundinamarca-20261130-0126,4_combinado,6261,600,gana,124800,ganadora: permutación «6261» de «6612»
+cundinamarca-20261130-0127,4_directo,6617,1000,pierde,0,perdedora: «6617» cambia una cifra de «6612»
+cundinamarca-20261130-0128,2_pata,32,1000,pierde,0,perdedora: «32» cambia una cifra de «12»
+cundinamarca-20261130-0129,3_combinado,261,800,gana,66400,ganadora: permutación «261» de «612»
+cundinamarca-20261130-0130,3_directo,642,1000,pierde,0,perdedora: «642» cambia una cifra de «612»
+cundinamarca-20261130-0131,3_combinado,672,10000,pierde,0,perdedora: «672» cambia una cifra de «612»
+cundinamarca-20261130-0132,4_combinado,6212,10000,pierde,0,perdedora: «6212» cambia una cifra de «6612»
+cundinamarca-20261130-0133,3_directo,612,1500,gana,600000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0134,4_combinado,6613,700,pierde,0,perdedora: «6613» cambia una cifra de «6612»
+cundinamarca-20261130-0135,2_pata,42,2500,pierde,0,perdedora: «42» cambia una cifra de «12»
+cundinamarca-20261130-0136,4_directo,6621,5000,pierde,0,"perdedora: «6621» es permutación de «6612», pero la modalidad exige el mismo orden"
+cundinamarca-20261130-0137,4_combinado,6602,1000,pierde,0,perdedora: «6602» cambia una cifra de «6612»
+cundinamarca-20261130-0138,2_pata,92,1000,pierde,0,perdedora: «92» cambia una cifra de «12»
+cundinamarca-20261130-0139,2_pata,11,2000,pierde,0,perdedora: «11» cambia una cifra de «12»
+cundinamarca-20261130-0140,3_directo,012,600,pierde,0,perdedora: «012» cambia una cifra de «612»
+cundinamarca-20261130-0141,1_una,7,600,pierde,0,perdedora: «7» cambia una cifra de «2»
+cundinamarca-20261130-0142,3_combinado,162,800,gana,66400,ganadora: permutación «162» de «612»
+cundinamarca-20261130-0143,4_combinado,6619,800,pierde,0,perdedora: «6619» cambia una cifra de «6612» (otro conjunto de cifras)
+cundinamarca-20261130-0144,2_pata,12,5000,gana,250000,ganadora: últimas 2 cifras «12» tal cual
+cundinamarca-20261130-0145,2_pata,14,1000,pierde,0,perdedora: «14» cambia una cifra de «12»
+cundinamarca-20261130-0146,1_una,3,1000,pierde,0,perdedora: «3» cambia una cifra de «2»
+cundinamarca-20261130-0147,1_una,7,800,pierde,0,perdedora: «7» cambia una cifra de «2»
+cundinamarca-20261130-0148,3_directo,112,1000,pierde,0,perdedora: «112» cambia una cifra de «612»
+cundinamarca-20261130-0149,4_combinado,2616,2000,gana,416000,ganadora: permutación «2616» de «6612»
+cundinamarca-20261130-0150,3_directo,619,3000,pierde,0,perdedora: «619» cambia una cifra de «612»
+cundinamarca-20261130-0151,2_pata,11,2500,pierde,0,perdedora: «11» cambia una cifra de «12»
+cundinamarca-20261130-0152,3_combinado,616,600,pierde,0,perdedora: «616» cambia una cifra de «612»
+cundinamarca-20261130-0153,4_directo,6612,800,gana,3600000,ganadora: últimas 4 cifras «6612» tal cual
+cundinamarca-20261130-0154,4_directo,6602,5000,pierde,0,perdedora: «6602» cambia una cifra de «6612»
+cundinamarca-20261130-0155,3_directo,912,2000,pierde,0,perdedora: «912» cambia una cifra de «612»
+cundinamarca-20261130-0156,1_una,2,2500,gana,12500,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0157,4_combinado,6612,600,gana,124800,"ganadora: últimas 4 cifras «6612» tal cual, valor mínimo exacto"
+cundinamarca-20261130-0158,3_directo,682,1500,pierde,0,perdedora: «682» cambia una cifra de «612»
+cundinamarca-20261130-0159,2_pata,12,600,gana,30000,ganadora: últimas 2 cifras «12» tal cual
+cundinamarca-20261130-0160,2_pata,13,5000,pierde,0,perdedora: «13» cambia una cifra de «12»
+cundinamarca-20261130-0161,3_directo,612,5000,gana,2000000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0162,4_combinado,6617,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+cundinamarca-20261130-0163,2_pata,14,5000,pierde,0,perdedora: «14» cambia una cifra de «12»
+cundinamarca-20261130-0164,3_combinado,622,2500,pierde,0,perdedora: «622» cambia una cifra de «612»
+cundinamarca-20261130-0165,2_pata,10,700,pierde,0,perdedora: «10» cambia una cifra de «12»
+cundinamarca-20261130-0166,4_combinado,6012,600,pierde,0,perdedora: «6012» cambia una cifra de «6612»
+cundinamarca-20261130-0167,2_pata,02,600,pierde,0,perdedora: «02» cambia una cifra de «12»
+cundinamarca-20261130-0168,2_pata,12,2000,gana,100000,ganadora: últimas 2 cifras «12» tal cual
+cundinamarca-20261130-0169,4_combinado,6616,3000,pierde,0,perdedora: «6616» cambia una cifra de «6612»
+cundinamarca-20261130-0170,3_directo,612,700,gana,280000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0171,4_combinado,6614,1000,pierde,0,perdedora: «6614» cambia una cifra de «6612»
+cundinamarca-20261130-0172,4_directo,7612,10000,pierde,0,perdedora: «7612» cambia una cifra de «6612»
+cundinamarca-20261130-0173,4_combinado,2612,800,pierde,0,perdedora: «2612» cambia una cifra de «6612»
+cundinamarca-20261130-0174,1_una,0,600,pierde,0,perdedora: «0» cambia una cifra de «2»
+cundinamarca-20261130-0175,4_directo,6512,2000,pierde,0,perdedora: «6512» cambia una cifra de «6612»
+cundinamarca-20261130-0176,1_una,8,600,pierde,0,perdedora: «8» cambia una cifra de «2»
+cundinamarca-20261130-0177,4_combinado,5612,1000,pierde,0,perdedora: «5612» cambia una cifra de «6612»
+cundinamarca-20261130-0178,1_una,9,2000,pierde,0,perdedora: «9» cambia una cifra de «2»
+cundinamarca-20261130-0179,4_directo,6612,600,gana,2700000,"ganadora: últimas 4 cifras «6612» tal cual, valor mínimo exacto"
+cundinamarca-20261130-0180,1_una,4,5000,pierde,0,perdedora: «4» cambia una cifra de «2»
+cundinamarca-20261130-0181,4_directo,2612,700,pierde,0,perdedora: «2612» cambia una cifra de «6612»
+cundinamarca-20261130-0182,3_combinado,612,600,gana,49800,ganadora: permutación «612» de «612»
+cundinamarca-20261130-0183,1_una,7,5000,pierde,0,perdedora: «7» cambia una cifra de «2»
+cundinamarca-20261130-0184,3_directo,612,2500,gana,1000000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0185,3_combinado,512,2000,pierde,0,perdedora: «512» cambia una cifra de «612»
+cundinamarca-20261130-0186,4_combinado,1626,1000,gana,208000,ganadora: permutación «1626» de «6612»
+cundinamarca-20261130-0187,3_combinado,619,1500,pierde,0,perdedora: «619» cambia una cifra de «612»
+cundinamarca-20261130-0188,3_combinado,652,2500,pierde,0,perdedora: «652» cambia una cifra de «612» (otro conjunto de cifras)
+cundinamarca-20261130-0189,4_combinado,6611,800,pierde,0,perdedora: «6611» cambia una cifra de «6612»
+cundinamarca-20261130-0190,3_directo,642,5000,pierde,0,perdedora: «642» cambia una cifra de «612»
+cundinamarca-20261130-0191,2_pata,21,10000,pierde,0,"perdedora: «21» es permutación de «12», pero la modalidad exige el mismo orden"
+cundinamarca-20261130-0192,1_una,6,5000,pierde,0,perdedora: «6» cambia una cifra de «2»
+cundinamarca-20261130-0193,3_directo,612,2500,gana,1000000,ganadora: últimas 3 cifras «612» tal cual
+cundinamarca-20261130-0194,3_directo,412,2000,pierde,0,perdedora: «412» cambia una cifra de «612»
+cundinamarca-20261130-0195,1_una,5,3000,pierde,0,perdedora: «5» cambia una cifra de «2»
+cundinamarca-20261130-0196,3_combinado,662,3000,pierde,0,perdedora: «662» cambia una cifra de «612»
+cundinamarca-20261130-0197,4_directo,6312,3000,pierde,0,perdedora: «6312» cambia una cifra de «6612»
+cundinamarca-20261130-0198,2_pata,14,700,pierde,0,perdedora: «14» cambia una cifra de «12»
+cundinamarca-20261130-0199,3_directo,212,600,pierde,0,perdedora: «212» cambia una cifra de «612»
+cundinamarca-20261130-0200,2_pata,12,600,gana,30000,"ganadora: últimas 2 cifras «12» tal cual, valor mínimo exacto"
+cundinamarca-20261130-0201,4_directo,6612,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cundinamarca-20261130-0202,4_combinado,6312,1000,pierde,0,perdedora: «6312» cambia una cifra de «6612»
+cundinamarca-20261130-0203,1_una,2,600,gana,3000,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0204,4_directo,6618,1000,pierde,0,perdedora: «6618» cambia una cifra de «6612»
+cundinamarca-20261130-0205,1_una,2,600,gana,3000,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0206,1_una,2,3000,gana,15000,ganadora: últimas 1 cifras «2» tal cual
+cundinamarca-20261130-0207,2_pata,11,700,pierde,0,perdedora: «11» cambia una cifra de «12»
+cundinamarca-20261130-0208,3_directo,112,600,pierde,0,perdedora: «112» cambia una cifra de «612»
+cundinamarca-20261130-0209,3_directo,312,5000,pierde,0,perdedora: «312» cambia una cifra de «612»
+cundinamarca-20261130-0210,4_directo,6618,1500,pierde,0,perdedora: «6618» cambia una cifra de «6612»

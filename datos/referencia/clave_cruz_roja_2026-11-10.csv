@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+cruz_roja-20261110-0001,2_pata,86,3000,pierde,0,perdedora: «86» cambia una cifra de «16»
+cruz_roja-20261110-0002,2_pata,06,5000,pierde,0,perdedora: «06» cambia una cifra de «16»
+cruz_roja-20261110-0003,3_directo,616,2500,pierde,0,perdedora: «616» cambia una cifra de «816»
+cruz_roja-20261110-0004,4_combinado,3016,10000,pierde,0,perdedora: «3016» cambia una cifra de «3816»
+cruz_roja-20261110-0005,3_directo,016,800,pierde,0,perdedora: «016» cambia una cifra de «816»
+cruz_roja-20261110-0006,2_pata,18,600,pierde,0,perdedora: «18» cambia una cifra de «16»
+cruz_roja-20261110-0007,2_pata,16,1500,gana,75000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0008,1_una,3,600,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261110-0009,4_combinado,9816,700,pierde,0,perdedora: «9816» cambia una cifra de «3816» (otro conjunto de cifras)
+cruz_roja-20261110-0010,3_directo,816,1500,gana,600000,ganadora: últimas 3 cifras «816» tal cual
+cruz_roja-20261110-0011,3_directo,716,1000,pierde,0,perdedora: «716» cambia una cifra de «816»
+cruz_roja-20261110-0012,2_pata,66,600,pierde,0,perdedora: «66» cambia una cifra de «16»
+cruz_roja-20261110-0013,1_una,6,600,gana,3000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0014,4_directo,3810,1000,pierde,0,perdedora: «3810» cambia una cifra de «3816»
+cruz_roja-20261110-0015,4_directo,3816,1000,gana,4500000,ganadora: últimas 4 cifras «3816» tal cual
+cruz_roja-20261110-0016,4_combinado,3811,10000,pierde,0,perdedora: «3811» cambia una cifra de «3816»
+cruz_roja-20261110-0017,4_combinado,3846,800,pierde,0,perdedora: «3846» cambia una cifra de «3816»
+cruz_roja-20261110-0018,4_directo,9816,1500,pierde,0,perdedora: «9816» cambia una cifra de «3816»
+cruz_roja-20261110-0019,3_combinado,816,5000,gana,415000,ganadora: permutación «816» de «816»
+cruz_roja-20261110-0020,3_directo,816,800,gana,320000,ganadora: últimas 3 cifras «816» tal cual
+cruz_roja-20261110-0021,4_combinado,1816,600,pierde,0,perdedora: «1816» cambia una cifra de «3816»
+cruz_roja-20261110-0022,4_combinado,3016,5000,pierde,0,perdedora: «3016» cambia una cifra de «3816»
+cruz_roja-20261110-0023,1_una,9,1500,pierde,0,perdedora: «9» cambia una cifra de «6»
+cruz_roja-20261110-0024,1_una,6,5000,gana,25000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0025,1_una,1,1000,pierde,0,perdedora: «1» cambia una cifra de «6»
+cruz_roja-20261110-0026,2_pata,16,1000,gana,50000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0027,2_pata,16,2500,gana,125000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0028,3_combinado,316,600,pierde,0,perdedora: «316» cambia una cifra de «816»
+cruz_roja-20261110-0029,4_combinado,3516,800,pierde,0,perdedora: «3516» cambia una cifra de «3816»
+cruz_roja-20261110-0030,2_pata,16,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261110-0031,3_combinado,812,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+cruz_roja-20261110-0032,3_directo,616,800,pierde,0,perdedora: «616» cambia una cifra de «816»
+cruz_roja-20261110-0033,4_combinado,1863,3000,gana,624000,ganadora: permutación «1863» de «3816»
+cruz_roja-20261110-0034,4_combinado,3813,1500,pierde,0,perdedora: «3813» cambia una cifra de «3816»
+cruz_roja-20261110-0035,3_directo,916,1500,pierde,0,perdedora: «916» cambia una cifra de «816»
+cruz_roja-20261110-0036,4_combinado,3116,1000,pierde,0,perdedora: «3116» cambia una cifra de «3816»
+cruz_roja-20261110-0037,4_directo,3316,800,pierde,0,perdedora: «3316» cambia una cifra de «3816»
+cruz_roja-20261110-0038,4_combinado,3886,600,pierde,0,perdedora: «3886» cambia una cifra de «3816»
+cruz_roja-20261110-0039,3_combinado,681,800,gana,66400,ganadora: permutación «681» de «816»
+cruz_roja-20261110-0040,3_combinado,815,2500,pierde,0,perdedora: «815» cambia una cifra de «816»
+cruz_roja-20261110-0041,3_combinado,216,1000,pierde,0,perdedora: «216» cambia una cifra de «816»
+cruz_roja-20261110-0042,2_pata,16,600,gana,30000,"ganadora: últimas 2 cifras «16» tal cual, valor mínimo exacto"
+cruz_roja-20261110-0043,3_directo,896,700,pierde,0,perdedora: «896» cambia una cifra de «816»
+cruz_roja-20261110-0044,4_combinado,3815,10000,pierde,0,perdedora: «3815» cambia una cifra de «3816»
+cruz_roja-20261110-0045,1_una,9,5000,pierde,0,perdedora: «9» cambia una cifra de «6»
+cruz_roja-20261110-0046,3_directo,816,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261110-0047,2_pata,18,2500,pierde,0,perdedora: «18» cambia una cifra de «16»
+cruz_roja-20261110-0048,1_una,1,1500,pierde,0,perdedora: «1» cambia una cifra de «6»
+cruz_roja-20261110-0049,3_directo,816,10000,gana,4000000,ganadora: últimas 3 cifras «816» tal cual
+cruz_roja-20261110-0050,3_combinado,876,2000,pierde,0,perdedora: «876» cambia una cifra de «816»
+cruz_roja-20261110-0051,3_combinado,861,2500,gana,207500,ganadora: permutación «861» de «816»
+cruz_roja-20261110-0052,1_una,3,1000,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261110-0053,3_directo,816,10000,gana,4000000,ganadora: últimas 3 cifras «816» tal cual
+cruz_roja-20261110-0054,4_directo,3826,2500,pierde,0,perdedora: «3826» cambia una cifra de «3816»
+cruz_roja-20261110-0055,3_directo,116,5000,pierde,0,perdedora: «116» cambia una cifra de «816»
+cruz_roja-20261110-0056,4_combinado,8816,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+cruz_roja-20261110-0057,4_combinado,3836,10000,pierde,0,perdedora: «3836» cambia una cifra de «3816»
+cruz_roja-20261110-0058,4_directo,3016,800,pierde,0,perdedora: «3016» cambia una cifra de «3816»
+cruz_roja-20261110-0059,4_directo,3916,10000,pierde,0,perdedora: «3916» cambia una cifra de «3816»
+cruz_roja-20261110-0060,3_directo,816,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261110-0061,3_combinado,814,10000,pierde,0,perdedora: «814» cambia una cifra de «816» (otro conjunto de cifras)
+cruz_roja-20261110-0062,3_combinado,886,1000,pierde,0,perdedora: «886» cambia una cifra de «816»
+cruz_roja-20261110-0063,1_una,1,10000,pierde,0,perdedora: «1» cambia una cifra de «6»
+cruz_roja-20261110-0064,4_combinado,3616,1000,pierde,0,perdedora: «3616» cambia una cifra de «3816»
+cruz_roja-20261110-0065,3_combinado,818,600,pierde,0,perdedora: «818» cambia una cifra de «816»
+cruz_roja-20261110-0066,4_directo,3816,600,gana,2700000,"ganadora: últimas 4 cifras «3816» tal cual, valor mínimo exacto"
+cruz_roja-20261110-0067,4_directo,3816,1000,gana,4500000,ganadora: últimas 4 cifras «3816» tal cual
+cruz_roja-20261110-0068,4_directo,3886,2500,pierde,0,perdedora: «3886» cambia una cifra de «3816»
+cruz_roja-20261110-0069,3_directo,812,10000,pierde,0,perdedora: «812» cambia una cifra de «816»
+cruz_roja-20261110-0070,2_pata,86,1000,pierde,0,perdedora: «86» cambia una cifra de «16»
+cruz_roja-20261110-0071,1_una,9,10000,pierde,0,perdedora: «9» cambia una cifra de «6»
+cruz_roja-20261110-0072,3_combinado,618,2500,gana,207500,ganadora: permutación «618» de «816»
+cruz_roja-20261110-0073,3_combinado,816,600,gana,49800,"ganadora: últimas 3 cifras «816» tal cual, valor mínimo exacto"
+cruz_roja-20261110-0074,4_directo,3816,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261110-0075,4_directo,3812,800,pierde,0,perdedora: «3812» cambia una cifra de «3816»
+cruz_roja-20261110-0076,3_combinado,856,3000,pierde,0,perdedora: «856» cambia una cifra de «816»
+cruz_roja-20261110-0077,3_combinado,813,10000,pierde,0,perdedora: «813» cambia una cifra de «816»
+cruz_roja-20261110-0078,4_directo,5816,1000,pierde,0,perdedora: «5816» cambia una cifra de «3816»
+cruz_roja-20261110-0079,1_una,3,3000,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261110-0080,3_directo,416,700,pierde,0,perdedora: «416» cambia una cifra de «816»
+cruz_roja-20261110-0081,1_una,6,600,gana,3000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0082,4_directo,3816,600,gana,2700000,ganadora: últimas 4 cifras «3816» tal cual
+cruz_roja-20261110-0083,3_directo,616,700,pierde,0,perdedora: «616» cambia una cifra de «816»
+cruz_roja-20261110-0084,2_pata,66,5000,pierde,0,perdedora: «66» cambia una cifra de «16»
+cruz_roja-20261110-0085,2_pata,16,10000,gana,500000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0086,3_directo,817,3000,pierde,0,perdedora: «817» cambia una cifra de «816»
+cruz_roja-20261110-0087,3_combinado,618,2500,gana,207500,ganadora: permutación «618» de «816»
+cruz_roja-20261110-0088,1_una,8,1500,pierde,0,perdedora: «8» cambia una cifra de «6»
+cruz_roja-20261110-0089,3_directo,816,2500,gana,1000000,ganadora: últimas 3 cifras «816» tal cual
+cruz_roja-20261110-0090,3_combinado,618,700,gana,58100,ganadora: permutación «618» de «816»
+cruz_roja-20261110-0091,4_combinado,1863,600,gana,124800,ganadora: permutación «1863» de «3816»
+cruz_roja-20261110-0092,2_pata,12,3000,pierde,0,perdedora: «12» cambia una cifra de «16»
+cruz_roja-20261110-0093,4_combinado,3810,3000,pierde,0,perdedora: «3810» cambia una cifra de «3816»
+cruz_roja-20261110-0094,3_directo,810,600,pierde,0,perdedora: «810» cambia una cifra de «816»
+cruz_roja-20261110-0095,3_directo,836,600,pierde,0,perdedora: «836» cambia una cifra de «816»
+cruz_roja-20261110-0096,3_combinado,816,2000,gana,166000,ganadora: permutación «816» de «816»
+cruz_roja-20261110-0097,3_directo,806,10000,pierde,0,perdedora: «806» cambia una cifra de «816»
+cruz_roja-20261110-0098,4_combinado,1816,2000,pierde,0,perdedora: «1816» cambia una cifra de «3816»
+cruz_roja-20261110-0099,3_combinado,681,600,gana,49800,ganadora: permutación «681» de «816»
+cruz_roja-20261110-0100,3_combinado,168,800,gana,66400,ganadora: permutación «168» de «816»
+cruz_roja-20261110-0101,3_directo,811,600,pierde,0,perdedora: «811» cambia una cifra de «816»
+cruz_roja-20261110-0102,3_directo,810,700,pierde,0,perdedora: «810» cambia una cifra de «816»
+cruz_roja-20261110-0103,2_pata,13,600,pierde,0,perdedora: «13» cambia una cifra de «16»
+cruz_roja-20261110-0104,3_directo,806,1000,pierde,0,perdedora: «806» cambia una cifra de «816»
+cruz_roja-20261110-0105,2_pata,46,600,pierde,0,perdedora: «46» cambia una cifra de «16»
+cruz_roja-20261110-0106,4_combinado,7816,600,pierde,0,perdedora: «7816» cambia una cifra de «3816»
+cruz_roja-20261110-0107,1_una,6,600,gana,3000,"ganadora: últimas 1 cifras «6» tal cual, valor mínimo exacto"
+cruz_roja-20261110-0108,4_directo,8816,2000,pierde,0,perdedora: «8816» cambia una cifra de «3816»
+cruz_roja-20261110-0109,4_directo,3813,800,pierde,0,perdedora: «3813» cambia una cifra de «3816»
+cruz_roja-20261110-0110,1_una,0,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+cruz_roja-20261110-0111,4_directo,3812,800,pierde,0,perdedora: «3812» cambia una cifra de «3816»
+cruz_roja-20261110-0112,1_una,1,2000,pierde,0,perdedora: «1» cambia una cifra de «6»
+cruz_roja-20261110-0113,2_pata,17,10000,pierde,0,perdedora: «17» cambia una cifra de «16»
+cruz_roja-20261110-0114,3_combinado,866,1500,pierde,0,perdedora: «866» cambia una cifra de «816»
+cruz_roja-20261110-0115,4_directo,3316,2500,pierde,0,perdedora: «3316» cambia una cifra de «3816»
+cruz_roja-20261110-0116,4_combinado,3814,5000,pierde,0,perdedora: «3814» cambia una cifra de «3816»
+cruz_roja-20261110-0117,3_combinado,810,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+cruz_roja-20261110-0118,4_directo,3816,700,gana,3150000,ganadora: últimas 4 cifras «3816» tal cual
+cruz_roja-20261110-0119,4_combinado,3216,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+cruz_roja-20261110-0120,2_pata,10,2500,pierde,0,perdedora: «10» cambia una cifra de «16»
+cruz_roja-20261110-0121,3_directo,811,3000,pierde,0,perdedora: «811» cambia una cifra de «816»
+cruz_roja-20261110-0122,3_combinado,861,600,gana,49800,ganadora: permutación «861» de «816»
+cruz_roja-20261110-0123,4_combinado,1816,700,pierde,0,perdedora: «1816» cambia una cifra de «3816»
+cruz_roja-20261110-0124,1_una,8,1000,pierde,0,perdedora: «8» cambia una cifra de «6»
+cruz_roja-20261110-0125,4_combinado,3810,1500,pierde,0,perdedora: «3810» cambia una cifra de «3816»
+cruz_roja-20261110-0126,4_directo,9816,1500,pierde,0,perdedora: «9816» cambia una cifra de «3816»
+cruz_roja-20261110-0127,4_combinado,3516,600,pierde,0,perdedora: «3516» cambia una cifra de «3816»
+cruz_roja-20261110-0128,4_directo,3016,2000,pierde,0,perdedora: «3016» cambia una cifra de «3816»
+cruz_roja-20261110-0129,1_una,3,800,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261110-0130,3_directo,816,600,gana,240000,"ganadora: últimas 3 cifras «816» tal cual, valor mínimo exacto"
+cruz_roja-20261110-0131,3_combinado,516,600,pierde,0,perdedora: «516» cambia una cifra de «816»
+cruz_roja-20261110-0132,3_combinado,861,600,gana,49800,ganadora: permutación «861» de «816»
+cruz_roja-20261110-0133,1_una,6,3000,gana,15000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0134,3_directo,016,10000,pierde,0,perdedora: «016» cambia una cifra de «816»
+cruz_roja-20261110-0135,1_una,6,1500,gana,7500,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0136,2_pata,16,1500,gana,75000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0137,2_pata,61,2500,pierde,0,"perdedora: «61» es permutación de «16», pero la modalidad exige el mismo orden"
+cruz_roja-20261110-0138,4_combinado,3116,800,pierde,0,perdedora: «3116» cambia una cifra de «3816»
+cruz_roja-20261110-0139,2_pata,15,600,pierde,0,perdedora: «15» cambia una cifra de «16»
+cruz_roja-20261110-0140,1_una,6,1000,gana,5000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0141,1_una,2,5000,pierde,0,perdedora: «2» cambia una cifra de «6»
+cruz_roja-20261110-0142,3_combinado,846,1000,pierde,0,perdedora: «846» cambia una cifra de «816»
+cruz_roja-20261110-0143,1_una,0,1000,pierde,0,perdedora: «0» cambia una cifra de «6»
+cruz_roja-20261110-0144,4_combinado,3813,5000,pierde,0,perdedora: «3813» cambia una cifra de «3816»
+cruz_roja-20261110-0145,3_directo,168,1000,pierde,0,"perdedora: «168» es permutación de «816», pero la modalidad exige el mismo orden"
+cruz_roja-20261110-0146,3_directo,216,3000,pierde,0,perdedora: «216» cambia una cifra de «816»
+cruz_roja-20261110-0147,4_directo,4816,1500,pierde,0,perdedora: «4816» cambia una cifra de «3816»
+cruz_roja-20261110-0148,4_combinado,3916,3000,pierde,0,perdedora: «3916» cambia una cifra de «3816»
+cruz_roja-20261110-0149,4_directo,3816,2500,gana,11250000,ganadora: últimas 4 cifras «3816» tal cual
+cruz_roja-20261110-0150,3_directo,816,600,gana,240000,ganadora: últimas 3 cifras «816» tal cual
+cruz_roja-20261110-0151,4_directo,7816,2000,pierde,0,perdedora: «7816» cambia una cifra de «3816»
+cruz_roja-20261110-0152,1_una,6,1000,gana,5000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0153,4_directo,3816,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261110-0154,1_una,2,700,pierde,0,perdedora: «2» cambia una cifra de «6»
+cruz_roja-20261110-0155,4_directo,3716,10000,pierde,0,perdedora: «3716» cambia una cifra de «3816»
+cruz_roja-20261110-0156,2_pata,26,600,pierde,0,perdedora: «26» cambia una cifra de «16»
+cruz_roja-20261110-0157,3_directo,813,1000,pierde,0,perdedora: «813» cambia una cifra de «816»
+cruz_roja-20261110-0158,4_combinado,3681,800,gana,166400,ganadora: permutación «3681» de «3816»
+cruz_roja-20261110-0159,4_directo,4816,3000,pierde,0,perdedora: «4816» cambia una cifra de «3816»
+cruz_roja-20261110-0160,4_combinado,3817,700,pierde,0,perdedora: «3817» cambia una cifra de «3816»
+cruz_roja-20261110-0161,4_directo,6816,2500,pierde,0,perdedora: «6816» cambia una cifra de «3816»
+cruz_roja-20261110-0162,3_combinado,812,5000,pierde,0,perdedora: «812» cambia una cifra de «816»
+cruz_roja-20261110-0163,3_combinado,168,700,gana,58100,ganadora: permutación «168» de «816»
+cruz_roja-20261110-0164,1_una,6,1000,gana,5000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0165,2_pata,16,600,gana,30000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0166,4_combinado,6813,1500,gana,312000,ganadora: permutación «6813» de «3816»
+cruz_roja-20261110-0167,1_una,2,1000,pierde,0,perdedora: «2» cambia una cifra de «6»
+cruz_roja-20261110-0168,4_combinado,1836,1000,gana,208000,ganadora: permutación «1836» de «3816»
+cruz_roja-20261110-0169,2_pata,16,1000,gana,50000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0170,4_directo,3816,600,gana,2700000,ganadora: últimas 4 cifras «3816» tal cual
+cruz_roja-20261110-0171,3_combinado,861,10000,gana,830000,ganadora: permutación «861» de «816»
+cruz_roja-20261110-0172,3_combinado,618,1000,gana,83000,ganadora: permutación «618» de «816»
+cruz_roja-20261110-0173,4_combinado,1816,600,pierde,0,perdedora: «1816» cambia una cifra de «3816»
+cruz_roja-20261110-0174,2_pata,16,5000,gana,250000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0175,4_directo,3856,10000,pierde,0,perdedora: «3856» cambia una cifra de «3816»
+cruz_roja-20261110-0176,2_pata,76,5000,pierde,0,perdedora: «76» cambia una cifra de «16»
+cruz_roja-20261110-0177,3_combinado,116,1500,pierde,0,perdedora: «116» cambia una cifra de «816»
+cruz_roja-20261110-0178,3_combinado,814,600,pierde,0,perdedora: «814» cambia una cifra de «816»
+cruz_roja-20261110-0179,4_directo,6138,600,pierde,0,"perdedora: «6138» es permutación de «3816», pero la modalidad exige el mismo orden"
+cruz_roja-20261110-0180,4_combinado,4816,2000,pierde,0,perdedora: «4816» cambia una cifra de «3816»
+cruz_roja-20261110-0181,3_combinado,618,2000,gana,166000,ganadora: permutación «618» de «816»
+cruz_roja-20261110-0182,4_combinado,3806,800,pierde,0,perdedora: «3806» cambia una cifra de «3816»
+cruz_roja-20261110-0183,4_directo,9816,700,pierde,0,perdedora: «9816» cambia una cifra de «3816»
+cruz_roja-20261110-0184,2_pata,16,600,gana,30000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0185,2_pata,16,2000,gana,100000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0186,3_directo,216,1000,pierde,0,perdedora: «216» cambia una cifra de «816»
+cruz_roja-20261110-0187,1_una,8,2500,pierde,0,perdedora: «8» cambia una cifra de «6»
+cruz_roja-20261110-0188,1_una,9,600,pierde,0,perdedora: «9» cambia una cifra de «6»
+cruz_roja-20261110-0189,1_una,6,1000,gana,5000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261110-0190,3_directo,916,1500,pierde,0,perdedora: «916» cambia una cifra de «816»
+cruz_roja-20261110-0191,3_directo,817,1500,pierde,0,perdedora: «817» cambia una cifra de «816»
+cruz_roja-20261110-0192,2_pata,19,2000,pierde,0,perdedora: «19» cambia una cifra de «16»
+cruz_roja-20261110-0193,1_una,1,5000,pierde,0,perdedora: «1» cambia una cifra de «6»
+cruz_roja-20261110-0194,4_directo,3815,1500,pierde,0,perdedora: «3815» cambia una cifra de «3816»
+cruz_roja-20261110-0195,4_combinado,3826,600,pierde,0,perdedora: «3826» cambia una cifra de «3816»
+cruz_roja-20261110-0196,4_combinado,3816,600,gana,124800,"ganadora: últimas 4 cifras «3816» tal cual, valor mínimo exacto"
+cruz_roja-20261110-0197,3_combinado,817,2500,pierde,0,perdedora: «817» cambia una cifra de «816»
+cruz_roja-20261110-0198,1_una,2,2500,pierde,0,perdedora: «2» cambia una cifra de «6»
+cruz_roja-20261110-0199,2_pata,11,1000,pierde,0,perdedora: «11» cambia una cifra de «16»
+cruz_roja-20261110-0200,4_combinado,3810,700,pierde,0,perdedora: «3810» cambia una cifra de «3816»
+cruz_roja-20261110-0201,2_pata,12,1000,pierde,0,perdedora: «12» cambia una cifra de «16»
+cruz_roja-20261110-0202,3_directo,116,800,pierde,0,perdedora: «116» cambia una cifra de «816»
+cruz_roja-20261110-0203,2_pata,15,600,pierde,0,perdedora: «15» cambia una cifra de «16»
+cruz_roja-20261110-0204,3_combinado,816,3000,gana,249000,ganadora: permutación «816» de «816»
+cruz_roja-20261110-0205,4_directo,3116,3000,pierde,0,perdedora: «3116» cambia una cifra de «3816»
+cruz_roja-20261110-0206,1_una,2,600,pierde,0,perdedora: «2» cambia una cifra de «6»
+cruz_roja-20261110-0207,4_directo,3810,600,pierde,0,perdedora: «3810» cambia una cifra de «3816»
+cruz_roja-20261110-0208,2_pata,16,2000,gana,100000,ganadora: últimas 2 cifras «16» tal cual
+cruz_roja-20261110-0209,3_combinado,866,800,pierde,0,perdedora: «866» cambia una cifra de «816»
+cruz_roja-20261110-0210,2_pata,12,3000,pierde,0,perdedora: «12» cambia una cifra de «16»

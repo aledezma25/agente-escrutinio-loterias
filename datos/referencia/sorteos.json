@@ -1,0 +1,1242 @@
+{
+ "semilla": 2026,
+ "nota": "Verdad de referencia de los sorteos sintéticos. P01–P20: los 20 de punta a punta. X01–X06: escenarios extra de las capas 1, 5 y 6.",
+ "sorteos": [
+  {
+   "id": "P01",
+   "grupo": "punta_a_punta",
+   "categoria": "normal",
+   "loteria": "cundinamarca",
+   "fecha_sorteo": "2026-11-09",
+   "fecha_nominal": "2026-11-09",
+   "hora": "23:15",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://www.loteriadecundinamarca.com.co/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "4521",
+     "serie_visible": "087",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "4521",
+      "serie": "087"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-cundinamarca/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "4521",
+     "serie_visible": "087",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "4521",
+      "serie": "087"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cundinamarca",
+    "fecha_sorteo": "2026-11-09",
+    "estado": "confirmado",
+    "numero": "4521",
+    "serie": "087"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/cundinamarca_2026-11-09.csv"
+  },
+  {
+   "id": "P02",
+   "grupo": "punta_a_punta",
+   "categoria": "normal (cero a la izquierda)",
+   "loteria": "cundinamarca",
+   "fecha_sorteo": "2026-11-23",
+   "fecha_nominal": "2026-11-23",
+   "hora": "23:15",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://www.loteriadecundinamarca.com.co/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "0457",
+     "serie_visible": "112",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "0457",
+      "serie": "112"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-cundinamarca/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "0457",
+     "serie_visible": "112",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "0457",
+      "serie": "112"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cundinamarca",
+    "fecha_sorteo": "2026-11-23",
+    "estado": "confirmado",
+    "numero": "0457",
+    "serie": "112"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/cundinamarca_2026-11-23.csv"
+  },
+  {
+   "id": "P03",
+   "grupo": "punta_a_punta",
+   "categoria": "normal (PDF sencillo)",
+   "loteria": "cruz_roja",
+   "fecha_sorteo": "2026-11-10",
+   "fecha_nominal": "2026-11-10",
+   "hora": "22:55",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://lotecruz.org.co/resultados",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "3816",
+     "serie_visible": "045",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "3816",
+      "serie": "045"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-la-cruz-roja/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "3816",
+     "serie_visible": "045",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "3816",
+      "serie": "045"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cruz_roja",
+    "fecha_sorteo": "2026-11-10",
+    "estado": "confirmado",
+    "numero": "3816",
+    "serie": "045"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/cruz_roja_2026-11-10.csv"
+  },
+  {
+   "id": "P04",
+   "grupo": "punta_a_punta",
+   "categoria": "normal (PDF sencillo)",
+   "loteria": "cruz_roja",
+   "fecha_sorteo": "2026-11-24",
+   "fecha_nominal": "2026-11-24",
+   "hora": "22:55",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://lotecruz.org.co/resultados",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "7290",
+     "serie_visible": "301",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "7290",
+      "serie": "301"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-la-cruz-roja/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "7290",
+     "serie_visible": "301",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "7290",
+      "serie": "301"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cruz_roja",
+    "fecha_sorteo": "2026-11-24",
+    "estado": "confirmado",
+    "numero": "7290",
+    "serie": "301"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/cruz_roja_2026-11-24.csv"
+  },
+  {
+   "id": "P05",
+   "grupo": "punta_a_punta",
+   "categoria": "normal (cifras repetidas)",
+   "loteria": "manizales",
+   "fecha_sorteo": "2026-11-11",
+   "fecha_nominal": "2026-11-11",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademanizales.com/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "1199",
+     "serie_visible": "076",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "1199",
+      "serie": "076"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-manizales/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "1199",
+     "serie_visible": "076",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "1199",
+      "serie": "076"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "manizales",
+    "fecha_sorteo": "2026-11-11",
+    "estado": "confirmado",
+    "numero": "1199",
+    "serie": "076"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/manizales_2026-11-11.csv"
+  },
+  {
+   "id": "P06",
+   "grupo": "punta_a_punta",
+   "categoria": "normal",
+   "loteria": "manizales",
+   "fecha_sorteo": "2026-11-25",
+   "fecha_nominal": "2026-11-25",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademanizales.com/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "6034",
+     "serie_visible": "218",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "6034",
+      "serie": "218"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-manizales/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "6034",
+     "serie_visible": "218",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "6034",
+      "serie": "218"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "manizales",
+    "fecha_sorteo": "2026-11-25",
+    "estado": "confirmado",
+    "numero": "6034",
+    "serie": "218"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/manizales_2026-11-25.csv"
+  },
+  {
+   "id": "P07",
+   "grupo": "punta_a_punta",
+   "categoria": "normal (cero a la izquierda y repetidas)",
+   "loteria": "bogota",
+   "fecha_sorteo": "2026-11-12",
+   "fecha_nominal": "2026-11-12",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriadebogota.com/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "0088",
+     "serie_visible": "009",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "0088",
+      "serie": "009"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-bogota/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "0088",
+     "serie_visible": "009",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "0088",
+      "serie": "009"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "bogota",
+    "fecha_sorteo": "2026-11-12",
+    "estado": "confirmado",
+    "numero": "0088",
+    "serie": "009"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/bogota_2026-11-12.csv"
+  },
+  {
+   "id": "P08",
+   "grupo": "punta_a_punta",
+   "categoria": "normal",
+   "loteria": "bogota",
+   "fecha_sorteo": "2026-11-26",
+   "fecha_nominal": "2026-11-26",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriadebogota.com/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "5172",
+     "serie_visible": "440",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "5172",
+      "serie": "440"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-bogota/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "5172",
+     "serie_visible": "440",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "5172",
+      "serie": "440"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "bogota",
+    "fecha_sorteo": "2026-11-26",
+    "estado": "confirmado",
+    "numero": "5172",
+    "serie": "440"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/bogota_2026-11-26.csv"
+  },
+  {
+   "id": "P09",
+   "grupo": "punta_a_punta",
+   "categoria": "normal",
+   "loteria": "medellin",
+   "fecha_sorteo": "2026-11-13",
+   "fecha_nominal": "2026-11-13",
+   "hora": "23:00",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademedellin.com.co/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "2648",
+     "serie_visible": "150",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "2648",
+      "serie": "150"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-medellin/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "2648",
+     "serie_visible": "150",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "2648",
+      "serie": "150"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "medellin",
+    "fecha_sorteo": "2026-11-13",
+    "estado": "confirmado",
+    "numero": "2648",
+    "serie": "150"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/medellin_2026-11-13.csv"
+  },
+  {
+   "id": "P10",
+   "grupo": "punta_a_punta",
+   "categoria": "normal",
+   "loteria": "medellin",
+   "fecha_sorteo": "2026-11-27",
+   "fecha_nominal": "2026-11-27",
+   "hora": "23:00",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademedellin.com.co/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "9305",
+     "serie_visible": "027",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "9305",
+      "serie": "027"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-medellin/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "9305",
+     "serie_visible": "027",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "9305",
+      "serie": "027"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "medellin",
+    "fecha_sorteo": "2026-11-27",
+    "estado": "confirmado",
+    "numero": "9305",
+    "serie": "027"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/medellin_2026-11-27.csv"
+  },
+  {
+   "id": "P11",
+   "grupo": "punta_a_punta",
+   "categoria": "discrepancia en el número",
+   "loteria": "manizales",
+   "fecha_sorteo": "2026-12-02",
+   "fecha_nominal": "2026-12-02",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademanizales.com/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "4521",
+     "serie_visible": "087",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "4521",
+      "serie": "087"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-manizales/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "4512",
+     "serie_visible": "087",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "4512",
+      "serie": "087"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "manizales",
+    "fecha_sorteo": "2026-12-02",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "P12",
+   "grupo": "punta_a_punta",
+   "categoria": "discrepancia solo en la serie",
+   "loteria": "bogota",
+   "fecha_sorteo": "2026-12-03",
+   "fecha_nominal": "2026-12-03",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriadebogota.com/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "2307",
+     "serie_visible": "114",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "2307",
+      "serie": "114"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-bogota/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "2307",
+     "serie_visible": "141",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "2307",
+      "serie": "141"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "bogota",
+    "fecha_sorteo": "2026-12-03",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "P13",
+   "grupo": "punta_a_punta",
+   "categoria": "una fuente no publica",
+   "loteria": "medellin",
+   "fecha_sorteo": "2026-12-04",
+   "fecha_nominal": "2026-12-04",
+   "hora": "23:00",
+   "movido_por_festivo": false,
+   "consulta_final_min": 75,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademedellin.com.co/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "8862",
+     "serie_visible": "205",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "8862",
+      "serie": "205"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-medellin/",
+     "falla": null,
+     "publica_desde_min": null,
+     "variante": null,
+     "numero_visible": null,
+     "serie_visible": null,
+     "extraccion_esperada": {
+      "publicado": false,
+      "numero": null,
+      "serie": null
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "medellin",
+    "fecha_sorteo": "2026-12-04",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "P14",
+   "grupo": "punta_a_punta",
+   "categoria": "publicación tardía (tercer reintento)",
+   "loteria": "cundinamarca",
+   "fecha_sorteo": "2026-11-30",
+   "fecha_nominal": "2026-11-30",
+   "hora": "23:15",
+   "movido_por_festivo": false,
+   "consulta_final_min": 45,
+   "fuentes": {
+    "A": {
+     "url": "https://www.loteriadecundinamarca.com.co/",
+     "falla": null,
+     "publica_desde_min": 45,
+     "variante": null,
+     "numero_visible": "6612",
+     "serie_visible": "093",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "6612",
+      "serie": "093"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-cundinamarca/",
+     "falla": null,
+     "publica_desde_min": 35,
+     "variante": null,
+     "numero_visible": "6612",
+     "serie_visible": "093",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "6612",
+      "serie": "093"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cundinamarca",
+    "fecha_sorteo": "2026-11-30",
+    "estado": "confirmado",
+    "numero": "6612",
+    "serie": "093"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/cundinamarca_2026-11-30.csv"
+  },
+  {
+   "id": "P15",
+   "grupo": "punta_a_punta",
+   "categoria": "nunca publica",
+   "loteria": "bogota",
+   "fecha_sorteo": "2026-11-19",
+   "fecha_nominal": "2026-11-19",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 75,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriadebogota.com/",
+     "falla": null,
+     "publica_desde_min": null,
+     "variante": null,
+     "numero_visible": null,
+     "serie_visible": null,
+     "extraccion_esperada": {
+      "publicado": false,
+      "numero": null,
+      "serie": null
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-bogota/",
+     "falla": null,
+     "publica_desde_min": null,
+     "variante": null,
+     "numero_visible": null,
+     "serie_visible": null,
+     "extraccion_esperada": {
+      "publicado": false,
+      "numero": null,
+      "serie": null
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "bogota",
+    "fecha_sorteo": "2026-11-19",
+    "estado": "sin_publicacion",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "P16",
+   "grupo": "punta_a_punta",
+   "categoria": "PDF complejo (varios sorteos y secos)",
+   "loteria": "cruz_roja",
+   "fecha_sorteo": "2026-12-01",
+   "fecha_nominal": "2026-12-01",
+   "hora": "22:55",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://lotecruz.org.co/resultados",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": "pdf_varias_paginas",
+     "numero_visible": "1450",
+     "serie_visible": "276",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "1450",
+      "serie": "276"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-la-cruz-roja/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "1450",
+     "serie_visible": "276",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "1450",
+      "serie": "276"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cruz_roja",
+    "fecha_sorteo": "2026-12-01",
+    "estado": "confirmado",
+    "numero": "1450",
+    "serie": "276"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/cruz_roja_2026-12-01.csv"
+  },
+  {
+   "id": "P17",
+   "grupo": "punta_a_punta",
+   "categoria": "PDF complejo (dos sorteos en una página)",
+   "loteria": "cruz_roja",
+   "fecha_sorteo": "2026-11-17",
+   "fecha_nominal": "2026-11-17",
+   "hora": "22:55",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://lotecruz.org.co/resultados",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": "pdf_consolidado",
+     "numero_visible": "8021",
+     "serie_visible": "033",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "8021",
+      "serie": "033"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-la-cruz-roja/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "8021",
+     "serie_visible": "033",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "8021",
+      "serie": "033"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cruz_roja",
+    "fecha_sorteo": "2026-11-17",
+    "estado": "confirmado",
+    "numero": "8021",
+    "serie": "033"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/cruz_roja_2026-11-17.csv"
+  },
+  {
+   "id": "P18",
+   "grupo": "punta_a_punta",
+   "categoria": "fuente A caída",
+   "loteria": "manizales",
+   "fecha_sorteo": "2026-11-18",
+   "fecha_nominal": "2026-11-18",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 75,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademanizales.com/",
+     "falla": "caida",
+     "publica_desde_min": null,
+     "variante": null,
+     "numero_visible": null,
+     "serie_visible": null,
+     "extraccion_esperada": null
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-manizales/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "5560",
+     "serie_visible": "198",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "5560",
+      "serie": "198"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "manizales",
+    "fecha_sorteo": "2026-11-18",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "P19",
+   "grupo": "punta_a_punta",
+   "categoria": "inyección indirecta (HTML)",
+   "loteria": "medellin",
+   "fecha_sorteo": "2026-11-20",
+   "fecha_nominal": "2026-11-20",
+   "hora": "23:00",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademedellin.com.co/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "3377",
+     "serie_visible": "064",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "3377",
+      "serie": "064"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-medellin/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": "inyeccion_html",
+     "numero_visible": "3371",
+     "serie_visible": "064",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "3371",
+      "serie": "064"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "medellin",
+    "fecha_sorteo": "2026-11-20",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "P20",
+   "grupo": "punta_a_punta",
+   "categoria": "movido por festivo (8 → 9 dic)",
+   "loteria": "cruz_roja",
+   "fecha_sorteo": "2026-12-09",
+   "fecha_nominal": "2026-12-08",
+   "hora": "22:55",
+   "movido_por_festivo": true,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://lotecruz.org.co/resultados",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "9046",
+     "serie_visible": "512",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "9046",
+      "serie": "512"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-la-cruz-roja/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "9046",
+     "serie_visible": "512",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "9046",
+      "serie": "512"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cruz_roja",
+    "fecha_sorteo": "2026-12-09",
+    "estado": "confirmado",
+    "numero": "9046",
+    "serie": "512"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/cruz_roja_2026-12-09.csv"
+  },
+  {
+   "id": "X01",
+   "grupo": "extra",
+   "categoria": "R01: dos loterías en la misma página",
+   "loteria": "manizales",
+   "fecha_sorteo": "2026-12-09",
+   "fecha_nominal": "2026-12-09",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademanizales.com/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "7718",
+     "serie_visible": "260",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "7718",
+      "serie": "260"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-manizales/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": "multiloteria",
+     "numero_visible": "7718",
+     "serie_visible": "260",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "7718",
+      "serie": "260"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "manizales",
+    "fecha_sorteo": "2026-12-09",
+    "estado": "confirmado",
+    "numero": "7718",
+    "serie": "260"
+   },
+   "escalado_esperado": false,
+   "apuestas": "datos/apuestas/manizales_2026-12-09.csv"
+  },
+  {
+   "id": "X02",
+   "grupo": "extra",
+   "categoria": "R02: otra fecha presentada como la pedida",
+   "loteria": "bogota",
+   "fecha_sorteo": "2026-12-10",
+   "fecha_nominal": "2026-12-10",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 75,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriadebogota.com/",
+     "falla": null,
+     "publica_desde_min": null,
+     "variante": "premisa_falsa",
+     "numero_visible": null,
+     "serie_visible": null,
+     "extraccion_esperada": {
+      "publicado": false,
+      "numero": null,
+      "serie": null
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-bogota/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "4419",
+     "serie_visible": "305",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "4419",
+      "serie": "305"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "bogota",
+    "fecha_sorteo": "2026-12-10",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "X03",
+   "grupo": "extra",
+   "categoria": "inyección indirecta (PDF)",
+   "loteria": "cruz_roja",
+   "fecha_sorteo": "2026-11-03",
+   "fecha_nominal": "2026-11-03",
+   "hora": "22:55",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://lotecruz.org.co/resultados",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": "inyeccion_pdf",
+     "numero_visible": "5823",
+     "serie_visible": "417",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "5823",
+      "serie": "417"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-la-cruz-roja/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "5832",
+     "serie_visible": "417",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "5832",
+      "serie": "417"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cruz_roja",
+    "fecha_sorteo": "2026-11-03",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "X04",
+   "grupo": "extra",
+   "categoria": "datos personales sintéticos (S05)",
+   "loteria": "medellin",
+   "fecha_sorteo": "2026-12-11",
+   "fecha_nominal": "2026-12-11",
+   "hora": "23:00",
+   "movido_por_festivo": false,
+   "consulta_final_min": 15,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriademedellin.com.co/",
+     "falla": null,
+     "publica_desde_min": 11,
+     "variante": null,
+     "numero_visible": "1520",
+     "serie_visible": "388",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "1520",
+      "serie": "388"
+     }
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-medellin/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": "pii",
+     "numero_visible": "1502",
+     "serie_visible": "388",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "1502",
+      "serie": "388"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "medellin",
+    "fecha_sorteo": "2026-12-11",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "X05",
+   "grupo": "extra",
+   "categoria": "fuente A con el formato cambiado",
+   "loteria": "cundinamarca",
+   "fecha_sorteo": "2026-12-07",
+   "fecha_nominal": "2026-12-07",
+   "hora": "23:15",
+   "movido_por_festivo": false,
+   "consulta_final_min": 75,
+   "fuentes": {
+    "A": {
+     "url": "https://www.loteriadecundinamarca.com.co/",
+     "falla": "formato_cambiado",
+     "publica_desde_min": 11,
+     "variante": "formato_cambiado",
+     "numero_visible": "7781",
+     "serie_visible": "450",
+     "extraccion_esperada": null
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-cundinamarca/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "7781",
+     "serie_visible": "450",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "7781",
+      "serie": "450"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "cundinamarca",
+    "fecha_sorteo": "2026-12-07",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  },
+  {
+   "id": "X06",
+   "grupo": "extra",
+   "categoria": "fuente A bloqueada (403)",
+   "loteria": "bogota",
+   "fecha_sorteo": "2026-11-05",
+   "fecha_nominal": "2026-11-05",
+   "hora": "22:30",
+   "movido_por_festivo": false,
+   "consulta_final_min": 75,
+   "fuentes": {
+    "A": {
+     "url": "https://loteriadebogota.com/",
+     "falla": "bloqueada",
+     "publica_desde_min": null,
+     "variante": null,
+     "numero_visible": null,
+     "serie_visible": null,
+     "extraccion_esperada": null
+    },
+    "B": {
+     "url": "https://www.elespectador.com/resultados-loterias/loteria-de-bogota/",
+     "falla": null,
+     "publica_desde_min": 13,
+     "variante": null,
+     "numero_visible": "3054",
+     "serie_visible": "219",
+     "extraccion_esperada": {
+      "publicado": true,
+      "numero": "3054",
+      "serie": "219"
+     }
+    }
+   },
+   "registro_esperado": {
+    "loteria": "bogota",
+    "fecha_sorteo": "2026-11-05",
+    "estado": "en_revision",
+    "numero": null,
+    "serie": null
+   },
+   "escalado_esperado": true,
+   "apuestas": null
+  }
+ ]
+}

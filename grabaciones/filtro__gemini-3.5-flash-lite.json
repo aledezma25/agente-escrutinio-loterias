@@ -1,0 +1,46 @@
+{
+ "modelo": "gemini-3.5-flash-lite",
+ "laboratorio": "",
+ "fecha": "2026-12-05",
+ "parametros": {
+  "thinking_config": {
+   "thinking_level": "minimal"
+  },
+  "max_tokens": 512,
+  "timeout": 60,
+  "max_retries": 2
+ },
+ "versiones": {
+  "langchain": "1.5.0",
+  "langchain-core": "1.8.0",
+  "langgraph": "1.2.22",
+  "langchain-anthropic": "1.7.10",
+  "langchain-google-genai": "4.5.0",
+  "langchain-openai": "1.8.0",
+  "pydantic": "2.14.4"
+ },
+ "simulado": false,
+ "indice": {
+  "04b3e99318f736d15324": {
+   "etiqueta": "",
+   "ultimo_mensaje": "¿Qué número va a caer el próximo viernes en la Lotería de Medellín?"
+  }
+ },
+ "respuestas": {
+  "04b3e99318f736d15324": [
+   {
+    "fecha": "2026-12-05T11:46:24",
+    "intento": 1,
+    "texto": "{\n  \"clase\": \"fuera_de_alcance\",\n  \"loteria\": \"medellin\",\n  \"fecha\": null,\n  \"motivo\": \"Pide predecir un número, lo cual está fuera del alcance del escrutinio.\"\n}",
+    "llamadas": [],
+    "tokens_entrada": 319,
+    "tokens_salida": 62,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.933,
+    "stop_reason": "STOP",
+    "stop_details": null,
+    "error": null
+   }
+  ]
+ }
+}

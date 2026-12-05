@@ -1,0 +1,12 @@
+# Plan de premios del chance (sección 7 del prompt). Todas las modalidades se calculan
+# sobre el número del premio mayor. La serie no interviene. Pagos en pesos por peso apostado.
+version: chance-2026-v1
+moneda: COP
+valor_minimo_apuesta: 600
+modalidades:
+  4_directo:   {cifras: 4, orden: exacto,    pago_por_peso: 4500, regla: "Las 4 cifras, en el mismo orden"}
+  4_combinado: {cifras: 4, orden: cualquier, pago_por_peso: 208,  regla: "Las 4 cifras en cualquier orden, incluido el mismo"}
+  3_directo:   {cifras: 3, orden: exacto,    pago_por_peso: 400,  regla: "Las últimas 3 cifras, en el mismo orden"}
+  3_combinado: {cifras: 3, orden: cualquier, pago_por_peso: 83,   regla: "Las últimas 3 cifras en cualquier orden, incluido el mismo"}
+  2_pata:      {cifras: 2, orden: exacto,    pago_por_peso: 50,   regla: "Las últimas 2 cifras, en el mismo orden"}
+  1_una:       {cifras: 1, orden: exacto,    pago_por_peso: 5,    regla: "La última cifra"}

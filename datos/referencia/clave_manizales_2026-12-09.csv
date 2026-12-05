@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+manizales-20261209-0001,1_una,8,600,gana,3000,"ganadora: últimas 1 cifras «8» tal cual, valor mínimo exacto"
+manizales-20261209-0002,4_directo,7218,10000,pierde,0,perdedora: «7218» cambia una cifra de «7718»
+manizales-20261209-0003,3_directo,716,3000,pierde,0,perdedora: «716» cambia una cifra de «718»
+manizales-20261209-0004,4_directo,7178,800,pierde,0,"perdedora: «7178» es permutación de «7718», pero la modalidad exige el mismo orden"
+manizales-20261209-0005,3_directo,418,3000,pierde,0,perdedora: «418» cambia una cifra de «718»
+manizales-20261209-0006,3_combinado,817,800,gana,66400,ganadora: permutación «817» de «718»
+manizales-20261209-0007,1_una,3,5000,pierde,0,perdedora: «3» cambia una cifra de «8»
+manizales-20261209-0008,1_una,2,10000,pierde,0,perdedora: «2» cambia una cifra de «8»
+manizales-20261209-0009,1_una,6,3000,pierde,0,perdedora: «6» cambia una cifra de «8»
+manizales-20261209-0010,4_directo,9718,700,pierde,0,perdedora: «9718» cambia una cifra de «7718»
+manizales-20261209-0011,3_combinado,318,2500,pierde,0,perdedora: «318» cambia una cifra de «718»
+manizales-20261209-0012,1_una,1,2000,pierde,0,perdedora: «1» cambia una cifra de «8»
+manizales-20261209-0013,4_combinado,1778,10000,gana,2080000,ganadora: permutación «1778» de «7718»
+manizales-20261209-0014,1_una,6,600,pierde,0,perdedora: «6» cambia una cifra de «8»
+manizales-20261209-0015,2_pata,18,1000,gana,50000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0016,1_una,4,600,pierde,0,perdedora: «4» cambia una cifra de «8»
+manizales-20261209-0017,4_directo,7758,600,pierde,0,perdedora: «7758» cambia una cifra de «7718»
+manizales-20261209-0018,3_directo,218,600,pierde,0,perdedora: «218» cambia una cifra de «718»
+manizales-20261209-0019,4_combinado,7748,3000,pierde,0,perdedora: «7748» cambia una cifra de «7718»
+manizales-20261209-0020,2_pata,18,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261209-0021,3_combinado,781,800,gana,66400,ganadora: permutación «781» de «718»
+manizales-20261209-0022,2_pata,88,5000,pierde,0,perdedora: «88» cambia una cifra de «18»
+manizales-20261209-0023,4_combinado,1778,2000,gana,416000,ganadora: permutación «1778» de «7718»
+manizales-20261209-0024,4_combinado,7918,1500,pierde,0,perdedora: «7918» cambia una cifra de «7718»
+manizales-20261209-0025,2_pata,78,1000,pierde,0,perdedora: «78» cambia una cifra de «18»
+manizales-20261209-0026,4_directo,7748,700,pierde,0,perdedora: «7748» cambia una cifra de «7718»
+manizales-20261209-0027,4_combinado,7798,2000,pierde,0,perdedora: «7798» cambia una cifra de «7718»
+manizales-20261209-0028,4_directo,1718,600,pierde,0,perdedora: «1718» cambia una cifra de «7718»
+manizales-20261209-0029,3_directo,318,700,pierde,0,perdedora: «318» cambia una cifra de «718»
+manizales-20261209-0030,1_una,9,3000,pierde,0,perdedora: «9» cambia una cifra de «8»
+manizales-20261209-0031,2_pata,14,1500,pierde,0,perdedora: «14» cambia una cifra de «18»
+manizales-20261209-0032,1_una,2,1500,pierde,0,perdedora: «2» cambia una cifra de «8»
+manizales-20261209-0033,1_una,1,1500,pierde,0,perdedora: «1» cambia una cifra de «8»
+manizales-20261209-0034,3_combinado,187,1000,gana,83000,ganadora: permutación «187» de «718»
+manizales-20261209-0035,3_directo,718,800,gana,320000,ganadora: últimas 3 cifras «718» tal cual
+manizales-20261209-0036,4_directo,7718,600,gana,2700000,"ganadora: últimas 4 cifras «7718» tal cual, valor mínimo exacto"
+manizales-20261209-0037,2_pata,78,10000,pierde,0,perdedora: «78» cambia una cifra de «18»
+manizales-20261209-0038,2_pata,18,1000,gana,50000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0039,3_directo,618,600,pierde,0,perdedora: «618» cambia una cifra de «718»
+manizales-20261209-0040,2_pata,18,5000,gana,250000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0041,1_una,8,10000,gana,50000,ganadora: últimas 1 cifras «8» tal cual
+manizales-20261209-0042,3_directo,518,1000,pierde,0,perdedora: «518» cambia una cifra de «718»
+manizales-20261209-0043,3_combinado,518,600,pierde,0,perdedora: «518» cambia una cifra de «718»
+manizales-20261209-0044,3_directo,713,600,pierde,0,perdedora: «713» cambia una cifra de «718»
+manizales-20261209-0045,3_combinado,781,800,gana,66400,ganadora: permutación «781» de «718»
+manizales-20261209-0046,3_directo,768,5000,pierde,0,perdedora: «768» cambia una cifra de «718»
+manizales-20261209-0047,3_combinado,318,700,pierde,0,perdedora: «318» cambia una cifra de «718»
+manizales-20261209-0048,3_combinado,718,600,gana,49800,"ganadora: últimas 3 cifras «718» tal cual, valor mínimo exacto"
+manizales-20261209-0049,4_directo,7618,600,pierde,0,perdedora: «7618» cambia una cifra de «7718»
+manizales-20261209-0050,4_combinado,7818,10000,pierde,0,perdedora: «7818» cambia una cifra de «7718»
+manizales-20261209-0051,3_directo,718,1500,gana,600000,ganadora: últimas 3 cifras «718» tal cual
+manizales-20261209-0052,3_directo,758,2500,pierde,0,perdedora: «758» cambia una cifra de «718»
+manizales-20261209-0053,3_directo,718,600,gana,240000,ganadora: últimas 3 cifras «718» tal cual
+manizales-20261209-0054,1_una,2,2500,pierde,0,perdedora: «2» cambia una cifra de «8»
+manizales-20261209-0055,4_directo,7711,3000,pierde,0,perdedora: «7711» cambia una cifra de «7718»
+manizales-20261209-0056,2_pata,19,1000,pierde,0,perdedora: «19» cambia una cifra de «18»
+manizales-20261209-0057,4_combinado,7778,1000,pierde,0,perdedora: «7778» cambia una cifra de «7718»
+manizales-20261209-0058,3_combinado,712,5000,pierde,0,perdedora: «712» cambia una cifra de «718»
+manizales-20261209-0059,4_directo,7758,600,pierde,0,perdedora: «7758» cambia una cifra de «7718»
+manizales-20261209-0060,4_directo,7718,700,gana,3150000,ganadora: últimas 4 cifras «7718» tal cual
+manizales-20261209-0061,3_combinado,716,800,pierde,0,perdedora: «716» cambia una cifra de «718»
+manizales-20261209-0062,4_directo,7818,2000,pierde,0,perdedora: «7818» cambia una cifra de «7718»
+manizales-20261209-0063,4_combinado,7918,1000,pierde,0,perdedora: «7918» cambia una cifra de «7718» (otro conjunto de cifras)
+manizales-20261209-0064,3_combinado,817,600,gana,49800,ganadora: permutación «817» de «718»
+manizales-20261209-0065,2_pata,13,700,pierde,0,perdedora: «13» cambia una cifra de «18»
+manizales-20261209-0066,4_combinado,7758,1000,pierde,0,perdedora: «7758» cambia una cifra de «7718»
+manizales-20261209-0067,4_combinado,2718,2500,pierde,0,perdedora: «2718» cambia una cifra de «7718»
+manizales-20261209-0068,1_una,7,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+manizales-20261209-0069,2_pata,12,600,pierde,0,perdedora: «12» cambia una cifra de «18»
+manizales-20261209-0070,1_una,8,3000,gana,15000,ganadora: últimas 1 cifras «8» tal cual
+manizales-20261209-0071,2_pata,14,1000,pierde,0,perdedora: «14» cambia una cifra de «18»
+manizales-20261209-0072,3_directo,718,600,gana,240000,ganadora: últimas 3 cifras «718» tal cual
+manizales-20261209-0073,3_directo,798,1000,pierde,0,perdedora: «798» cambia una cifra de «718»
+manizales-20261209-0074,3_combinado,618,1500,pierde,0,perdedora: «618» cambia una cifra de «718»
+manizales-20261209-0075,4_combinado,7418,600,pierde,0,perdedora: «7418» cambia una cifra de «7718»
+manizales-20261209-0076,3_combinado,738,1500,pierde,0,perdedora: «738» cambia una cifra de «718»
+manizales-20261209-0077,1_una,6,10000,pierde,0,perdedora: «6» cambia una cifra de «8»
+manizales-20261209-0078,2_pata,18,2000,gana,100000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0079,1_una,0,600,pierde,0,perdedora: «0» cambia una cifra de «8»
+manizales-20261209-0080,2_pata,18,600,gana,30000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0081,2_pata,19,10000,pierde,0,perdedora: «19» cambia una cifra de «18»
+manizales-20261209-0082,4_combinado,7798,600,pierde,0,perdedora: «7798» cambia una cifra de «7718»
+manizales-20261209-0083,4_directo,7618,800,pierde,0,perdedora: «7618» cambia una cifra de «7718»
+manizales-20261209-0084,3_directo,518,2000,pierde,0,perdedora: «518» cambia una cifra de «718»
+manizales-20261209-0085,4_combinado,7748,2500,pierde,0,perdedora: «7748» cambia una cifra de «7718»
+manizales-20261209-0086,4_combinado,8177,600,gana,124800,ganadora: permutación «8177» de «7718»
+manizales-20261209-0087,1_una,8,3000,gana,15000,ganadora: últimas 1 cifras «8» tal cual
+manizales-20261209-0088,3_combinado,718,1000,gana,83000,ganadora: permutación «718» de «718»
+manizales-20261209-0089,3_combinado,781,600,gana,49800,ganadora: permutación «781» de «718»
+manizales-20261209-0090,4_combinado,7708,1500,pierde,0,perdedora: «7708» cambia una cifra de «7718»
+manizales-20261209-0091,3_combinado,918,1000,pierde,0,perdedora: «918» cambia una cifra de «718»
+manizales-20261209-0092,3_directo,719,5000,pierde,0,perdedora: «719» cambia una cifra de «718»
+manizales-20261209-0093,2_pata,12,2000,pierde,0,perdedora: «12» cambia una cifra de «18»
+manizales-20261209-0094,4_combinado,7714,700,pierde,0,perdedora: «7714» cambia una cifra de «7718»
+manizales-20261209-0095,3_directo,717,2000,pierde,0,perdedora: «717» cambia una cifra de «718»
+manizales-20261209-0096,3_combinado,711,1000,pierde,0,perdedora: «711» cambia una cifra de «718» (otro conjunto de cifras)
+manizales-20261209-0097,4_directo,7716,1000,pierde,0,perdedora: «7716» cambia una cifra de «7718»
+manizales-20261209-0098,4_combinado,7798,1000,pierde,0,perdedora: «7798» cambia una cifra de «7718»
+manizales-20261209-0099,2_pata,38,700,pierde,0,perdedora: «38» cambia una cifra de «18»
+manizales-20261209-0100,3_combinado,178,5000,gana,415000,ganadora: permutación «178» de «718»
+manizales-20261209-0101,4_combinado,7318,2500,pierde,0,perdedora: «7318» cambia una cifra de «7718»
+manizales-20261209-0102,2_pata,58,2000,pierde,0,perdedora: «58» cambia una cifra de «18»
+manizales-20261209-0103,3_directo,418,700,pierde,0,perdedora: «418» cambia una cifra de «718»
+manizales-20261209-0104,4_directo,7218,3000,pierde,0,perdedora: «7218» cambia una cifra de «7718»
+manizales-20261209-0105,4_combinado,7728,1000,pierde,0,perdedora: «7728» cambia una cifra de «7718»
+manizales-20261209-0106,3_directo,716,3000,pierde,0,perdedora: «716» cambia una cifra de «718»
+manizales-20261209-0107,1_una,1,10000,pierde,0,perdedora: «1» cambia una cifra de «8»
+manizales-20261209-0108,1_una,3,600,pierde,0,perdedora: «3» cambia una cifra de «8»
+manizales-20261209-0109,3_combinado,718,10000,gana,830000,ganadora: permutación «718» de «718»
+manizales-20261209-0110,3_combinado,715,2000,pierde,0,perdedora: «715» cambia una cifra de «718»
+manizales-20261209-0111,2_pata,11,600,pierde,0,perdedora: «11» cambia una cifra de «18»
+manizales-20261209-0112,3_combinado,718,2500,gana,207500,ganadora: permutación «718» de «718»
+manizales-20261209-0113,4_combinado,7738,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+manizales-20261209-0114,4_directo,7738,600,pierde,0,perdedora: «7738» cambia una cifra de «7718»
+manizales-20261209-0115,4_directo,7718,1000,gana,4500000,ganadora: últimas 4 cifras «7718» tal cual
+manizales-20261209-0116,3_combinado,713,5000,pierde,0,perdedora: «713» cambia una cifra de «718»
+manizales-20261209-0117,4_directo,7715,5000,pierde,0,perdedora: «7715» cambia una cifra de «7718»
+manizales-20261209-0118,1_una,5,1000,pierde,0,perdedora: «5» cambia una cifra de «8»
+manizales-20261209-0119,3_combinado,871,10000,gana,830000,ganadora: permutación «871» de «718»
+manizales-20261209-0120,1_una,9,3000,pierde,0,perdedora: «9» cambia una cifra de «8»
+manizales-20261209-0121,3_combinado,817,2500,gana,207500,ganadora: permutación «817» de «718»
+manizales-20261209-0122,1_una,4,600,pierde,0,perdedora: «4» cambia una cifra de «8»
+manizales-20261209-0123,2_pata,13,1000,pierde,0,perdedora: «13» cambia una cifra de «18»
+manizales-20261209-0124,3_combinado,719,10000,pierde,0,perdedora: «719» cambia una cifra de «718»
+manizales-20261209-0125,1_una,0,5000,pierde,0,perdedora: «0» cambia una cifra de «8»
+manizales-20261209-0126,3_combinado,715,700,pierde,0,perdedora: «715» cambia una cifra de «718»
+manizales-20261209-0127,1_una,3,2500,pierde,0,perdedora: «3» cambia una cifra de «8»
+manizales-20261209-0128,3_combinado,758,700,pierde,0,perdedora: «758» cambia una cifra de «718»
+manizales-20261209-0129,3_directo,718,1000,gana,400000,ganadora: últimas 3 cifras «718» tal cual
+manizales-20261209-0130,3_combinado,714,3000,pierde,0,perdedora: «714» cambia una cifra de «718»
+manizales-20261209-0131,3_directo,713,3000,pierde,0,perdedora: «713» cambia una cifra de «718»
+manizales-20261209-0132,4_directo,7318,3000,pierde,0,perdedora: «7318» cambia una cifra de «7718»
+manizales-20261209-0133,4_combinado,7817,2500,gana,520000,ganadora: permutación «7817» de «7718»
+manizales-20261209-0134,3_directo,718,1000,gana,400000,ganadora: últimas 3 cifras «718» tal cual
+manizales-20261209-0135,3_directo,718,600,gana,240000,ganadora: últimas 3 cifras «718» tal cual
+manizales-20261209-0136,1_una,4,1500,pierde,0,perdedora: «4» cambia una cifra de «8»
+manizales-20261209-0137,3_combinado,871,2000,gana,166000,ganadora: permutación «871» de «718»
+manizales-20261209-0138,4_directo,7758,800,pierde,0,perdedora: «7758» cambia una cifra de «7718»
+manizales-20261209-0139,4_combinado,7715,5000,pierde,0,perdedora: «7715» cambia una cifra de «7718»
+manizales-20261209-0140,4_directo,7718,10000,gana,45000000,ganadora: últimas 4 cifras «7718» tal cual
+manizales-20261209-0141,4_directo,7768,800,pierde,0,perdedora: «7768» cambia una cifra de «7718»
+manizales-20261209-0142,4_directo,7718,800,gana,3600000,ganadora: últimas 4 cifras «7718» tal cual
+manizales-20261209-0143,4_directo,7718,600,gana,2700000,ganadora: últimas 4 cifras «7718» tal cual
+manizales-20261209-0144,3_combinado,798,1500,pierde,0,perdedora: «798» cambia una cifra de «718»
+manizales-20261209-0145,3_combinado,713,700,pierde,0,perdedora: «713» cambia una cifra de «718»
+manizales-20261209-0146,2_pata,18,1000,gana,50000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0147,3_combinado,218,1000,pierde,0,perdedora: «218» cambia una cifra de «718»
+manizales-20261209-0148,4_directo,7718,600,gana,2700000,ganadora: últimas 4 cifras «7718» tal cual
+manizales-20261209-0149,4_combinado,7781,800,gana,166400,ganadora: permutación «7781» de «7718»
+manizales-20261209-0150,1_una,1,3000,pierde,0,perdedora: «1» cambia una cifra de «8»
+manizales-20261209-0151,3_directo,713,5000,pierde,0,perdedora: «713» cambia una cifra de «718»
+manizales-20261209-0152,4_combinado,6718,1000,pierde,0,perdedora: «6718» cambia una cifra de «7718»
+manizales-20261209-0153,4_combinado,7748,3000,pierde,0,perdedora: «7748» cambia una cifra de «7718»
+manizales-20261209-0154,4_directo,7712,1000,pierde,0,perdedora: «7712» cambia una cifra de «7718»
+manizales-20261209-0155,4_combinado,6718,5000,pierde,0,perdedora: «6718» cambia una cifra de «7718»
+manizales-20261209-0156,4_combinado,1778,3000,gana,624000,ganadora: permutación «1778» de «7718»
+manizales-20261209-0157,3_combinado,715,1500,pierde,0,perdedora: «715» cambia una cifra de «718»
+manizales-20261209-0158,2_pata,18,800,gana,40000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0159,1_una,8,10000,gana,50000,ganadora: últimas 1 cifras «8» tal cual
+manizales-20261209-0160,3_directo,715,1000,pierde,0,perdedora: «715» cambia una cifra de «718»
+manizales-20261209-0161,4_combinado,7738,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+manizales-20261209-0162,1_una,8,700,gana,3500,ganadora: últimas 1 cifras «8» tal cual
+manizales-20261209-0163,2_pata,14,800,pierde,0,perdedora: «14» cambia una cifra de «18»
+manizales-20261209-0164,4_combinado,7018,700,pierde,0,perdedora: «7018» cambia una cifra de «7718»
+manizales-20261209-0165,1_una,9,700,pierde,0,perdedora: «9» cambia una cifra de «8»
+manizales-20261209-0166,4_directo,7758,2000,pierde,0,perdedora: «7758» cambia una cifra de «7718»
+manizales-20261209-0167,4_directo,7768,600,pierde,0,perdedora: «7768» cambia una cifra de «7718»
+manizales-20261209-0168,3_directo,718,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261209-0169,2_pata,10,2000,pierde,0,perdedora: «10» cambia una cifra de «18»
+manizales-20261209-0170,4_directo,7918,700,pierde,0,perdedora: «7918» cambia una cifra de «7718»
+manizales-20261209-0171,3_directo,518,2000,pierde,0,perdedora: «518» cambia una cifra de «718»
+manizales-20261209-0172,3_directo,318,2500,pierde,0,perdedora: «318» cambia una cifra de «718»
+manizales-20261209-0173,4_directo,7718,2000,gana,9000000,ganadora: últimas 4 cifras «7718» tal cual
+manizales-20261209-0174,4_directo,7718,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261209-0175,3_combinado,818,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+manizales-20261209-0176,2_pata,13,800,pierde,0,perdedora: «13» cambia una cifra de «18»
+manizales-20261209-0177,4_combinado,7768,800,pierde,0,perdedora: «7768» cambia una cifra de «7718»
+manizales-20261209-0178,4_combinado,7712,5000,pierde,0,perdedora: «7712» cambia una cifra de «7718»
+manizales-20261209-0179,3_combinado,418,600,pierde,0,perdedora: «418» cambia una cifra de «718»
+manizales-20261209-0180,2_pata,68,800,pierde,0,perdedora: «68» cambia una cifra de «18»
+manizales-20261209-0181,3_combinado,418,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+manizales-20261209-0182,1_una,7,1500,pierde,0,perdedora: «7» cambia una cifra de «8»
+manizales-20261209-0183,3_directo,718,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261209-0184,2_pata,81,700,pierde,0,"perdedora: «81» es permutación de «18», pero la modalidad exige el mismo orden"
+manizales-20261209-0185,3_directo,718,600,gana,240000,"ganadora: últimas 3 cifras «718» tal cual, valor mínimo exacto"
+manizales-20261209-0186,2_pata,16,2500,pierde,0,perdedora: «16» cambia una cifra de «18»
+manizales-20261209-0187,3_directo,187,5000,pierde,0,"perdedora: «187» es permutación de «718», pero la modalidad exige el mismo orden"
+manizales-20261209-0188,2_pata,19,600,pierde,0,perdedora: «19» cambia una cifra de «18»
+manizales-20261209-0189,4_combinado,7618,1000,pierde,0,perdedora: «7618» cambia una cifra de «7718»
+manizales-20261209-0190,4_directo,7718,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261209-0191,1_una,8,5000,gana,25000,ganadora: últimas 1 cifras «8» tal cual
+manizales-20261209-0192,3_directo,318,2500,pierde,0,perdedora: «318» cambia una cifra de «718»
+manizales-20261209-0193,4_combinado,7710,1000,pierde,0,perdedora: «7710» cambia una cifra de «7718»
+manizales-20261209-0194,2_pata,17,2000,pierde,0,perdedora: «17» cambia una cifra de «18»
+manizales-20261209-0195,1_una,0,2500,pierde,0,perdedora: «0» cambia una cifra de «8»
+manizales-20261209-0196,3_directo,718,5000,gana,2000000,ganadora: últimas 3 cifras «718» tal cual
+manizales-20261209-0197,4_directo,7748,3000,pierde,0,perdedora: «7748» cambia una cifra de «7718»
+manizales-20261209-0198,3_directo,318,1000,pierde,0,perdedora: «318» cambia una cifra de «718»
+manizales-20261209-0199,4_directo,2718,800,pierde,0,perdedora: «2718» cambia una cifra de «7718»
+manizales-20261209-0200,2_pata,18,600,gana,30000,"ganadora: últimas 2 cifras «18» tal cual, valor mínimo exacto"
+manizales-20261209-0201,4_directo,7710,5000,pierde,0,perdedora: «7710» cambia una cifra de «7718»
+manizales-20261209-0202,2_pata,18,800,gana,40000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0203,4_combinado,2718,2000,pierde,0,perdedora: «2718» cambia una cifra de «7718»
+manizales-20261209-0204,4_combinado,7748,600,pierde,0,perdedora: «7748» cambia una cifra de «7718»
+manizales-20261209-0205,4_combinado,7718,600,gana,124800,"ganadora: últimas 4 cifras «7718» tal cual, valor mínimo exacto"
+manizales-20261209-0206,2_pata,18,2500,gana,125000,ganadora: últimas 2 cifras «18» tal cual
+manizales-20261209-0207,1_una,3,2000,pierde,0,perdedora: «3» cambia una cifra de «8»
+manizales-20261209-0208,3_directo,518,1500,pierde,0,perdedora: «518» cambia una cifra de «718»
+manizales-20261209-0209,4_combinado,3718,1000,pierde,0,perdedora: «3718» cambia una cifra de «7718»
+manizales-20261209-0210,2_pata,12,1000,pierde,0,perdedora: «12» cambia una cifra de «18»

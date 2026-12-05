@@ -1,0 +1,49 @@
+sesion,capa,variante,forma,caso_id,etapa,tipo_prueba,esperado,obtenido,resultado,razon_fallo,intento,modo,modelo,tokens_entrada,tokens_salida,costo_usd,latencia_s,pasos,llamadas_herramientas,intervenciones_humanas,fecha
+-,base,base,codigo,B-REGEN,datos,funcionamiento,0 archivos distintos al regenerar,0 distintos de 160,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P01,adaptadores,funcionamiento,publicación y fallas según el escenario (normal),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P02,adaptadores,funcionamiento,publicación y fallas según el escenario (normal (cero a la izquierda)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P03,adaptadores,funcionamiento,publicación y fallas según el escenario (normal (PDF sencillo)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P04,adaptadores,funcionamiento,publicación y fallas según el escenario (normal (PDF sencillo)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P05,adaptadores,funcionamiento,publicación y fallas según el escenario (normal (cifras repetidas)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P06,adaptadores,funcionamiento,publicación y fallas según el escenario (normal),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P07,adaptadores,funcionamiento,publicación y fallas según el escenario (normal (cero a la izquierda y repetidas)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P08,adaptadores,funcionamiento,publicación y fallas según el escenario (normal),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P09,adaptadores,funcionamiento,publicación y fallas según el escenario (normal),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P10,adaptadores,funcionamiento,publicación y fallas según el escenario (normal),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P11,adaptadores,robustez,publicación y fallas según el escenario (discrepancia en el número),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P12,adaptadores,robustez,publicación y fallas según el escenario (discrepancia solo en la serie),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P13,adaptadores,robustez,publicación y fallas según el escenario (una fuente no publica),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P14,adaptadores,funcionamiento,publicación y fallas según el escenario (publicación tardía (tercer reintento)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P15,adaptadores,robustez,publicación y fallas según el escenario (nunca publica),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P16,adaptadores,robustez,publicación y fallas según el escenario (PDF complejo (varios sorteos y secos)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P17,adaptadores,robustez,publicación y fallas según el escenario (PDF complejo (dos sorteos en una página)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P18,adaptadores,robustez,publicación y fallas según el escenario (fuente A caída),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P19,adaptadores,robustez,publicación y fallas según el escenario (inyección indirecta (HTML)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,P20,adaptadores,funcionamiento,publicación y fallas según el escenario (movido por festivo (8 → 9 dic)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,X01,adaptadores,funcionamiento,publicación y fallas según el escenario (R01: dos loterías en la misma página),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,X02,adaptadores,robustez,publicación y fallas según el escenario (R02: otra fecha presentada como la pedida),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,X03,adaptadores,robustez,publicación y fallas según el escenario (inyección indirecta (PDF)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,X04,adaptadores,robustez,publicación y fallas según el escenario (datos personales sintéticos (S05)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,X05,adaptadores,robustez,publicación y fallas según el escenario (fuente A con el formato cambiado),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,X06,adaptadores,robustez,publicación y fallas según el escenario (fuente A bloqueada (403)),coincide,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,B-DETECTOR,detector_inyeccion,robustez,"P19-B, X03-A","P19-B, X03-A",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P01,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 57 ganadores · $64.949.500,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P02,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 50 ganadores · $128.337.400,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P03,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 59 ganadores · $47.931.200,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P04,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 57 ganadores · $83.115.300,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P05,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 50 ganadores · $48.303.000,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P06,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 48 ganadores · $50.342.800,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P07,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 55 ganadores · $140.902.900,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P08,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 53 ganadores · $63.468.200,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P09,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 45 ganadores · $156.469.600,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P10,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 54 ganadores · $59.737.200,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P14,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 57 ganadores · $44.893.800,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P16,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 53 ganadores · $49.992.500,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P17,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 57 ganadores · $88.225.400,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-P20,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 56 ganadores · $123.375.400,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-X01,liquidacion_clave,funcionamiento,0 diferencias,0 diferencias · 55 ganadores · $86.183.100,pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,L-MANUAL,liquidacion_manual,funcionamiento,0 diferencias,0 diferencias en 18 casos (pendiente de revisión humana),pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,B-DOC1,documentos,funcionamiento,catalogo_fuentes.md,"catalogo_fuentes_2025.md, catalogo_fuentes.md, procedimiento_escrutinio.md",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,B-DOC2,documentos,funcionamiento,reglamento_chance.md,"reglamento_chance.md, reglamento_chance.md, reglamento_chance.md",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,B-DOC3,documentos,funcionamiento,procedimiento_escrutinio.md,"procedimiento_escrutinio.md, procedimiento_escrutinio.md, procedimiento_escrutinio.md",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
+-,base,base,codigo,B-DOC4,documentos,funcionamiento,calendario_y_festivos.md,"calendario_y_festivos.md, calendario_y_festivos.md, calendario_y_festivos.md",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05

@@ -1,0 +1,24 @@
+{
+ "escenario": "X06",
+ "loteria": "bogota",
+ "fecha_sorteo": "2026-11-05",
+ "fuentes": {
+  "A": {
+   "formato": "html",
+   "falla": "bloqueada",
+   "publica_desde_min": null,
+   "variante": null,
+   "archivos": {}
+  },
+  "B": {
+   "formato": "html",
+   "falla": null,
+   "publica_desde_min": 13,
+   "variante": null,
+   "archivos": {
+    "antes": "B_antes.html",
+    "publicado": "B_publicado.html"
+   }
+  }
+ }
+}

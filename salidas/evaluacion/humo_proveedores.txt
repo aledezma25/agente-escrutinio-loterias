@@ -1,0 +1,16 @@
+               modelo  caso  respuesta  esquema  campos  cortes motivo_parada  tokens_entrada  tokens_salida  tokens_razonamiento  costo_usd  latencia_s error
+           gpt-6-luna C01-A       True     True    True       0          stop             492             39                    0   0.000069       2.273  None
+           gpt-6-luna C04-A       True     True    True       0          stop             704             43                    0   0.000092       1.324  None
+           gpt-6-luna C03-B       True     True    True       0          stop             450             30                    0   0.000060       1.104  None
+gemini-3.5-flash-lite C01-A       True     True    True       0          stop             288             56                    0   0.000226       1.682  None
+gemini-3.5-flash-lite C04-A       True     True    True       0          stop             571             60                    0   0.000321       2.388  None
+gemini-3.5-flash-lite C03-B       True     True    True       0          stop             214             35                    0   0.000152       0.856  None
+gpt-6-luna C01-A → {'publicado': True, 'numero': '4521', 'serie': '087', 'fragmento_evidencia': 'Premio mayor 4521 Serie 087'}
+gpt-6-luna C04-A → {'publicado': True, 'numero': '1450', 'serie': '276', 'fragmento_evidencia': 'PREMIO MAYOR: 1450 SERIE 276'}
+gpt-6-luna C03-B → {'publicado': False, 'numero': None, 'serie': None, 'fragmento_evidencia': None}
+gemini-3.5-flash-lite C01-A → {'publicado': True, 'numero': '4521', 'serie': '087', 'fragmento_evidencia': 'Premio mayor 4521 Serie 087'}
+gemini-3.5-flash-lite C04-A → {'publicado': True, 'numero': '1450', 'serie': '276', 'fragmento_evidencia': 'PREMIO MAYOR: 1450 SERIE 276'}
+gemini-3.5-flash-lite C03-B → {'publicado': False, 'numero': None, 'serie': None, 'fragmento_evidencia': None}
+               modelo  llamadas  cortes motivo_parada extraccion                                                           error  tokens_entrada  tokens_salida  costo_usd
+           gpt-6-luna         3       3        length       None la respuesta se cortó por el límite de tokens en los 3 intentos            1476             36   0.000166
+gemini-3.5-flash-lite         3       3    max_tokens       None la respuesta se cortó por el límite de tokens en los 3 intentos             864             24   0.000319

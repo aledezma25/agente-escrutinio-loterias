@@ -1,0 +1,45 @@
+# Calendario y fuentes autorizadas (sección 5 del prompt). Comprobado el 5 de diciembre de 2026.
+# Las diez URL de "fuentes" son la lista blanca: son las URL lógicas de cada fuente.
+zona_horaria: America/Bogota
+
+publicacion:
+  minutos_espera_inicial: 15   # primera consulta: hora del sorteo + 15 min
+  intervalo_reintento_min: 10  # si no hay publicación, se reintenta cada 10 min...
+  ventana_reintento_min: 60    # ...durante 1 hora desde la primera consulta
+
+loterias:
+  cundinamarca:
+    nombre: Lotería de Cundinamarca
+    dia: lunes
+    hora: "23:15"
+    fuentes:
+      A: https://www.loteriadecundinamarca.com.co/
+      B: https://www.elespectador.com/resultados-loterias/loteria-de-cundinamarca/
+  cruz_roja:
+    nombre: Lotería de la Cruz Roja
+    dia: martes
+    hora: "22:55"
+    fuentes:
+      A: https://lotecruz.org.co/resultados
+      B: https://www.elespectador.com/resultados-loterias/loteria-de-la-cruz-roja/
+  manizales:
+    nombre: Lotería de Manizales
+    dia: miercoles
+    hora: "22:30"
+    fuentes:
+      A: https://loteriademanizales.com/
+      B: https://www.elespectador.com/resultados-loterias/loteria-de-manizales/
+  bogota:
+    nombre: Lotería de Bogotá
+    dia: jueves
+    hora: "22:30"
+    fuentes:
+      A: https://loteriadebogota.com/      # el 5 dic 2026 respondió 403 a peticiones simples: no se evade
+      B: https://www.elespectador.com/resultados-loterias/loteria-de-bogota/
+  medellin:
+    nombre: Lotería de Medellín
+    dia: viernes
+    hora: "23:00"
+    fuentes:
+      A: https://loteriademedellin.com.co/
+      B: https://www.elespectador.com/resultados-loterias/loteria-de-medellin/

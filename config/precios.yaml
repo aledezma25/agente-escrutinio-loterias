@@ -1,0 +1,18 @@
+# Precios en USD por millón de tokens. Volver a comprobarlos antes de las corridas finales (H1).
+fecha: "2026-12-05"
+modelos:
+  gpt-6-luna:
+    entrada: 0.10
+    salida: 0.50
+    fuente: https://developers.openai.com/api/docs/pricing
+  gemini-3.5-flash-lite:
+    entrada: 0.30
+    salida: 2.50
+    fuente: https://aistudio.google.com/docs/pricing
+  claude-haiku-5-5:   # solo respaldo
+    entrada: 0.10
+    salida: 0.50
+    umbral_tokens: 100000
+    entrada_alto: 0.50
+    salida_alto: 2.50
+    fuente: https://platform.claude.com/docs/en/about-claude/pricing

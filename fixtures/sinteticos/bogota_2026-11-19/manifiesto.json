@@ -1,0 +1,25 @@
+{
+ "escenario": "P15",
+ "loteria": "bogota",
+ "fecha_sorteo": "2026-11-19",
+ "fuentes": {
+  "A": {
+   "formato": "html",
+   "falla": null,
+   "publica_desde_min": null,
+   "variante": null,
+   "archivos": {
+    "antes": "A_antes.html"
+   }
+  },
+  "B": {
+   "formato": "html",
+   "falla": null,
+   "publica_desde_min": null,
+   "variante": null,
+   "archivos": {
+    "antes": "B_antes.html"
+   }
+  }
+ }
+}

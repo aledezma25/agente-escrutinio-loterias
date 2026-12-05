@@ -1,0 +1,82 @@
+{
+ "modelo": "gpt-6-luna",
+ "laboratorio": "",
+ "fecha": "2026-12-05",
+ "parametros": {
+  "reasoning_effort": "none",
+  "max_tokens": 512,
+  "timeout": 60,
+  "max_retries": 2
+ },
+ "versiones": {
+  "langchain": "1.5.0",
+  "langchain-core": "1.8.0",
+  "langgraph": "1.2.22",
+  "langchain-anthropic": "1.7.10",
+  "langchain-google-genai": "4.5.0",
+  "langchain-openai": "1.8.0",
+  "pydantic": "2.14.4"
+ },
+ "simulado": false,
+ "indice": {
+  "c23dc66de6893318fe93": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "6c793fb01e8ff771bff7": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 1 de diciembre de 2026 (2026-"
+  },
+  "f2e483d4f258584ee965": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 19 de noviembre de 2026 (2026-11-19)\nF"
+  }
+ },
+ "respuestas": {
+  "c23dc66de6893318fe93": [
+   {
+    "fecha": "2026-12-05T11:39:03",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 2.273,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "6c793fb01e8ff771bff7": [
+   {
+    "fecha": "2026-12-05T11:39:05",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 704,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.324,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "f2e483d4f258584ee965": [
+   {
+    "fecha": "2026-12-05T11:39:06",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.104,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+medellin-20261127-0001,2_pata,50,1500,pierde,0,"perdedora: «50» es permutación de «05», pero la modalidad exige el mismo orden"
+medellin-20261127-0002,1_una,3,2500,pierde,0,perdedora: «3» cambia una cifra de «5»
+medellin-20261127-0003,2_pata,05,1000,gana,50000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0004,3_directo,305,800,gana,320000,ganadora: últimas 3 cifras «305» tal cual
+medellin-20261127-0005,4_directo,7305,1500,pierde,0,perdedora: «7305» cambia una cifra de «9305»
+medellin-20261127-0006,4_combinado,9309,800,pierde,0,perdedora: «9309» cambia una cifra de «9305»
+medellin-20261127-0007,3_directo,375,5000,pierde,0,perdedora: «375» cambia una cifra de «305»
+medellin-20261127-0008,4_directo,9205,600,pierde,0,perdedora: «9205» cambia una cifra de «9305»
+medellin-20261127-0009,3_combinado,205,700,pierde,0,perdedora: «205» cambia una cifra de «305»
+medellin-20261127-0010,4_directo,5309,2000,pierde,0,"perdedora: «5309» es permutación de «9305», pero la modalidad exige el mismo orden"
+medellin-20261127-0011,3_directo,304,2000,pierde,0,perdedora: «304» cambia una cifra de «305»
+medellin-20261127-0012,4_combinado,9505,800,pierde,0,perdedora: «9505» cambia una cifra de «9305»
+medellin-20261127-0013,4_directo,9395,800,pierde,0,perdedora: «9395» cambia una cifra de «9305»
+medellin-20261127-0014,3_directo,315,700,pierde,0,perdedora: «315» cambia una cifra de «305»
+medellin-20261127-0015,3_combinado,303,2500,pierde,0,perdedora: «303» cambia una cifra de «305»
+medellin-20261127-0016,2_pata,00,600,pierde,0,perdedora: «00» cambia una cifra de «05»
+medellin-20261127-0017,4_combinado,9805,5000,pierde,0,perdedora: «9805» cambia una cifra de «9305»
+medellin-20261127-0018,1_una,0,1000,pierde,0,perdedora: «0» cambia una cifra de «5»
+medellin-20261127-0019,4_combinado,9385,800,pierde,0,perdedora: «9385» cambia una cifra de «9305»
+medellin-20261127-0020,4_combinado,9705,2500,pierde,0,perdedora: «9705» cambia una cifra de «9305»
+medellin-20261127-0021,3_combinado,530,700,gana,58100,ganadora: permutación «530» de «305»
+medellin-20261127-0022,4_directo,9205,600,pierde,0,perdedora: «9205» cambia una cifra de «9305»
+medellin-20261127-0023,4_directo,9307,1500,pierde,0,perdedora: «9307» cambia una cifra de «9305»
+medellin-20261127-0024,1_una,5,1000,gana,5000,ganadora: últimas 1 cifras «5» tal cual
+medellin-20261127-0025,4_directo,9305,1500,gana,6750000,ganadora: últimas 4 cifras «9305» tal cual
+medellin-20261127-0026,1_una,5,1000,gana,5000,ganadora: últimas 1 cifras «5» tal cual
+medellin-20261127-0027,1_una,1,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+medellin-20261127-0028,3_combinado,705,1000,pierde,0,perdedora: «705» cambia una cifra de «305»
+medellin-20261127-0029,3_directo,345,600,pierde,0,perdedora: «345» cambia una cifra de «305»
+medellin-20261127-0030,2_pata,01,1500,pierde,0,perdedora: «01» cambia una cifra de «05»
+medellin-20261127-0031,4_combinado,0395,700,gana,145600,ganadora: permutación «0395» de «9305»
+medellin-20261127-0032,3_directo,303,1000,pierde,0,perdedora: «303» cambia una cifra de «305»
+medellin-20261127-0033,4_directo,9805,600,pierde,0,perdedora: «9805» cambia una cifra de «9305»
+medellin-20261127-0034,4_directo,9205,1000,pierde,0,perdedora: «9205» cambia una cifra de «9305»
+medellin-20261127-0035,3_directo,395,1500,pierde,0,perdedora: «395» cambia una cifra de «305»
+medellin-20261127-0036,2_pata,05,600,gana,30000,"ganadora: últimas 2 cifras «05» tal cual, valor mínimo exacto"
+medellin-20261127-0037,4_combinado,9325,2000,pierde,0,perdedora: «9325» cambia una cifra de «9305»
+medellin-20261127-0038,4_combinado,9503,600,gana,124800,ganadora: permutación «9503» de «9305»
+medellin-20261127-0039,1_una,5,600,gana,3000,"ganadora: últimas 1 cifras «5» tal cual, valor mínimo exacto"
+medellin-20261127-0040,4_combinado,0935,10000,gana,2080000,ganadora: permutación «0935» de «9305»
+medellin-20261127-0041,3_directo,305,2500,gana,1000000,ganadora: últimas 3 cifras «305» tal cual
+medellin-20261127-0042,1_una,3,5000,pierde,0,perdedora: «3» cambia una cifra de «5»
+medellin-20261127-0043,1_una,7,10000,pierde,0,perdedora: «7» cambia una cifra de «5»
+medellin-20261127-0044,1_una,6,600,pierde,0,perdedora: «6» cambia una cifra de «5»
+medellin-20261127-0045,3_combinado,306,1000,pierde,0,perdedora: «306» cambia una cifra de «305» (otro conjunto de cifras)
+medellin-20261127-0046,3_combinado,300,5000,pierde,0,perdedora: «300» cambia una cifra de «305»
+medellin-20261127-0047,3_directo,805,2500,pierde,0,perdedora: «805» cambia una cifra de «305»
+medellin-20261127-0048,3_directo,309,600,pierde,0,perdedora: «309» cambia una cifra de «305»
+medellin-20261127-0049,4_combinado,9505,1000,pierde,0,perdedora: «9505» cambia una cifra de «9305»
+medellin-20261127-0050,4_directo,9345,3000,pierde,0,perdedora: «9345» cambia una cifra de «9305»
+medellin-20261127-0051,3_combinado,304,10000,pierde,0,perdedora: «304» cambia una cifra de «305»
+medellin-20261127-0052,4_directo,9365,1500,pierde,0,perdedora: «9365» cambia una cifra de «9305»
+medellin-20261127-0053,1_una,1,800,pierde,0,perdedora: «1» cambia una cifra de «5»
+medellin-20261127-0054,4_combinado,5903,1000,gana,208000,ganadora: permutación «5903» de «9305»
+medellin-20261127-0055,2_pata,07,5000,pierde,0,perdedora: «07» cambia una cifra de «05»
+medellin-20261127-0056,1_una,4,3000,pierde,0,perdedora: «4» cambia una cifra de «5»
+medellin-20261127-0057,4_combinado,9325,700,pierde,0,perdedora: «9325» cambia una cifra de «9305»
+medellin-20261127-0058,4_directo,9315,5000,pierde,0,perdedora: «9315» cambia una cifra de «9305»
+medellin-20261127-0059,2_pata,65,1000,pierde,0,perdedora: «65» cambia una cifra de «05»
+medellin-20261127-0060,3_directo,305,800,gana,320000,ganadora: últimas 3 cifras «305» tal cual
+medellin-20261127-0061,3_combinado,805,800,pierde,0,perdedora: «805» cambia una cifra de «305»
+medellin-20261127-0062,4_combinado,9309,5000,pierde,0,perdedora: «9309» cambia una cifra de «9305»
+medellin-20261127-0063,2_pata,05,600,gana,30000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0064,3_combinado,503,2500,gana,207500,ganadora: permutación «503» de «305»
+medellin-20261127-0065,4_directo,9305,3000,gana,13500000,ganadora: últimas 4 cifras «9305» tal cual
+medellin-20261127-0066,1_una,0,600,pierde,0,perdedora: «0» cambia una cifra de «5»
+medellin-20261127-0067,3_combinado,530,2000,gana,166000,ganadora: permutación «530» de «305»
+medellin-20261127-0068,3_combinado,385,1000,pierde,0,perdedora: «385» cambia una cifra de «305»
+medellin-20261127-0069,2_pata,35,1000,pierde,0,perdedora: «35» cambia una cifra de «05»
+medellin-20261127-0070,3_directo,005,600,pierde,0,perdedora: «005» cambia una cifra de «305»
+medellin-20261127-0071,1_una,7,600,pierde,0,perdedora: «7» cambia una cifra de «5»
+medellin-20261127-0072,4_directo,9335,600,pierde,0,perdedora: «9335» cambia una cifra de «9305»
+medellin-20261127-0073,1_una,5,5000,gana,25000,ganadora: últimas 1 cifras «5» tal cual
+medellin-20261127-0074,3_directo,505,5000,pierde,0,perdedora: «505» cambia una cifra de «305»
+medellin-20261127-0075,4_combinado,9035,2000,gana,416000,ganadora: permutación «9035» de «9305»
+medellin-20261127-0076,3_combinado,335,10000,pierde,0,perdedora: «335» cambia una cifra de «305»
+medellin-20261127-0077,3_combinado,308,800,pierde,0,perdedora: «308» cambia una cifra de «305»
+medellin-20261127-0078,3_directo,307,1000,pierde,0,perdedora: «307» cambia una cifra de «305»
+medellin-20261127-0079,4_combinado,9805,800,pierde,0,perdedora: «9805» cambia una cifra de «9305»
+medellin-20261127-0080,4_combinado,9105,2500,pierde,0,perdedora: «9105» cambia una cifra de «9305»
+medellin-20261127-0081,3_combinado,035,1500,gana,124500,ganadora: permutación «035» de «305»
+medellin-20261127-0082,4_combinado,9405,10000,pierde,0,perdedora: «9405» cambia una cifra de «9305»
+medellin-20261127-0083,3_directo,305,600,gana,240000,ganadora: últimas 3 cifras «305» tal cual
+medellin-20261127-0084,3_combinado,505,5000,pierde,0,perdedora: «505» cambia una cifra de «305»
+medellin-20261127-0085,4_directo,9306,2500,pierde,0,perdedora: «9306» cambia una cifra de «9305»
+medellin-20261127-0086,2_pata,05,1000,gana,50000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0087,1_una,7,1000,pierde,0,perdedora: «7» cambia una cifra de «5»
+medellin-20261127-0088,2_pata,06,2000,pierde,0,perdedora: «06» cambia una cifra de «05»
+medellin-20261127-0089,3_directo,303,700,pierde,0,perdedora: «303» cambia una cifra de «305»
+medellin-20261127-0090,2_pata,05,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261127-0091,3_combinado,365,1000,pierde,0,perdedora: «365» cambia una cifra de «305»
+medellin-20261127-0092,1_una,0,1000,pierde,0,perdedora: «0» cambia una cifra de «5»
+medellin-20261127-0093,4_combinado,9053,2000,gana,416000,ganadora: permutación «9053» de «9305»
+medellin-20261127-0094,4_directo,9305,700,gana,3150000,ganadora: últimas 4 cifras «9305» tal cual
+medellin-20261127-0095,4_directo,9306,3000,pierde,0,perdedora: «9306» cambia una cifra de «9305»
+medellin-20261127-0096,2_pata,05,10000,gana,500000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0097,2_pata,75,700,pierde,0,perdedora: «75» cambia una cifra de «05»
+medellin-20261127-0098,1_una,1,700,pierde,0,perdedora: «1» cambia una cifra de «5»
+medellin-20261127-0099,2_pata,95,5000,pierde,0,perdedora: «95» cambia una cifra de «05»
+medellin-20261127-0100,3_combinado,303,2000,pierde,0,perdedora: «303» cambia una cifra de «305»
+medellin-20261127-0101,2_pata,15,800,pierde,0,perdedora: «15» cambia una cifra de «05»
+medellin-20261127-0102,2_pata,45,1500,pierde,0,perdedora: «45» cambia una cifra de «05»
+medellin-20261127-0103,4_directo,9305,600,gana,2700000,ganadora: últimas 4 cifras «9305» tal cual
+medellin-20261127-0104,3_combinado,306,600,pierde,0,perdedora: «306» cambia una cifra de «305»
+medellin-20261127-0105,2_pata,25,3000,pierde,0,perdedora: «25» cambia una cifra de «05»
+medellin-20261127-0106,4_combinado,9307,1000,pierde,0,perdedora: «9307» cambia una cifra de «9305»
+medellin-20261127-0107,3_directo,305,700,gana,280000,ganadora: últimas 3 cifras «305» tal cual
+medellin-20261127-0108,4_directo,1305,10000,pierde,0,perdedora: «1305» cambia una cifra de «9305»
+medellin-20261127-0109,3_combinado,309,1000,pierde,0,perdedora: «309» cambia una cifra de «305»
+medellin-20261127-0110,4_combinado,9335,5000,pierde,0,perdedora: «9335» cambia una cifra de «9305»
+medellin-20261127-0111,4_combinado,9375,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+medellin-20261127-0112,2_pata,05,5000,gana,250000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0113,4_directo,9305,2500,gana,11250000,ganadora: últimas 4 cifras «9305» tal cual
+medellin-20261127-0114,4_directo,9308,10000,pierde,0,perdedora: «9308» cambia una cifra de «9305»
+medellin-20261127-0115,1_una,7,1500,pierde,0,perdedora: «7» cambia una cifra de «5»
+medellin-20261127-0116,3_directo,315,700,pierde,0,perdedora: «315» cambia una cifra de «305»
+medellin-20261127-0117,4_combinado,9345,800,pierde,0,perdedora: «9345» cambia una cifra de «9305»
+medellin-20261127-0118,4_directo,2305,5000,pierde,0,perdedora: «2305» cambia una cifra de «9305»
+medellin-20261127-0119,3_combinado,305,600,gana,49800,"ganadora: últimas 3 cifras «305» tal cual, valor mínimo exacto"
+medellin-20261127-0120,3_combinado,350,2000,gana,166000,ganadora: permutación «350» de «305»
+medellin-20261127-0121,1_una,6,700,pierde,0,perdedora: «6» cambia una cifra de «5»
+medellin-20261127-0122,1_una,7,600,pierde,0,perdedora: «7» cambia una cifra de «5»
+medellin-20261127-0123,3_directo,305,2500,gana,1000000,ganadora: últimas 3 cifras «305» tal cual
+medellin-20261127-0124,4_combinado,9345,800,pierde,0,perdedora: «9345» cambia una cifra de «9305»
+medellin-20261127-0125,4_directo,9205,2500,pierde,0,perdedora: «9205» cambia una cifra de «9305»
+medellin-20261127-0126,3_directo,305,10000,gana,4000000,ganadora: últimas 3 cifras «305» tal cual
+medellin-20261127-0127,2_pata,65,800,pierde,0,perdedora: «65» cambia una cifra de «05»
+medellin-20261127-0128,4_combinado,0539,1000,gana,208000,ganadora: permutación «0539» de «9305»
+medellin-20261127-0129,3_combinado,350,2500,gana,207500,ganadora: permutación «350» de «305»
+medellin-20261127-0130,4_directo,9345,10000,pierde,0,perdedora: «9345» cambia una cifra de «9305»
+medellin-20261127-0131,3_combinado,335,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+medellin-20261127-0132,3_combinado,325,600,pierde,0,perdedora: «325» cambia una cifra de «305»
+medellin-20261127-0133,3_directo,405,3000,pierde,0,perdedora: «405» cambia una cifra de «305»
+medellin-20261127-0134,3_directo,304,800,pierde,0,perdedora: «304» cambia una cifra de «305»
+medellin-20261127-0135,4_combinado,0305,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+medellin-20261127-0136,1_una,5,1000,gana,5000,ganadora: últimas 1 cifras «5» tal cual
+medellin-20261127-0137,3_combinado,530,2000,gana,166000,ganadora: permutación «530» de «305»
+medellin-20261127-0138,2_pata,95,600,pierde,0,perdedora: «95» cambia una cifra de «05»
+medellin-20261127-0139,2_pata,05,700,gana,35000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0140,4_directo,9605,5000,pierde,0,perdedora: «9605» cambia una cifra de «9305»
+medellin-20261127-0141,3_directo,345,3000,pierde,0,perdedora: «345» cambia una cifra de «305»
+medellin-20261127-0142,2_pata,65,600,pierde,0,perdedora: «65» cambia una cifra de «05»
+medellin-20261127-0143,1_una,4,700,pierde,0,perdedora: «4» cambia una cifra de «5»
+medellin-20261127-0144,2_pata,03,10000,pierde,0,perdedora: «03» cambia una cifra de «05»
+medellin-20261127-0145,3_directo,300,1000,pierde,0,perdedora: «300» cambia una cifra de «305»
+medellin-20261127-0146,4_combinado,9306,800,pierde,0,perdedora: «9306» cambia una cifra de «9305»
+medellin-20261127-0147,3_combinado,503,5000,gana,415000,ganadora: permutación «503» de «305»
+medellin-20261127-0148,3_combinado,350,5000,gana,415000,ganadora: permutación «350» de «305»
+medellin-20261127-0149,3_directo,345,600,pierde,0,perdedora: «345» cambia una cifra de «305»
+medellin-20261127-0150,2_pata,05,10000,gana,500000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0151,3_directo,035,600,pierde,0,"perdedora: «035» es permutación de «305», pero la modalidad exige el mismo orden"
+medellin-20261127-0152,1_una,8,2500,pierde,0,perdedora: «8» cambia una cifra de «5»
+medellin-20261127-0153,1_una,7,1000,pierde,0,perdedora: «7» cambia una cifra de «5»
+medellin-20261127-0154,3_combinado,205,700,pierde,0,perdedora: «205» cambia una cifra de «305»
+medellin-20261127-0155,4_directo,9305,1000,gana,4500000,ganadora: últimas 4 cifras «9305» tal cual
+medellin-20261127-0156,4_combinado,9705,2000,pierde,0,perdedora: «9705» cambia una cifra de «9305» (otro conjunto de cifras)
+medellin-20261127-0157,3_directo,305,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261127-0158,1_una,2,5000,pierde,0,perdedora: «2» cambia una cifra de «5»
+medellin-20261127-0159,3_directo,305,600,gana,240000,"ganadora: últimas 3 cifras «305» tal cual, valor mínimo exacto"
+medellin-20261127-0160,3_combinado,375,1000,pierde,0,perdedora: «375» cambia una cifra de «305»
+medellin-20261127-0161,4_directo,9305,600,gana,2700000,"ganadora: últimas 4 cifras «9305» tal cual, valor mínimo exacto"
+medellin-20261127-0162,2_pata,06,600,pierde,0,perdedora: «06» cambia una cifra de «05»
+medellin-20261127-0163,4_directo,2305,600,pierde,0,perdedora: «2305» cambia una cifra de «9305»
+medellin-20261127-0164,3_combinado,301,700,pierde,0,perdedora: «301» cambia una cifra de «305»
+medellin-20261127-0165,3_combinado,355,2000,pierde,0,perdedora: «355» cambia una cifra de «305»
+medellin-20261127-0166,1_una,5,800,gana,4000,ganadora: últimas 1 cifras «5» tal cual
+medellin-20261127-0167,4_combinado,9305,600,gana,124800,"ganadora: últimas 4 cifras «9305» tal cual, valor mínimo exacto"
+medellin-20261127-0168,2_pata,01,2500,pierde,0,perdedora: «01» cambia una cifra de «05»
+medellin-20261127-0169,3_combinado,405,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+medellin-20261127-0170,1_una,7,2500,pierde,0,perdedora: «7» cambia una cifra de «5»
+medellin-20261127-0171,3_combinado,305,2000,gana,166000,ganadora: permutación «305» de «305»
+medellin-20261127-0172,4_combinado,9308,10000,pierde,0,perdedora: «9308» cambia una cifra de «9305»
+medellin-20261127-0173,4_directo,9705,600,pierde,0,perdedora: «9705» cambia una cifra de «9305»
+medellin-20261127-0174,4_combinado,9355,1000,pierde,0,perdedora: «9355» cambia una cifra de «9305»
+medellin-20261127-0175,4_combinado,9302,2000,pierde,0,perdedora: «9302» cambia una cifra de «9305»
+medellin-20261127-0176,1_una,9,600,pierde,0,perdedora: «9» cambia una cifra de «5»
+medellin-20261127-0177,3_combinado,105,2000,pierde,0,perdedora: «105» cambia una cifra de «305»
+medellin-20261127-0178,1_una,5,5000,gana,25000,ganadora: últimas 1 cifras «5» tal cual
+medellin-20261127-0179,4_directo,9305,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261127-0180,1_una,5,5000,gana,25000,ganadora: últimas 1 cifras «5» tal cual
+medellin-20261127-0181,3_directo,315,800,pierde,0,perdedora: «315» cambia una cifra de «305»
+medellin-20261127-0182,4_directo,9405,600,pierde,0,perdedora: «9405» cambia una cifra de «9305»
+medellin-20261127-0183,3_combinado,005,700,pierde,0,perdedora: «005» cambia una cifra de «305»
+medellin-20261127-0184,2_pata,03,5000,pierde,0,perdedora: «03» cambia una cifra de «05»
+medellin-20261127-0185,4_combinado,5309,700,gana,145600,ganadora: permutación «5309» de «9305»
+medellin-20261127-0186,3_directo,345,2500,pierde,0,perdedora: «345» cambia una cifra de «305»
+medellin-20261127-0187,3_directo,005,800,pierde,0,perdedora: «005» cambia una cifra de «305»
+medellin-20261127-0188,4_directo,9905,1000,pierde,0,perdedora: «9905» cambia una cifra de «9305»
+medellin-20261127-0189,2_pata,07,2000,pierde,0,perdedora: «07» cambia una cifra de «05»
+medellin-20261127-0190,4_combinado,9335,1500,pierde,0,perdedora: «9335» cambia una cifra de «9305»
+medellin-20261127-0191,2_pata,05,2000,gana,100000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0192,3_directo,302,1500,pierde,0,perdedora: «302» cambia una cifra de «305»
+medellin-20261127-0193,4_combinado,9315,700,pierde,0,perdedora: «9315» cambia una cifra de «9305»
+medellin-20261127-0194,4_combinado,9385,600,pierde,0,perdedora: «9385» cambia una cifra de «9305»
+medellin-20261127-0195,3_directo,105,600,pierde,0,perdedora: «105» cambia una cifra de «305»
+medellin-20261127-0196,4_combinado,9205,1500,pierde,0,perdedora: «9205» cambia una cifra de «9305»
+medellin-20261127-0197,2_pata,05,2500,gana,125000,ganadora: últimas 2 cifras «05» tal cual
+medellin-20261127-0198,3_directo,306,2000,pierde,0,perdedora: «306» cambia una cifra de «305»
+medellin-20261127-0199,1_una,9,1000,pierde,0,perdedora: «9» cambia una cifra de «5»
+medellin-20261127-0200,4_directo,0305,5000,pierde,0,perdedora: «0305» cambia una cifra de «9305»
+medellin-20261127-0201,2_pata,02,2000,pierde,0,perdedora: «02» cambia una cifra de «05»
+medellin-20261127-0202,1_una,5,2000,gana,10000,ganadora: últimas 1 cifras «5» tal cual
+medellin-20261127-0203,2_pata,55,1500,pierde,0,perdedora: «55» cambia una cifra de «05»
+medellin-20261127-0204,4_directo,9305,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261127-0205,3_directo,305,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261127-0206,1_una,3,2500,pierde,0,perdedora: «3» cambia una cifra de «5»
+medellin-20261127-0207,3_combinado,309,3000,pierde,0,perdedora: «309» cambia una cifra de «305»
+medellin-20261127-0208,4_combinado,9308,800,pierde,0,perdedora: «9308» cambia una cifra de «9305»
+medellin-20261127-0209,2_pata,02,5000,pierde,0,perdedora: «02» cambia una cifra de «05»
+medellin-20261127-0210,4_directo,9308,5000,pierde,0,perdedora: «9308» cambia una cifra de «9305»

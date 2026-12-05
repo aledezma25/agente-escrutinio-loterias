@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+manizales-20261111-0001,1_una,1,1500,pierde,0,perdedora: «1» cambia una cifra de «9»
+manizales-20261111-0002,2_pata,93,1000,pierde,0,perdedora: «93» cambia una cifra de «99»
+manizales-20261111-0003,4_combinado,1199,2500,gana,520000,ganadora: permutación «1199» de «1199»
+manizales-20261111-0004,1_una,8,5000,pierde,0,perdedora: «8» cambia una cifra de «9»
+manizales-20261111-0005,4_combinado,1499,800,pierde,0,perdedora: «1499» cambia una cifra de «1199»
+manizales-20261111-0006,4_directo,1119,1500,pierde,0,perdedora: «1119» cambia una cifra de «1199»
+manizales-20261111-0007,4_combinado,1193,800,pierde,0,perdedora: «1193» cambia una cifra de «1199»
+manizales-20261111-0008,4_directo,1799,1500,pierde,0,perdedora: «1799» cambia una cifra de «1199»
+manizales-20261111-0009,3_combinado,189,2000,pierde,0,perdedora: «189» cambia una cifra de «199»
+manizales-20261111-0010,4_combinado,1199,600,gana,124800,"ganadora: últimas 4 cifras «1199» tal cual, valor mínimo exacto"
+manizales-20261111-0011,3_combinado,699,700,pierde,0,perdedora: «699» cambia una cifra de «199»
+manizales-20261111-0012,3_combinado,199,800,gana,66400,ganadora: permutación «199» de «199»
+manizales-20261111-0013,4_directo,1196,5000,pierde,0,perdedora: «1196» cambia una cifra de «1199»
+manizales-20261111-0014,4_combinado,1179,3000,pierde,0,perdedora: «1179» cambia una cifra de «1199»
+manizales-20261111-0015,4_combinado,1197,600,pierde,0,perdedora: «1197» cambia una cifra de «1199»
+manizales-20261111-0016,4_directo,1199,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261111-0017,1_una,0,10000,pierde,0,perdedora: «0» cambia una cifra de «9»
+manizales-20261111-0018,1_una,9,1500,gana,7500,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0019,4_directo,1999,2500,pierde,0,perdedora: «1999» cambia una cifra de «1199»
+manizales-20261111-0020,2_pata,97,2500,pierde,0,perdedora: «97» cambia una cifra de «99»
+manizales-20261111-0021,3_combinado,599,600,pierde,0,perdedora: «599» cambia una cifra de «199»
+manizales-20261111-0022,4_combinado,3199,800,pierde,0,perdedora: «3199» cambia una cifra de «1199»
+manizales-20261111-0023,2_pata,89,1000,pierde,0,perdedora: «89» cambia una cifra de «99»
+manizales-20261111-0024,4_combinado,1169,800,pierde,0,perdedora: «1169» cambia una cifra de «1199»
+manizales-20261111-0025,3_combinado,199,600,gana,49800,"ganadora: últimas 3 cifras «199» tal cual, valor mínimo exacto"
+manizales-20261111-0026,1_una,2,600,pierde,0,perdedora: «2» cambia una cifra de «9»
+manizales-20261111-0027,3_combinado,189,1500,pierde,0,perdedora: «189» cambia una cifra de «199»
+manizales-20261111-0028,4_directo,1139,2500,pierde,0,perdedora: «1139» cambia una cifra de «1199»
+manizales-20261111-0029,3_directo,199,2000,gana,800000,ganadora: últimas 3 cifras «199» tal cual
+manizales-20261111-0030,3_combinado,198,1000,pierde,0,perdedora: «198» cambia una cifra de «199»
+manizales-20261111-0031,4_directo,2199,5000,pierde,0,perdedora: «2199» cambia una cifra de «1199»
+manizales-20261111-0032,1_una,9,700,gana,3500,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0033,3_combinado,099,700,pierde,0,perdedora: «099» cambia una cifra de «199»
+manizales-20261111-0034,3_combinado,599,2000,pierde,0,perdedora: «599» cambia una cifra de «199»
+manizales-20261111-0035,2_pata,19,3000,pierde,0,perdedora: «19» cambia una cifra de «99»
+manizales-20261111-0036,3_combinado,699,1500,pierde,0,perdedora: «699» cambia una cifra de «199»
+manizales-20261111-0037,3_combinado,699,5000,pierde,0,perdedora: «699» cambia una cifra de «199»
+manizales-20261111-0038,3_directo,199,600,gana,240000,"ganadora: últimas 3 cifras «199» tal cual, valor mínimo exacto"
+manizales-20261111-0039,4_directo,5199,5000,pierde,0,perdedora: «5199» cambia una cifra de «1199»
+manizales-20261111-0040,2_pata,99,5000,gana,250000,ganadora: últimas 2 cifras «99» tal cual
+manizales-20261111-0041,3_directo,199,3000,gana,1200000,ganadora: últimas 3 cifras «199» tal cual
+manizales-20261111-0042,1_una,1,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+manizales-20261111-0043,3_combinado,099,600,pierde,0,perdedora: «099» cambia una cifra de «199»
+manizales-20261111-0044,3_directo,699,1000,pierde,0,perdedora: «699» cambia una cifra de «199»
+manizales-20261111-0045,1_una,0,1000,pierde,0,perdedora: «0» cambia una cifra de «9»
+manizales-20261111-0046,2_pata,69,3000,pierde,0,perdedora: «69» cambia una cifra de «99»
+manizales-20261111-0047,3_combinado,159,600,pierde,0,perdedora: «159» cambia una cifra de «199» (otro conjunto de cifras)
+manizales-20261111-0048,3_combinado,149,1000,pierde,0,perdedora: «149» cambia una cifra de «199»
+manizales-20261111-0049,1_una,7,5000,pierde,0,perdedora: «7» cambia una cifra de «9»
+manizales-20261111-0050,4_directo,6199,5000,pierde,0,perdedora: «6199» cambia una cifra de «1199»
+manizales-20261111-0051,3_directo,199,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261111-0052,2_pata,99,600,gana,30000,ganadora: últimas 2 cifras «99» tal cual
+manizales-20261111-0053,3_directo,198,600,pierde,0,perdedora: «198» cambia una cifra de «199»
+manizales-20261111-0054,4_directo,2199,600,pierde,0,perdedora: «2199» cambia una cifra de «1199»
+manizales-20261111-0055,2_pata,09,10000,pierde,0,perdedora: «09» cambia una cifra de «99»
+manizales-20261111-0056,4_combinado,7199,600,pierde,0,perdedora: «7199» cambia una cifra de «1199»
+manizales-20261111-0057,4_combinado,1191,600,pierde,0,perdedora: «1191» cambia una cifra de «1199»
+manizales-20261111-0058,4_combinado,1199,600,gana,124800,ganadora: permutación «1199» de «1199»
+manizales-20261111-0059,4_combinado,1599,700,pierde,0,perdedora: «1599» cambia una cifra de «1199»
+manizales-20261111-0060,3_combinado,399,1500,pierde,0,perdedora: «399» cambia una cifra de «199»
+manizales-20261111-0061,3_directo,195,600,pierde,0,perdedora: «195» cambia una cifra de «199»
+manizales-20261111-0062,4_combinado,1119,600,pierde,0,perdedora: «1119» cambia una cifra de «1199»
+manizales-20261111-0063,3_combinado,399,2000,pierde,0,perdedora: «399» cambia una cifra de «199»
+manizales-20261111-0064,3_directo,198,5000,pierde,0,perdedora: «198» cambia una cifra de «199»
+manizales-20261111-0065,3_directo,899,700,pierde,0,perdedora: «899» cambia una cifra de «199»
+manizales-20261111-0066,3_directo,099,600,pierde,0,perdedora: «099» cambia una cifra de «199»
+manizales-20261111-0067,1_una,9,3000,gana,15000,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0068,1_una,8,3000,pierde,0,perdedora: «8» cambia una cifra de «9»
+manizales-20261111-0069,3_combinado,991,600,gana,49800,ganadora: permutación «991» de «199»
+manizales-20261111-0070,4_directo,1199,1000,gana,4500000,ganadora: últimas 4 cifras «1199» tal cual
+manizales-20261111-0071,2_pata,09,700,pierde,0,perdedora: «09» cambia una cifra de «99»
+manizales-20261111-0072,2_pata,99,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261111-0073,3_directo,192,10000,pierde,0,perdedora: «192» cambia una cifra de «199»
+manizales-20261111-0074,1_una,9,2500,gana,12500,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0075,1_una,2,600,pierde,0,perdedora: «2» cambia una cifra de «9»
+manizales-20261111-0076,2_pata,93,600,pierde,0,perdedora: «93» cambia una cifra de «99»
+manizales-20261111-0077,3_combinado,199,1000,gana,83000,ganadora: permutación «199» de «199»
+manizales-20261111-0078,4_directo,1299,2000,pierde,0,perdedora: «1299» cambia una cifra de «1199»
+manizales-20261111-0079,3_directo,199,800,gana,320000,ganadora: últimas 3 cifras «199» tal cual
+manizales-20261111-0080,4_directo,1599,1000,pierde,0,perdedora: «1599» cambia una cifra de «1199»
+manizales-20261111-0081,1_una,8,1000,pierde,0,perdedora: «8» cambia una cifra de «9»
+manizales-20261111-0082,4_combinado,1919,3000,gana,624000,ganadora: permutación «1919» de «1199»
+manizales-20261111-0083,2_pata,99,800,gana,40000,ganadora: últimas 2 cifras «99» tal cual
+manizales-20261111-0084,3_directo,194,2000,pierde,0,perdedora: «194» cambia una cifra de «199»
+manizales-20261111-0085,2_pata,99,600,gana,30000,ganadora: últimas 2 cifras «99» tal cual
+manizales-20261111-0086,1_una,7,600,pierde,0,perdedora: «7» cambia una cifra de «9»
+manizales-20261111-0087,3_combinado,195,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+manizales-20261111-0088,4_directo,1199,3000,gana,13500000,ganadora: últimas 4 cifras «1199» tal cual
+manizales-20261111-0089,4_directo,1194,800,pierde,0,perdedora: «1194» cambia una cifra de «1199»
+manizales-20261111-0090,1_una,9,800,gana,4000,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0091,2_pata,29,2000,pierde,0,perdedora: «29» cambia una cifra de «99»
+manizales-20261111-0092,1_una,6,2000,pierde,0,perdedora: «6» cambia una cifra de «9»
+manizales-20261111-0093,4_combinado,1196,600,pierde,0,perdedora: «1196» cambia una cifra de «1199»
+manizales-20261111-0094,4_directo,1699,1000,pierde,0,perdedora: «1699» cambia una cifra de «1199»
+manizales-20261111-0095,3_directo,189,2500,pierde,0,perdedora: «189» cambia una cifra de «199»
+manizales-20261111-0096,1_una,9,5000,gana,25000,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0097,1_una,5,1000,pierde,0,perdedora: «5» cambia una cifra de «9»
+manizales-20261111-0098,2_pata,90,5000,pierde,0,perdedora: «90» cambia una cifra de «99»
+manizales-20261111-0099,4_combinado,3199,1000,pierde,0,perdedora: «3199» cambia una cifra de «1199»
+manizales-20261111-0100,4_combinado,1197,2500,pierde,0,perdedora: «1197» cambia una cifra de «1199»
+manizales-20261111-0101,2_pata,49,600,pierde,0,perdedora: «49» cambia una cifra de «99»
+manizales-20261111-0102,3_combinado,991,1000,gana,83000,ganadora: permutación «991» de «199»
+manizales-20261111-0103,2_pata,79,800,pierde,0,perdedora: «79» cambia una cifra de «99»
+manizales-20261111-0104,4_combinado,1109,5000,pierde,0,perdedora: «1109» cambia una cifra de «1199»
+manizales-20261111-0105,1_una,8,2500,pierde,0,perdedora: «8» cambia una cifra de «9»
+manizales-20261111-0106,3_directo,198,3000,pierde,0,perdedora: «198» cambia una cifra de «199»
+manizales-20261111-0107,3_directo,189,1000,pierde,0,perdedora: «189» cambia una cifra de «199»
+manizales-20261111-0108,3_directo,199,1000,gana,400000,ganadora: últimas 3 cifras «199» tal cual
+manizales-20261111-0109,1_una,7,1500,pierde,0,perdedora: «7» cambia una cifra de «9»
+manizales-20261111-0110,4_directo,1199,600,gana,2700000,ganadora: últimas 4 cifras «1199» tal cual
+manizales-20261111-0111,3_directo,199,2500,gana,1000000,ganadora: últimas 3 cifras «199» tal cual
+manizales-20261111-0112,2_pata,09,10000,pierde,0,perdedora: «09» cambia una cifra de «99»
+manizales-20261111-0113,3_directo,192,2500,pierde,0,perdedora: «192» cambia una cifra de «199»
+manizales-20261111-0114,4_directo,9199,2500,pierde,0,perdedora: «9199» cambia una cifra de «1199»
+manizales-20261111-0115,4_directo,1399,1500,pierde,0,perdedora: «1399» cambia una cifra de «1199»
+manizales-20261111-0116,3_directo,919,600,pierde,0,"perdedora: «919» es permutación de «199», pero la modalidad exige el mismo orden"
+manizales-20261111-0117,3_directo,199,1000,gana,400000,ganadora: últimas 3 cifras «199» tal cual
+manizales-20261111-0118,3_directo,699,700,pierde,0,perdedora: «699» cambia una cifra de «199»
+manizales-20261111-0119,3_directo,199,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261111-0120,2_pata,92,600,pierde,0,perdedora: «92» cambia una cifra de «99»
+manizales-20261111-0121,4_combinado,1190,800,pierde,0,perdedora: «1190» cambia una cifra de «1199»
+manizales-20261111-0122,3_directo,190,10000,pierde,0,perdedora: «190» cambia una cifra de «199»
+manizales-20261111-0123,3_directo,499,600,pierde,0,perdedora: «499» cambia una cifra de «199»
+manizales-20261111-0124,2_pata,19,600,pierde,0,perdedora: «19» cambia una cifra de «99»
+manizales-20261111-0125,3_combinado,189,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+manizales-20261111-0126,3_combinado,198,10000,pierde,0,perdedora: «198» cambia una cifra de «199»
+manizales-20261111-0127,4_combinado,1179,3000,pierde,0,perdedora: «1179» cambia una cifra de «1199»
+manizales-20261111-0128,4_directo,1189,800,pierde,0,perdedora: «1189» cambia una cifra de «1199»
+manizales-20261111-0129,4_directo,1192,1500,pierde,0,perdedora: «1192» cambia una cifra de «1199»
+manizales-20261111-0130,1_una,9,5000,gana,25000,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0131,4_combinado,1139,2000,pierde,0,perdedora: «1139» cambia una cifra de «1199»
+manizales-20261111-0132,3_combinado,899,1000,pierde,0,perdedora: «899» cambia una cifra de «199»
+manizales-20261111-0133,1_una,6,1000,pierde,0,perdedora: «6» cambia una cifra de «9»
+manizales-20261111-0134,4_directo,1199,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+manizales-20261111-0135,3_directo,159,2000,pierde,0,perdedora: «159» cambia una cifra de «199»
+manizales-20261111-0136,2_pata,93,1000,pierde,0,perdedora: «93» cambia una cifra de «99»
+manizales-20261111-0137,1_una,6,2000,pierde,0,perdedora: «6» cambia una cifra de «9»
+manizales-20261111-0138,4_directo,1199,600,gana,2700000,ganadora: últimas 4 cifras «1199» tal cual
+manizales-20261111-0139,2_pata,69,5000,pierde,0,perdedora: «69» cambia una cifra de «99»
+manizales-20261111-0140,1_una,9,600,gana,3000,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0141,4_directo,1196,2000,pierde,0,perdedora: «1196» cambia una cifra de «1199»
+manizales-20261111-0142,3_combinado,191,5000,pierde,0,perdedora: «191» cambia una cifra de «199»
+manizales-20261111-0143,3_directo,191,3000,pierde,0,perdedora: «191» cambia una cifra de «199»
+manizales-20261111-0144,3_combinado,499,10000,pierde,0,perdedora: «499» cambia una cifra de «199»
+manizales-20261111-0145,4_directo,1499,2000,pierde,0,perdedora: «1499» cambia una cifra de «1199»
+manizales-20261111-0146,4_directo,1099,10000,pierde,0,perdedora: «1099» cambia una cifra de «1199»
+manizales-20261111-0147,4_combinado,3199,600,pierde,0,perdedora: «3199» cambia una cifra de «1199»
+manizales-20261111-0148,4_combinado,0199,10000,pierde,0,perdedora: «0199» cambia una cifra de «1199»
+manizales-20261111-0149,1_una,3,700,pierde,0,perdedora: «3» cambia una cifra de «9»
+manizales-20261111-0150,1_una,5,700,pierde,0,perdedora: «5» cambia una cifra de «9»
+manizales-20261111-0151,4_combinado,2199,2000,pierde,0,perdedora: «2199» cambia una cifra de «1199»
+manizales-20261111-0152,4_directo,4199,1000,pierde,0,perdedora: «4199» cambia una cifra de «1199»
+manizales-20261111-0153,4_combinado,9911,1000,gana,208000,ganadora: permutación «9911» de «1199»
+manizales-20261111-0154,4_combinado,1991,700,gana,145600,ganadora: permutación «1991» de «1199»
+manizales-20261111-0155,4_combinado,9119,600,gana,124800,ganadora: permutación «9119» de «1199»
+manizales-20261111-0156,1_una,5,3000,pierde,0,perdedora: «5» cambia una cifra de «9»
+manizales-20261111-0157,3_directo,899,3000,pierde,0,perdedora: «899» cambia una cifra de «199»
+manizales-20261111-0158,3_combinado,198,800,pierde,0,perdedora: «198» cambia una cifra de «199»
+manizales-20261111-0159,2_pata,96,700,pierde,0,perdedora: «96» cambia una cifra de «99»
+manizales-20261111-0160,2_pata,99,2500,gana,125000,ganadora: últimas 2 cifras «99» tal cual
+manizales-20261111-0161,4_directo,1199,600,gana,2700000,"ganadora: últimas 4 cifras «1199» tal cual, valor mínimo exacto"
+manizales-20261111-0162,4_combinado,1194,1500,pierde,0,perdedora: «1194» cambia una cifra de «1199»
+manizales-20261111-0163,4_directo,1199,1500,gana,6750000,ganadora: últimas 4 cifras «1199» tal cual
+manizales-20261111-0164,3_directo,899,600,pierde,0,perdedora: «899» cambia una cifra de «199»
+manizales-20261111-0165,3_combinado,499,800,pierde,0,perdedora: «499» cambia una cifra de «199»
+manizales-20261111-0166,4_directo,1198,3000,pierde,0,perdedora: «1198» cambia una cifra de «1199»
+manizales-20261111-0167,3_combinado,190,600,pierde,0,perdedora: «190» cambia una cifra de «199»
+manizales-20261111-0168,4_combinado,9191,2500,gana,520000,ganadora: permutación «9191» de «1199»
+manizales-20261111-0169,4_directo,1195,1000,pierde,0,perdedora: «1195» cambia una cifra de «1199»
+manizales-20261111-0170,2_pata,19,700,pierde,0,perdedora: «19» cambia una cifra de «99»
+manizales-20261111-0171,1_una,9,2500,gana,12500,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0172,3_directo,499,700,pierde,0,perdedora: «499» cambia una cifra de «199»
+manizales-20261111-0173,4_directo,9119,1000,pierde,0,"perdedora: «9119» es permutación de «1199», pero la modalidad exige el mismo orden"
+manizales-20261111-0174,2_pata,19,3000,pierde,0,perdedora: «19» cambia una cifra de «99»
+manizales-20261111-0175,2_pata,96,1000,pierde,0,perdedora: «96» cambia una cifra de «99»
+manizales-20261111-0176,3_directo,190,3000,pierde,0,perdedora: «190» cambia una cifra de «199»
+manizales-20261111-0177,4_combinado,2199,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+manizales-20261111-0178,4_combinado,1699,2500,pierde,0,perdedora: «1699» cambia una cifra de «1199»
+manizales-20261111-0179,3_combinado,139,600,pierde,0,perdedora: «139» cambia una cifra de «199»
+manizales-20261111-0180,4_directo,1199,600,gana,2700000,ganadora: últimas 4 cifras «1199» tal cual
+manizales-20261111-0181,3_combinado,197,5000,pierde,0,perdedora: «197» cambia una cifra de «199»
+manizales-20261111-0182,2_pata,59,600,pierde,0,perdedora: «59» cambia una cifra de «99»
+manizales-20261111-0183,3_directo,899,5000,pierde,0,perdedora: «899» cambia una cifra de «199»
+manizales-20261111-0184,3_directo,139,1000,pierde,0,perdedora: «139» cambia una cifra de «199»
+manizales-20261111-0185,4_combinado,1299,5000,pierde,0,perdedora: «1299» cambia una cifra de «1199»
+manizales-20261111-0186,3_combinado,899,1000,pierde,0,perdedora: «899» cambia una cifra de «199»
+manizales-20261111-0187,4_directo,1193,600,pierde,0,perdedora: «1193» cambia una cifra de «1199»
+manizales-20261111-0188,3_directo,899,1500,pierde,0,perdedora: «899» cambia una cifra de «199»
+manizales-20261111-0189,3_combinado,189,1500,pierde,0,perdedora: «189» cambia una cifra de «199»
+manizales-20261111-0190,1_una,9,600,gana,3000,"ganadora: últimas 1 cifras «9» tal cual, valor mínimo exacto"
+manizales-20261111-0191,2_pata,99,600,gana,30000,ganadora: últimas 2 cifras «99» tal cual
+manizales-20261111-0192,1_una,9,1500,gana,7500,ganadora: últimas 1 cifras «9» tal cual
+manizales-20261111-0193,3_combinado,197,5000,pierde,0,perdedora: «197» cambia una cifra de «199»
+manizales-20261111-0194,2_pata,97,5000,pierde,0,perdedora: «97» cambia una cifra de «99»
+manizales-20261111-0195,4_combinado,1199,800,gana,166400,ganadora: permutación «1199» de «1199»
+manizales-20261111-0196,4_combinado,1198,10000,pierde,0,perdedora: «1198» cambia una cifra de «1199»
+manizales-20261111-0197,1_una,1,10000,pierde,0,perdedora: «1» cambia una cifra de «9»
+manizales-20261111-0198,4_combinado,1159,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+manizales-20261111-0199,3_combinado,199,2000,gana,166000,ganadora: permutación «199» de «199»
+manizales-20261111-0200,2_pata,91,2500,pierde,0,perdedora: «91» cambia una cifra de «99»
+manizales-20261111-0201,4_combinado,1192,1000,pierde,0,perdedora: «1192» cambia una cifra de «1199»
+manizales-20261111-0202,2_pata,99,600,gana,30000,"ganadora: últimas 2 cifras «99» tal cual, valor mínimo exacto"
+manizales-20261111-0203,4_combinado,1109,1000,pierde,0,perdedora: «1109» cambia una cifra de «1199» (otro conjunto de cifras)
+manizales-20261111-0204,3_combinado,139,800,pierde,0,perdedora: «139» cambia una cifra de «199»
+manizales-20261111-0205,3_directo,899,1000,pierde,0,perdedora: «899» cambia una cifra de «199»
+manizales-20261111-0206,1_una,4,600,pierde,0,perdedora: «4» cambia una cifra de «9»
+manizales-20261111-0207,4_directo,1499,3000,pierde,0,perdedora: «1499» cambia una cifra de «1199»
+manizales-20261111-0208,4_directo,1199,1000,gana,4500000,ganadora: últimas 4 cifras «1199» tal cual
+manizales-20261111-0209,3_combinado,919,700,gana,58100,ganadora: permutación «919» de «199»
+manizales-20261111-0210,2_pata,99,2500,gana,125000,ganadora: últimas 2 cifras «99» tal cual

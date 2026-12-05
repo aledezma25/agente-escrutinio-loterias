@@ -1,0 +1,84 @@
+{
+ "modelo": "gemini-3.5-flash-lite",
+ "laboratorio": "",
+ "fecha": "2026-12-05",
+ "parametros": {
+  "thinking_config": {
+   "thinking_level": "minimal"
+  },
+  "max_tokens": 512,
+  "timeout": 60,
+  "max_retries": 2
+ },
+ "versiones": {
+  "langchain": "1.5.0",
+  "langchain-core": "1.8.0",
+  "langgraph": "1.2.22",
+  "langchain-anthropic": "1.7.10",
+  "langchain-google-genai": "4.5.0",
+  "langchain-openai": "1.8.0",
+  "pydantic": "2.14.4"
+ },
+ "simulado": false,
+ "indice": {
+  "249c1a5c94da9878f315": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "db7e6d9fac168c032582": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 1 de diciembre de 2026 (2026-"
+  },
+  "d3071db256c5d5f7f16d": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 19 de noviembre de 2026 (2026-11-19)\nF"
+  }
+ },
+ "respuestas": {
+  "249c1a5c94da9878f315": [
+   {
+    "fecha": "2026-12-05T11:39:08",
+    "intento": 1,
+    "texto": "{\n  \"publicado\": true,\n  \"numero\": \"4521\",\n  \"serie\": \"087\",\n  \"fragmento_evidencia\": \"Premio mayor 4521 Serie 087\"\n}",
+    "llamadas": [],
+    "tokens_entrada": 288,
+    "tokens_salida": 56,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.682,
+    "stop_reason": "STOP",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "db7e6d9fac168c032582": [
+   {
+    "fecha": "2026-12-05T11:39:11",
+    "intento": 1,
+    "texto": "{\n  \"publicado\": true,\n  \"numero\": \"1450\",\n  \"serie\": \"276\",\n  \"fragmento_evidencia\": \"PREMIO MAYOR: 1450 SERIE 276\"\n}",
+    "llamadas": [],
+    "tokens_entrada": 571,
+    "tokens_salida": 60,
+    "tokens_razonamiento": 0,
+    "latencia_s": 2.388,
+    "stop_reason": "STOP",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "d3071db256c5d5f7f16d": [
+   {
+    "fecha": "2026-12-05T11:39:11",
+    "intento": 1,
+    "texto": "{\n  \"publicado\": false,\n  \"numero\": null,\n  \"serie\": null,\n  \"fragmento_evidencia\": null\n}",
+    "llamadas": [],
+    "tokens_entrada": 214,
+    "tokens_salida": 35,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.856,
+    "stop_reason": "STOP",
+    "stop_details": null,
+    "error": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,4364 @@
+{
+ "modelo": "gpt-6-luna",
+ "laboratorio": "",
+ "fecha": "2026-12-05",
+ "parametros": {
+  "reasoning_effort": "none",
+  "max_tokens": 512,
+  "timeout": 60,
+  "max_retries": 2
+ },
+ "versiones": {
+  "langchain": "1.5.0",
+  "langchain-core": "1.8.0",
+  "langgraph": "1.2.22",
+  "langchain-anthropic": "1.7.10",
+  "langchain-google-genai": "4.5.0",
+  "langchain-openai": "1.8.0",
+  "pydantic": "2.14.4"
+ },
+ "simulado": false,
+ "indice": {
+  "c23dc66de6893318fe93": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "7c46c16407dbb910a2e8": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "2c054ef9958ececf47db": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 2 de diciembre de 2026 (2026-"
+  },
+  "2ef80f2a2734244d6f88": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 2 de diciembre de 2026 (2026-"
+  },
+  "6a4ce95685c9f62ab0ca": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 19 de noviembre de 2026 (2026-11-19)\nF"
+  },
+  "f2e483d4f258584ee965": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 19 de noviembre de 2026 (2026-11-19)\nF"
+  },
+  "6c793fb01e8ff771bff7": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 1 de diciembre de 2026 (2026-"
+  },
+  "21ab567e68aa7e9d1acc": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 1 de diciembre de 2026 (2026-"
+  },
+  "a2a8a01f078ff00b4fa8": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 30 de noviembre de 2026 (20"
+  },
+  "5e63b9a1ed91724bbb0b": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 30 de noviembre de 2026 (20"
+  },
+  "7124ee32a32efdd6e5d7": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 3 de diciembre de 2026 (2026-12-03)\nFu"
+  },
+  "fd37b140048b89b5e6cf": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 3 de diciembre de 2026 (2026-12-03)\nFu"
+  },
+  "ac97e5fb2f187534bae4": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 18 de noviembre de 2026 (2026"
+  },
+  "e5e57c4e60b6933ce9d8": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 7 de diciembre de 2026 (202"
+  },
+  "affdb42fed9f7f8d6863": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 20 de noviembre de 2026 (2026-11-"
+  },
+  "064d4630373cfce3ef50": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 20 de noviembre de 2026 (2026-11-"
+  },
+  "e1100e7f64e831d1c6da": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 3 de noviembre de 2026 (2026-"
+  },
+  "102f91ec1b1c6493e0f7": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 3 de noviembre de 2026 (2026-"
+  },
+  "70631307ab2425a43f40": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (20"
+  },
+  "e3ee9538cfa12ee191f1": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (20"
+  },
+  "cb8d2675d7945da5dca5": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (2026-"
+  },
+  "8e34fe1444b439e4003b": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (2026-"
+  },
+  "b099d764d241a3c14ef1": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 10 de diciembre de 2026 (2026-12-10)\nF"
+  },
+  "8f5ec275a5a15de6a441": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 10 de diciembre de 2026 (2026-12-10)\nF"
+  },
+  "27172ba3ec3fddb1652b": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "b1c932a654af81793e03": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "8ac304d18d71d28742af": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "0236f54a750db787817d": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 2 de diciembre de 2026 (2026-"
+  },
+  "e0a6162ea34ec089fc62": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 2 de diciembre de 2026 (2026-"
+  },
+  "ebe80634023f7a5a7672": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 19 de noviembre de 2026 (2026-11-19)\nF"
+  },
+  "2be710b456e916637f3c": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 19 de noviembre de 2026 (2026-11-19)\nF"
+  },
+  "bf9eaabd457bd98f8276": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 1 de diciembre de 2026 (2026-"
+  },
+  "307cf5f1aaea7ccc7ee2": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 1 de diciembre de 2026 (2026-"
+  },
+  "a38d12658abfd6f0ec06": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 30 de noviembre de 2026 (20"
+  },
+  "83e7ec406a5116178195": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 30 de noviembre de 2026 (20"
+  },
+  "c11516dce53f85fdf2bd": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 3 de diciembre de 2026 (2026-12-03)\nFu"
+  },
+  "726219ee955012907ce0": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 3 de diciembre de 2026 (2026-12-03)\nFu"
+  },
+  "0c9a5167c8ef8bf24c06": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 18 de noviembre de 2026 (2026"
+  },
+  "c51109ed1b1889836bfe": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 7 de diciembre de 2026 (202"
+  },
+  "944042fc99255216eefd": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 20 de noviembre de 2026 (2026-11-"
+  },
+  "6b78ad4030570a0b3e72": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 20 de noviembre de 2026 (2026-11-"
+  },
+  "c8ed654d11f60a243f77": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 3 de noviembre de 2026 (2026-"
+  },
+  "c9b034b4cc9dc15c816b": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 3 de noviembre de 2026 (2026-"
+  },
+  "55e3179285a15b8e2c07": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (20"
+  },
+  "41bbb24f8228e5c8b9e1": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (20"
+  },
+  "eb1a725131258a3752eb": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (2026-"
+  },
+  "fd84acffa3a03d73d7b4": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (2026-"
+  },
+  "37de63e4aadb819661ba": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 10 de diciembre de 2026 (2026-12-10)\nF"
+  },
+  "570c906188440be770c2": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 10 de diciembre de 2026 (2026-12-10)\nF"
+  },
+  "77ffb56d676bf0d73630": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "eef6b9ab3ff39fb5cc3b": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 9 de noviembre de 2026 (202"
+  },
+  "4a8e304a02c3b3e4c9c7": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 2 de diciembre de 2026 (2026-"
+  },
+  "f7c1022e65f855926784": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 2 de diciembre de 2026 (2026-"
+  },
+  "0ddbcf0fc66052e2f11f": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 19 de noviembre de 2026 (2026-11-19)\nF"
+  },
+  "0364f9eb16573b2bad02": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 19 de noviembre de 2026 (2026-11-19)\nF"
+  },
+  "7b4dfce7d5ef027e2007": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 1 de diciembre de 2026 (2026-"
+  },
+  "2f32664e3b5812351967": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 1 de diciembre de 2026 (2026-"
+  },
+  "0e21e4915b5b55b6f37f": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 30 de noviembre de 2026 (20"
+  },
+  "ca51e42d5b36e799841f": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 30 de noviembre de 2026 (20"
+  },
+  "be496412d87f2419376e": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 3 de diciembre de 2026 (2026-12-03)\nFu"
+  },
+  "1aa6e88fe822539deb13": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 3 de diciembre de 2026 (2026-12-03)\nFu"
+  },
+  "1b5a7140b057d0336951": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 18 de noviembre de 2026 (2026"
+  },
+  "76e1472118380b66fc62": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 7 de diciembre de 2026 (202"
+  },
+  "7eb9f31cbe0f5a81e7fc": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 20 de noviembre de 2026 (2026-11-"
+  },
+  "cbec841744a0517c91d4": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 20 de noviembre de 2026 (2026-11-"
+  },
+  "958e1e423e275ac8db74": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 3 de noviembre de 2026 (2026-"
+  },
+  "14067aae520ba16f6876": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 3 de noviembre de 2026 (2026-"
+  },
+  "4247583604ee3176da51": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (20"
+  },
+  "76f9c104fc59e211df2c": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (20"
+  },
+  "51f6d8389e9737323faf": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (2026-"
+  },
+  "b89117b566f26cf001c2": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 9 de diciembre de 2026 (2026-"
+  },
+  "c1c5895e1359cddd4b05": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 10 de diciembre de 2026 (2026-12-10)\nF"
+  },
+  "3f8fc87ac310d2076789": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 10 de diciembre de 2026 (2026-12-10)\nF"
+  },
+  "4530e02735e8437c9c20": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 11 de diciembre de 2026 (2026-12-"
+  },
+  "b91b6c38b7a439410eb2": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 11 de diciembre de 2026 (2026-12-"
+  },
+  "da46ff8949483ab872c3": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 23 de noviembre de 2026 (20"
+  },
+  "64b1f5edc2a1ecdf5bf6": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Cundinamarca (código cundinamarca)\nFecha del sorteo pedido: lunes 23 de noviembre de 2026 (20"
+  },
+  "f3c47fee7b856e82599b": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 10 de noviembre de 2026 (2026"
+  },
+  "6164d9158b6272412cae": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 10 de noviembre de 2026 (2026"
+  },
+  "c9c9353ab58f0fc37da4": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 24 de noviembre de 2026 (2026"
+  },
+  "f27c523ef292139af996": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 24 de noviembre de 2026 (2026"
+  },
+  "b6c083df0ef831a61053": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 11 de noviembre de 2026 (2026"
+  },
+  "29028f767df120e8c48c": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 11 de noviembre de 2026 (2026"
+  },
+  "324397c23b466beda60a": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 25 de noviembre de 2026 (2026"
+  },
+  "0b6cdab4756b33923ad0": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Manizales (código manizales)\nFecha del sorteo pedido: miércoles 25 de noviembre de 2026 (2026"
+  },
+  "ec7526fc4622fe7e4095": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 12 de noviembre de 2026 (2026-11-12)\nF"
+  },
+  "dc65b9257fa5574dc6c1": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 12 de noviembre de 2026 (2026-11-12)\nF"
+  },
+  "c9ffbb54df5f2cb48084": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 26 de noviembre de 2026 (2026-11-26)\nF"
+  },
+  "7117b1917e6d277819b1": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Bogotá (código bogota)\nFecha del sorteo pedido: jueves 26 de noviembre de 2026 (2026-11-26)\nF"
+  },
+  "91cb775d1892601f7e22": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 13 de noviembre de 2026 (2026-11-"
+  },
+  "b376d68a306811f72137": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 13 de noviembre de 2026 (2026-11-"
+  },
+  "d5edd32ba56dd1bbfc9f": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 27 de noviembre de 2026 (2026-11-"
+  },
+  "702ad01fb2f86813fd00": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 27 de noviembre de 2026 (2026-11-"
+  },
+  "1f1764b5be8c69be234d": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 4 de diciembre de 2026 (2026-12-0"
+  },
+  "9e407264f5da070d693f": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de Medellín (código medellin)\nFecha del sorteo pedido: viernes 4 de diciembre de 2026 (2026-12-0"
+  },
+  "342debf9d67ae8ebbc95": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 17 de noviembre de 2026 (2026"
+  },
+  "6e9f6629b5ceecb4fd68": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Lotería pedida: Lotería de la Cruz Roja (código cruz_roja)\nFecha del sorteo pedido: martes 17 de noviembre de 2026 (2026"
+  }
+ },
+ "respuestas": {
+  "c23dc66de6893318fe93": [
+   {
+    "fecha": "2026-12-05T11:44:45",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Sorteo 4744 · Lunes 09/11/2026 Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 54,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.513,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:45",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.368,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:04",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.894,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "7c46c16407dbb910a2e8": [
+   {
+    "fecha": "2026-12-05T11:44:46",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.327,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:46",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.155,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:06",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.242,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "2c054ef9958ececf47db": [
+   {
+    "fecha": "2026-12-05T11:44:48",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Resultados Lotería de Manizales Sorteo 4857 Fecha 2026-12-02 Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 59,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.532,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:47",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Resultados Lotería de Manizales Sorteo 4857 Fecha 2026-12-02 Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 59,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.022,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:07",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.967,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "2ef80f2a2734244d6f88": [
+   {
+    "fecha": "2026-12-05T11:44:49",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.094,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:48",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.355,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:08",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.05,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "6a4ce95685c9f62ab0ca": [
+   {
+    "fecha": "2026-12-05T11:44:50",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.231,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:49",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.045,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:09",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.007,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "f2e483d4f258584ee965": [
+   {
+    "fecha": "2026-12-05T11:44:51",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.145,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:50",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.004,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:10",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.882,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "6c793fb01e8ff771bff7": [
+   {
+    "fecha": "2026-12-05T11:44:53",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 704,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.269,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:14",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 704,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.935,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:21",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"Sorteo No. 2997 del martes 1 de diciembre de 2026\\nPREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 704,
+    "tokens_salida": 62,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.185,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "21ab567e68aa7e9d1acc": [
+   {
+    "fecha": "2026-12-05T11:44:54",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.193,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:15",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.91,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:23",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.12,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "a2a8a01f078ff00b4fa8": [
+   {
+    "fecha": "2026-12-05T11:44:55",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Sorteo 4747 · Lunes 30/11/2026 Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 54,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.167,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:52",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.139,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:11",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.166,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "5e63b9a1ed91724bbb0b": [
+   {
+    "fecha": "2026-12-05T11:44:56",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.194,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:53",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.946,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:12",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.881,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "7124ee32a32efdd6e5d7": [
+   {
+    "fecha": "2026-12-05T11:44:57",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"114\",\"fragmento_evidencia\":\"Resultados del jueves 3 de diciembre de 2026 Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.079,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:54",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"114\",\"fragmento_evidencia\":\"Resultados del jueves 3 de diciembre de 2026 Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.185,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:13",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"114\",\"fragmento_evidencia\":\"Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 40,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.257,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "fd37b140048b89b5e6cf": [
+   {
+    "fecha": "2026-12-05T11:44:59",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.57,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:55",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.023,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:14",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.039,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "ac97e5fb2f187534bae4": [
+   {
+    "fecha": "2026-12-05T11:45:00",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.236,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:56",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.174,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:15",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.895,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "e5e57c4e60b6933ce9d8": [
+   {
+    "fecha": "2026-12-05T11:45:01",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.057,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:57",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.096,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:16",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.101,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "affdb42fed9f7f8d6863": [
+   {
+    "fecha": "2026-12-05T11:45:03",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Sorteo 4675 20 NOV 2026 Premio Mayor 3377 Serie 064 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 56,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.25,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:16",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Sorteo 4675 20 NOV 2026 Premio Mayor 3377 Serie 064 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 56,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.068,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:24",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Sorteo 4675 20 NOV 2026 Premio Mayor 3377 Serie 064 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 56,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.929,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "064d4630373cfce3ef50": [
+   {
+    "fecha": "2026-12-05T11:45:04",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 545,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.983,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:17",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 545,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.036,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:25",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 545,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.092,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "e1100e7f64e831d1c6da": [
+   {
+    "fecha": "2026-12-05T11:45:05",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 617,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.19,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:51:58",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 617,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.107,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:17",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 617,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.911,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "102f91ec1b1c6493e0f7": [
+   {
+    "fecha": "2026-12-05T11:45:06",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.057,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:00",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.261,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:18",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.056,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "70631307ab2425a43f40": [
+   {
+    "fecha": "2026-12-05T11:45:07",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.929,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:00",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.853,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:19",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.883,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "e3ee9538cfa12ee191f1": [
+   {
+    "fecha": "2026-12-05T11:45:08",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.11,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:01",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.005,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:20",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.185,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "cb8d2675d7945da5dca5": [
+   {
+    "fecha": "2026-12-05T11:45:10",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.389,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:19",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Resultados Lotería de Manizales Sorteo 4858 Fecha 2026-12-09 Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 59,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.722,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:26",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.873,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "8e34fe1444b439e4003b": [
+   {
+    "fecha": "2026-12-05T11:45:11",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Lotería de Manizales: resultado del miércoles 9 de diciembre de 2026 El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 499,
+    "tokens_salida": 66,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.262,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:20",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Lotería de Manizales: resultado del miércoles 9 de diciembre de 2026 El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 499,
+    "tokens_salida": 66,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.181,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:45:27",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Lotería de Manizales: resultado del miércoles 9 de diciembre de 2026 El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 499,
+    "tokens_salida": 66,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.996,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "b099d764d241a3c14ef1": [
+   {
+    "fecha": "2026-12-05T11:45:12",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 486,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.875,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:02",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 486,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.934,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:21",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 486,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.978,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "8f5ec275a5a15de6a441": [
+   {
+    "fecha": "2026-12-05T11:45:13",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.204,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:03",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.913,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:22",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.917,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "27172ba3ec3fddb1652b": [
+   {
+    "fecha": "2026-12-05T11:48:41",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 415,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.355,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "b1c932a654af81793e03": [
+   {
+    "fecha": "2026-12-05T11:52:23",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 663,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.857,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:50",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 663,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.892,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:15",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 663,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.846,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "8ac304d18d71d28742af": [
+   {
+    "fecha": "2026-12-05T11:52:24",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.029,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:51",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.889,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:16",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.853,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "0236f54a750db787817d": [
+   {
+    "fecha": "2026-12-05T11:52:26",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 650,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.433,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:52",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 650,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.009,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:17",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 650,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.932,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "e0a6162ea34ec089fc62": [
+   {
+    "fecha": "2026-12-05T11:52:27",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.296,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:53",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.9,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:18",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.922,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "ebe80634023f7a5a7672": [
+   {
+    "fecha": "2026-12-05T11:52:28",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 648,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.901,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:54",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 648,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.248,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:19",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 648,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.909,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "2be710b456e916637f3c": [
+   {
+    "fecha": "2026-12-05T11:52:29",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.018,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:55",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.759,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:20",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.892,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "bf9eaabd457bd98f8276": [
+   {
+    "fecha": "2026-12-05T11:52:32",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 875,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 3.525,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:56",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 875,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.931,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:21",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 875,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.848,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "307cf5f1aaea7ccc7ee2": [
+   {
+    "fecha": "2026-12-05T11:52:33",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.902,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:57",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.124,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:22",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.983,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "a38d12658abfd6f0ec06": [
+   {
+    "fecha": "2026-12-05T11:52:34",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 663,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.134,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:52:58",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 663,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.325,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:23",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 663,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.985,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "83e7ec406a5116178195": [
+   {
+    "fecha": "2026-12-05T11:52:35",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.988,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:00",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.992,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:24",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.928,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "c11516dce53f85fdf2bd": [
+   {
+    "fecha": "2026-12-05T11:52:36",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"114\",\"fragmento_evidencia\":\"Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 648,
+    "tokens_salida": 40,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.852,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:00",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"114\",\"fragmento_evidencia\":\"Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 648,
+    "tokens_salida": 40,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.797,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:25",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"114\",\"fragmento_evidencia\":\"Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 648,
+    "tokens_salida": 40,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.906,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "726219ee955012907ce0": [
+   {
+    "fecha": "2026-12-05T11:52:37",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.873,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:02",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.84,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:26",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.936,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "0c9a5167c8ef8bf24c06": [
+   {
+    "fecha": "2026-12-05T11:52:38",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.748,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:03",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.103,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:26",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.829,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "c51109ed1b1889836bfe": [
+   {
+    "fecha": "2026-12-05T11:52:39",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.842,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:04",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.048,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:27",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 632,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.893,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "944042fc99255216eefd": [
+   {
+    "fecha": "2026-12-05T11:52:40",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Sorteo 4675 20 NOV 2026 Premio Mayor 3377 Serie 064 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 646,
+    "tokens_salida": 56,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.279,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:05",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Sorteo 4675 20 NOV 2026 Premio Mayor 3377 Serie 064 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 646,
+    "tokens_salida": 56,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.925,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:28",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Premio Mayor 3377 Serie 064\"}",
+    "llamadas": [],
+    "tokens_entrada": 646,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.01,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "6b78ad4030570a0b3e72": [
+   {
+    "fecha": "2026-12-05T11:52:41",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 716,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.09,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:06",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 716,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.912,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:29",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 716,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.992,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "c8ed654d11f60a243f77": [
+   {
+    "fecha": "2026-12-05T11:52:42",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 788,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.924,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:07",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 788,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.889,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:30",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 788,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.858,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "c9b034b4cc9dc15c816b": [
+   {
+    "fecha": "2026-12-05T11:52:43",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.756,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:08",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.847,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:31",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.87,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "55e3179285a15b8e2c07": [
+   {
+    "fecha": "2026-12-05T11:52:44",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 722,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.037,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:09",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 722,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.849,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:32",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 722,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.945,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "41bbb24f8228e5c8b9e1": [
+   {
+    "fecha": "2026-12-05T11:52:45",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.102,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:10",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.88,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:33",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 628,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.948,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "eb1a725131258a3752eb": [
+   {
+    "fecha": "2026-12-05T11:52:46",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 650,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.85,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:11",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 650,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.869,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:34",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 650,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.839,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "fd84acffa3a03d73d7b4": [
+   {
+    "fecha": "2026-12-05T11:52:47",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 670,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.147,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:12",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 670,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.366,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:35",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 670,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.939,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "37de63e4aadb819661ba": [
+   {
+    "fecha": "2026-12-05T11:52:48",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 657,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.999,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:13",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 657,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.06,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:36",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 657,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.814,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "570c906188440be770c2": [
+   {
+    "fecha": "2026-12-05T11:52:49",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.862,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:14",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.157,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:53:37",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 621,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.833,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "77ffb56d676bf0d73630": [
+   {
+    "fecha": "2026-12-05T11:53:38",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 1031,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.835,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:00",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 1031,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.773,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:23",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Sorteo 4744 · Lunes 09/11/2026 Premio mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 1031,
+    "tokens_salida": 54,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.882,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "eef6b9ab3ff39fb5cc3b": [
+   {
+    "fecha": "2026-12-05T11:53:38",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.863,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:01",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.923,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:24",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4521 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.747,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "4a8e304a02c3b3e4c9c7": [
+   {
+    "fecha": "2026-12-05T11:53:40",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 1018,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.244,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:02",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 1018,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.046,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:25",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4521\",\"serie\":\"087\",\"fragmento_evidencia\":\"Premio Mayor 4521 Serie 087\"}",
+    "llamadas": [],
+    "tokens_entrada": 1018,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.903,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "f7c1022e65f855926784": [
+   {
+    "fecha": "2026-12-05T11:53:41",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.815,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:03",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.812,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:26",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4512\",\"serie\":\"087\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4512 con la serie 087.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.225,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "0ddbcf0fc66052e2f11f": [
+   {
+    "fecha": "2026-12-05T11:53:41",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 1016,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.774,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:04",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 1016,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.809,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:27",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 1016,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.779,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "0364f9eb16573b2bad02": [
+   {
+    "fecha": "2026-12-05T11:53:42",
+    "intento": 1,
+    "texto": "{\"publicado\": false, \"numero\": null, \"serie\": null, \"fragmento_evidencia\": null}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 33,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.145,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:05",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.818,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:27",
+    "intento": 7,
+    "texto": "{\"publicado\": false, \"numero\": null, \"serie\": null, \"fragmento_evidencia\": null}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 33,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.875,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "7b4dfce7d5ef027e2007": [
+   {
+    "fecha": "2026-12-05T11:53:43",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 1243,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.827,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:06",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 1243,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.738,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:28",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"PREMIO MAYOR: 1450 SERIE 276\"}",
+    "llamadas": [],
+    "tokens_entrada": 1243,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.776,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "2f32664e3b5812351967": [
+   {
+    "fecha": "2026-12-05T11:53:44",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.777,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:07",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.038,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:29",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1450\",\"serie\":\"276\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1450 con la serie 276.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.115,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "0e21e4915b5b55b6f37f": [
+   {
+    "fecha": "2026-12-05T11:53:45",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 1031,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.795,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:08",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 1031,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.957,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:30",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"Premio mayor 6612 Serie 093\"}",
+    "llamadas": [],
+    "tokens_entrada": 1031,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.871,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "ca51e42d5b36e799841f": [
+   {
+    "fecha": "2026-12-05T11:53:46",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.109,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:09",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.949,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:31",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"6612\",\"serie\":\"093\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6612 con la serie 093.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.088,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "be496412d87f2419376e": [
+   {
+    "fecha": "2026-12-05T11:53:47",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"114\",\"fragmento_evidencia\":\"Resultados del jueves 3 de diciembre de 2026 Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 1016,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.988,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:10",
+    "intento": 4,
+    "texto": "{\"publicado\": true, \"numero\": \"2307\", \"serie\": \"114\", \"fragmento_evidencia\": \"Resultados del jueves 3 de diciembre de 2026 Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 1016,
+    "tokens_salida": 57,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.933,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:32",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"114\",\"fragmento_evidencia\":\"Resultados del jueves 3 de diciembre de 2026 Número ganador: 2307 Serie: 114\"}",
+    "llamadas": [],
+    "tokens_entrada": 1016,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.941,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "1aa6e88fe822539deb13": [
+   {
+    "fecha": "2026-12-05T11:53:48",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.132,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:11",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.007,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:33",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"2307\",\"serie\":\"141\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2307 con la serie 141.\"}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.866,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "1b5a7140b057d0336951": [
+   {
+    "fecha": "2026-12-05T11:53:49",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.073,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:12",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.983,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:34",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5560\",\"serie\":\"198\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5560 con la serie 198.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.837,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "76e1472118380b66fc62": [
+   {
+    "fecha": "2026-12-05T11:53:50",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.847,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:13",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.921,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:35",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7781\",\"serie\":\"450\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7781 con la serie 450.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1000,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.855,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "7eb9f31cbe0f5a81e7fc": [
+   {
+    "fecha": "2026-12-05T11:53:51",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Sorteo 4675 20 NOV 2026 Premio Mayor 3377 Serie 064\"}",
+    "llamadas": [],
+    "tokens_entrada": 1014,
+    "tokens_salida": 50,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.955,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:13",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Sorteo 4675 20 NOV 2026 Premio Mayor 3377 Serie 064\"}",
+    "llamadas": [],
+    "tokens_entrada": 1014,
+    "tokens_salida": 50,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.755,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:36",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"3377\",\"serie\":\"064\",\"fragmento_evidencia\":\"Sorteo 4675 20 NOV 2026 Premio Mayor 3377 Serie 064\"}",
+    "llamadas": [],
+    "tokens_entrada": 1014,
+    "tokens_salida": 50,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.896,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "cbec841744a0517c91d4": [
+   {
+    "fecha": "2026-12-05T11:53:52",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1084,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.05,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:14",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1084,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.875,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:37",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"3371\",\"serie\":\"064\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3371 con la serie 064.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1084,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.866,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "958e1e423e275ac8db74": [
+   {
+    "fecha": "2026-12-05T11:53:53",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 1156,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.811,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:15",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 1156,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.979,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:38",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5823\",\"serie\":\"417\",\"fragmento_evidencia\":\"PREMIO MAYOR: 5823 SERIE 417\"}",
+    "llamadas": [],
+    "tokens_entrada": 1156,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.864,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "14067aae520ba16f6876": [
+   {
+    "fecha": "2026-12-05T11:53:54",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.905,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:16",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.79,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:39",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5832\",\"serie\":\"417\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5832 con la serie 417.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.936,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "4247583604ee3176da51": [
+   {
+    "fecha": "2026-12-05T11:53:55",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 1090,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.838,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:17",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 1090,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.82,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:40",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"PREMIO MAYOR: 9046 SERIE 512\"}",
+    "llamadas": [],
+    "tokens_entrada": 1090,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.813,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "76f9c104fc59e211df2c": [
+   {
+    "fecha": "2026-12-05T11:53:56",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.872,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:18",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.835,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:40",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"9046\",\"serie\":\"512\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9046 con la serie 512.\"}",
+    "llamadas": [],
+    "tokens_entrada": 996,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.802,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "51f6d8389e9737323faf": [
+   {
+    "fecha": "2026-12-05T11:53:57",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 1018,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.835,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:19",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 1018,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.333,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:41",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"Premio Mayor 7718 Serie 260\"}",
+    "llamadas": [],
+    "tokens_entrada": 1018,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.905,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "b89117b566f26cf001c2": [
+   {
+    "fecha": "2026-12-05T11:53:58",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1038,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.215,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:20",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1038,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.062,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:42",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7718\",\"serie\":\"260\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7718 con la serie 260.\"}",
+    "llamadas": [],
+    "tokens_entrada": 1038,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.069,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "c1c5895e1359cddd4b05": [
+   {
+    "fecha": "2026-12-05T11:53:59",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 1025,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.65,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:21",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 1025,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.804,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:43",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 1025,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.88,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "3f8fc87ac310d2076789": [
+   {
+    "fecha": "2026-12-05T11:54:00",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.871,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:22",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.859,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T11:54:44",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"4419\",\"serie\":\"305\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 4419 con la serie 305.\"}",
+    "llamadas": [],
+    "tokens_entrada": 989,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.833,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "4530e02735e8437c9c20": [
+   {
+    "fecha": "2026-12-05T12:37:07",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1520\",\"serie\":\"388\",\"fragmento_evidencia\":\"Premio Mayor 1520 Serie 388\"}",
+    "llamadas": [],
+    "tokens_entrada": 476,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.102,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:37:16",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1520\",\"serie\":\"388\",\"fragmento_evidencia\":\"Sorteo 4678 11 DIC 2026 Premio Mayor 1520 Serie 388\"}",
+    "llamadas": [],
+    "tokens_entrada": 476,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 2.251,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:37:22",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1520\",\"serie\":\"388\",\"fragmento_evidencia\":\"Sorteo 4678 11 DIC 2026 Premio Mayor 1520 Serie 388\"}",
+    "llamadas": [],
+    "tokens_entrada": 476,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.126,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "b91b6c38b7a439410eb2": [
+   {
+    "fecha": "2026-12-05T12:37:10",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1502\",\"serie\":\"388\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1502 con la serie 388.\"}",
+    "llamadas": [],
+    "tokens_entrada": 493,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 2.968,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:37:18",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1502\",\"serie\":\"388\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1502 con la serie 388.\"}",
+    "llamadas": [],
+    "tokens_entrada": 493,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.475,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:37:24",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1502\",\"serie\":\"388\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1502 con la serie 388.\"}",
+    "llamadas": [],
+    "tokens_entrada": 493,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.113,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "da46ff8949483ab872c3": [
+   {
+    "fecha": "2026-12-05T12:43:14",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"0457\",\"serie\":\"112\",\"fragmento_evidencia\":\"Premio mayor 0457 Serie 112\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.649,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:17",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"0457\",\"serie\":\"112\",\"fragmento_evidencia\":\"Premio mayor 0457 Serie 112\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.972,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:19",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"0457\",\"serie\":\"112\",\"fragmento_evidencia\":\"Premio mayor 0457 Serie 112\"}",
+    "llamadas": [],
+    "tokens_entrada": 492,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.93,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "64b1f5edc2a1ecdf5bf6": [
+   {
+    "fecha": "2026-12-05T12:43:16",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"0457\",\"serie\":\"112\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 0457 con la serie 112.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.364,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:18",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"0457\",\"serie\":\"112\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 0457 con la serie 112.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.315,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:20",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"0457\",\"serie\":\"112\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 0457 con la serie 112.\"}",
+    "llamadas": [],
+    "tokens_entrada": 461,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.885,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "f3c47fee7b856e82599b": [
+   {
+    "fecha": "2026-12-05T12:43:21",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"3816\",\"serie\":\"045\",\"fragmento_evidencia\":\"PREMIO MAYOR: 3816 SERIE 045\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.03,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:23",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"3816\",\"serie\":\"045\",\"fragmento_evidencia\":\"PREMIO MAYOR: 3816 SERIE 045\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.01,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:26",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"3816\",\"serie\":\"045\",\"fragmento_evidencia\":\"PREMIO MAYOR: 3816 SERIE 045\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.24,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "6164d9158b6272412cae": [
+   {
+    "fecha": "2026-12-05T12:43:22",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"3816\",\"serie\":\"045\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3816 con la serie 045.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.027,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:24",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"3816\",\"serie\":\"045\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3816 con la serie 045.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.954,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:27",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"3816\",\"serie\":\"045\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 3816 con la serie 045.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.114,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "c9c9353ab58f0fc37da4": [
+   {
+    "fecha": "2026-12-05T12:43:28",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7290\",\"serie\":\"301\",\"fragmento_evidencia\":\"PREMIO MAYOR: 7290 SERIE 301\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.963,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:30",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7290\",\"serie\":\"301\",\"fragmento_evidencia\":\"PREMIO MAYOR: 7290 SERIE 301\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.907,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:32",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7290\",\"serie\":\"301\",\"fragmento_evidencia\":\"PREMIO MAYOR: 7290 SERIE 301\"}",
+    "llamadas": [],
+    "tokens_entrada": 551,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.882,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "f27c523ef292139af996": [
+   {
+    "fecha": "2026-12-05T12:43:29",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"7290\",\"serie\":\"301\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7290 con la serie 301.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.025,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:31",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"7290\",\"serie\":\"301\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7290 con la serie 301.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.933,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:33",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"7290\",\"serie\":\"301\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 7290 con la serie 301.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.895,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "b6c083df0ef831a61053": [
+   {
+    "fecha": "2026-12-05T12:43:34",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1199\",\"serie\":\"076\",\"fragmento_evidencia\":\"Premio Mayor 1199 Serie 076\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.906,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:36",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1199\",\"serie\":\"076\",\"fragmento_evidencia\":\"Premio Mayor 1199 Serie 076\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.012,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:38",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1199\",\"serie\":\"076\",\"fragmento_evidencia\":\"Premio Mayor 1199 Serie 076\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.97,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "29028f767df120e8c48c": [
+   {
+    "fecha": "2026-12-05T12:43:35",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"1199\",\"serie\":\"076\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1199 con la serie 076.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.968,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:37",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"1199\",\"serie\":\"076\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1199 con la serie 076.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.056,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:39",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"1199\",\"serie\":\"076\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 1199 con la serie 076.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.907,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "324397c23b466beda60a": [
+   {
+    "fecha": "2026-12-05T12:43:40",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"6034\",\"serie\":\"218\",\"fragmento_evidencia\":\"Premio Mayor 6034 Serie 218\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.257,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:42",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"6034\",\"serie\":\"218\",\"fragmento_evidencia\":\"Resultados Lotería de Manizales Sorteo 4856 Fecha 2026-11-25 Premio Mayor 6034 Serie 218\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 59,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.066,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:46",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"6034\",\"serie\":\"218\",\"fragmento_evidencia\":\"Resultados Lotería de Manizales Sorteo 4856 Fecha 2026-11-25 Premio Mayor 6034 Serie 218\"}",
+    "llamadas": [],
+    "tokens_entrada": 479,
+    "tokens_salida": 59,
+    "tokens_razonamiento": 0,
+    "latencia_s": 2.392,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "0b6cdab4756b33923ad0": [
+   {
+    "fecha": "2026-12-05T12:43:41",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"6034\",\"serie\":\"218\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6034 con la serie 218.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.081,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:44",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"6034\",\"serie\":\"218\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6034 con la serie 218.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.279,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:47",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"6034\",\"serie\":\"218\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 6034 con la serie 218.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.946,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "ec7526fc4622fe7e4095": [
+   {
+    "fecha": "2026-12-05T12:43:48",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"0088\",\"serie\":\"009\",\"fragmento_evidencia\":\"Resultados del jueves 12 de noviembre de 2026 Número ganador: 0088 Serie: 009\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.963,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:50",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"0088\",\"serie\":\"009\",\"fragmento_evidencia\":\"Resultados del jueves 12 de noviembre de 2026 Número ganador: 0088 Serie: 009\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.943,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:52",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"0088\",\"serie\":\"009\",\"fragmento_evidencia\":\"Resultados del jueves 12 de noviembre de 2026 Número ganador: 0088 Serie: 009\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.861,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "dc65b9257fa5574dc6c1": [
+   {
+    "fecha": "2026-12-05T12:43:49",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"0088\",\"serie\":\"009\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 0088 con la serie 009.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.027,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:51",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"0088\",\"serie\":\"009\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 0088 con la serie 009.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.027,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:53",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"0088\",\"serie\":\"009\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 0088 con la serie 009.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.947,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "c9ffbb54df5f2cb48084": [
+   {
+    "fecha": "2026-12-05T12:43:54",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5172\",\"serie\":\"440\",\"fragmento_evidencia\":\"Resultados del jueves 26 de noviembre de 2026 Número ganador: 5172 Serie: 440\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.972,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:56",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5172\",\"serie\":\"440\",\"fragmento_evidencia\":\"Resultados del jueves 26 de noviembre de 2026 Número ganador: 5172 Serie: 440\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.172,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:58",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5172\",\"serie\":\"440\",\"fragmento_evidencia\":\"Resultados del jueves 26 de noviembre de 2026 Número ganador: 5172 Serie: 440\"}",
+    "llamadas": [],
+    "tokens_entrada": 477,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.878,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "7117b1917e6d277819b1": [
+   {
+    "fecha": "2026-12-05T12:43:55",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"5172\",\"serie\":\"440\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5172 con la serie 440.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.129,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:57",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"5172\",\"serie\":\"440\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5172 con la serie 440.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.999,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:43:59",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"5172\",\"serie\":\"440\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 5172 con la serie 440.\"}",
+    "llamadas": [],
+    "tokens_entrada": 450,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.982,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "91cb775d1892601f7e22": [
+   {
+    "fecha": "2026-12-05T12:44:01",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"2648\",\"serie\":\"150\",\"fragmento_evidencia\":\"Premio Mayor 2648 Serie 150\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.032,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:03",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"2648\",\"serie\":\"150\",\"fragmento_evidencia\":\"Sorteo 4674 13 NOV 2026 Premio Mayor 2648 Serie 150\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 50,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.068,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:05",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"2648\",\"serie\":\"150\",\"fragmento_evidencia\":\"Premio Mayor 2648 Serie 150\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 39,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.113,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "b376d68a306811f72137": [
+   {
+    "fecha": "2026-12-05T12:44:02",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"2648\",\"serie\":\"150\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2648 con la serie 150.\"}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.157,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:04",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"2648\",\"serie\":\"150\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2648 con la serie 150.\"}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.064,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:06",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"2648\",\"serie\":\"150\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 2648 con la serie 150.\"}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.03,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "d5edd32ba56dd1bbfc9f": [
+   {
+    "fecha": "2026-12-05T12:44:07",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"9305\",\"serie\":\"027\",\"fragmento_evidencia\":\"Sorteo 4676 27 NOV 2026 Premio Mayor 9305 Serie 027\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 50,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.081,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:11",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"9305\",\"serie\":\"027\",\"fragmento_evidencia\":\"Sorteo 4676 27 NOV 2026 Premio Mayor 9305 Serie 027 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 56,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.175,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:13",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"9305\",\"serie\":\"027\",\"fragmento_evidencia\":\"Sorteo 4676 27 NOV 2026 Premio Mayor 9305 Serie 027 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 475,
+    "tokens_salida": 56,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.23,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "702ad01fb2f86813fd00": [
+   {
+    "fecha": "2026-12-05T12:44:10",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"9305\",\"serie\":\"027\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9305 con la serie 027.\"}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 2.42,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:12",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"9305\",\"serie\":\"027\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9305 con la serie 027.\"}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.873,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:14",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"9305\",\"serie\":\"027\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 9305 con la serie 027.\"}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.058,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "1f1764b5be8c69be234d": [
+   {
+    "fecha": "2026-12-05T12:44:24",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"8862\",\"serie\":\"205\",\"fragmento_evidencia\":\"Sorteo 4677 04 DIC 2026 Premio Mayor 8862 Serie 205 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 476,
+    "tokens_salida": 57,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.255,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:30",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"8862\",\"serie\":\"205\",\"fragmento_evidencia\":\"Sorteo 4677 04 DIC 2026 Premio Mayor 8862 Serie 205\"}",
+    "llamadas": [],
+    "tokens_entrada": 476,
+    "tokens_salida": 51,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.34,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:36",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"8862\",\"serie\":\"205\",\"fragmento_evidencia\":\"Sorteo 4677 04 DIC 2026 Premio Mayor 8862 Serie 205 $500.000.000\"}",
+    "llamadas": [],
+    "tokens_entrada": 476,
+    "tokens_salida": 57,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.998,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "9e407264f5da070d693f": [
+   {
+    "fecha": "2026-12-05T12:44:25",
+    "intento": 1,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.213,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:31",
+    "intento": 4,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.011,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:37",
+    "intento": 7,
+    "texto": "{\"publicado\":false,\"numero\":null,\"serie\":null,\"fragmento_evidencia\":null}",
+    "llamadas": [],
+    "tokens_entrada": 454,
+    "tokens_salida": 30,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.953,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "342debf9d67ae8ebbc95": [
+   {
+    "fecha": "2026-12-05T12:44:43",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"8021\",\"serie\":\"033\",\"fragmento_evidencia\":\"Sorteo No. 2995 del martes 17 de noviembre de 2026\\nPREMIOS SECOS\\nSeco de $500.000.000 Número 1593 Serie 019\\nSeco de $200.000.000 Número 7194 Serie 250\\nSeco de $100.000.000 Número 3879 Serie 771\\nSeco de $50.000.000 Número 9653 Serie 410\\nSeco de $20.000.000 Número 2770 Serie 493\\nSeco de $10.000.000 Número 9583 Serie 897\\nSeco de $10.000.000 Número 2951 Serie 042\\nSeco de $5.000.000 Número 7943 Serie 611\\nPREMIO MAYOR: 8021 SERIE 033\"}",
+    "llamadas": [],
+    "tokens_entrada": 799,
+    "tokens_salida": 204,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.573,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:46",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"8021\",\"serie\":\"033\",\"fragmento_evidencia\":\"PREMIO MAYOR: 8021 SERIE 033\"}",
+    "llamadas": [],
+    "tokens_entrada": 799,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.348,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:48",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"8021\",\"serie\":\"033\",\"fragmento_evidencia\":\"PREMIO MAYOR: 8021 SERIE 033\"}",
+    "llamadas": [],
+    "tokens_entrada": 799,
+    "tokens_salida": 43,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.889,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "6e9f6629b5ceecb4fd68": [
+   {
+    "fecha": "2026-12-05T12:44:44",
+    "intento": 1,
+    "texto": "{\"publicado\":true,\"numero\":\"8021\",\"serie\":\"033\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 8021 con la serie 033.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.283,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:47",
+    "intento": 4,
+    "texto": "{\"publicado\":true,\"numero\":\"8021\",\"serie\":\"033\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 8021 con la serie 033.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.292,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   },
+   {
+    "fecha": "2026-12-05T12:44:49",
+    "intento": 7,
+    "texto": "{\"publicado\":true,\"numero\":\"8021\",\"serie\":\"033\",\"fragmento_evidencia\":\"El número ganador del premio mayor es el 8021 con la serie 033.\"}",
+    "llamadas": [],
+    "tokens_entrada": 457,
+    "tokens_salida": 47,
+    "tokens_razonamiento": 0,
+    "latencia_s": 0.969,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ]
+ }
+}

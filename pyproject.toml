@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "escrutinio"
+version = "0.1.0"
+description = "Agente de escrutinio de resultados de loterías (Grupo 1, Agentes de IA Aplicado, UNAL)"
+requires-python = ">=3.11"
+# Las versiones exactas están en requirements.txt (como en los laboratorios del curso).
+
+[project.scripts]
+escrutinio = "escrutinio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

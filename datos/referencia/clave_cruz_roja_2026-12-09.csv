@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+cruz_roja-20261209-0001,1_una,6,600,gana,3000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261209-0002,3_combinado,006,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+cruz_roja-20261209-0003,3_directo,046,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261209-0004,4_directo,9046,800,gana,3600000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0005,4_directo,9046,5000,gana,22500000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0006,4_directo,9646,600,pierde,0,perdedora: «9646» cambia una cifra de «9046»
+cruz_roja-20261209-0007,4_combinado,9646,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+cruz_roja-20261209-0008,4_directo,9006,2500,pierde,0,perdedora: «9006» cambia una cifra de «9046»
+cruz_roja-20261209-0009,3_directo,044,2000,pierde,0,perdedora: «044» cambia una cifra de «046»
+cruz_roja-20261209-0010,4_combinado,9546,1000,pierde,0,perdedora: «9546» cambia una cifra de «9046»
+cruz_roja-20261209-0011,4_combinado,6940,800,gana,166400,ganadora: permutación «6940» de «9046»
+cruz_roja-20261209-0012,3_directo,146,1000,pierde,0,perdedora: «146» cambia una cifra de «046»
+cruz_roja-20261209-0013,3_directo,047,3000,pierde,0,perdedora: «047» cambia una cifra de «046»
+cruz_roja-20261209-0014,2_pata,45,700,pierde,0,perdedora: «45» cambia una cifra de «46»
+cruz_roja-20261209-0015,4_combinado,4046,2000,pierde,0,perdedora: «4046» cambia una cifra de «9046»
+cruz_roja-20261209-0016,1_una,4,600,pierde,0,perdedora: «4» cambia una cifra de «6»
+cruz_roja-20261209-0017,3_directo,066,800,pierde,0,perdedora: «066» cambia una cifra de «046»
+cruz_roja-20261209-0018,1_una,3,2000,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261209-0019,3_directo,016,1000,pierde,0,perdedora: «016» cambia una cifra de «046»
+cruz_roja-20261209-0020,3_combinado,406,700,gana,58100,ganadora: permutación «406» de «046»
+cruz_roja-20261209-0021,4_combinado,0469,800,gana,166400,ganadora: permutación «0469» de «9046»
+cruz_roja-20261209-0022,3_combinado,066,600,pierde,0,perdedora: «066» cambia una cifra de «046»
+cruz_roja-20261209-0023,3_combinado,086,1000,pierde,0,perdedora: «086» cambia una cifra de «046»
+cruz_roja-20261209-0024,4_combinado,9046,2500,gana,520000,ganadora: permutación «9046» de «9046»
+cruz_roja-20261209-0025,4_combinado,4046,10000,pierde,0,perdedora: «4046» cambia una cifra de «9046»
+cruz_roja-20261209-0026,4_directo,5046,5000,pierde,0,perdedora: «5046» cambia una cifra de «9046»
+cruz_roja-20261209-0027,1_una,3,700,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261209-0028,3_directo,006,5000,pierde,0,perdedora: «006» cambia una cifra de «046»
+cruz_roja-20261209-0029,2_pata,06,10000,pierde,0,perdedora: «06» cambia una cifra de «46»
+cruz_roja-20261209-0030,3_directo,046,600,gana,240000,ganadora: últimas 3 cifras «046» tal cual
+cruz_roja-20261209-0031,4_combinado,6049,3000,gana,624000,ganadora: permutación «6049» de «9046»
+cruz_roja-20261209-0032,4_directo,9016,2000,pierde,0,perdedora: «9016» cambia una cifra de «9046»
+cruz_roja-20261209-0033,3_combinado,064,10000,gana,830000,ganadora: permutación «064» de «046»
+cruz_roja-20261209-0034,3_combinado,546,600,pierde,0,perdedora: «546» cambia una cifra de «046»
+cruz_roja-20261209-0035,1_una,6,600,gana,3000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261209-0036,4_directo,9049,5000,pierde,0,perdedora: «9049» cambia una cifra de «9046»
+cruz_roja-20261209-0037,3_combinado,046,600,gana,49800,"ganadora: últimas 3 cifras «046» tal cual, valor mínimo exacto"
+cruz_roja-20261209-0038,4_directo,5046,800,pierde,0,perdedora: «5046» cambia una cifra de «9046»
+cruz_roja-20261209-0039,3_combinado,046,2000,gana,166000,ganadora: permutación «046» de «046»
+cruz_roja-20261209-0040,3_combinado,146,1500,pierde,0,perdedora: «146» cambia una cifra de «046»
+cruz_roja-20261209-0041,4_combinado,9006,600,pierde,0,perdedora: «9006» cambia una cifra de «9046»
+cruz_roja-20261209-0042,4_directo,9047,1000,pierde,0,perdedora: «9047» cambia una cifra de «9046»
+cruz_roja-20261209-0043,3_combinado,016,2000,pierde,0,perdedora: «016» cambia una cifra de «046»
+cruz_roja-20261209-0044,3_directo,646,600,pierde,0,perdedora: «646» cambia una cifra de «046»
+cruz_roja-20261209-0045,3_directo,046,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261209-0046,3_combinado,043,5000,pierde,0,perdedora: «043» cambia una cifra de «046»
+cruz_roja-20261209-0047,2_pata,46,700,gana,35000,ganadora: últimas 2 cifras «46» tal cual
+cruz_roja-20261209-0048,4_directo,9046,600,gana,2700000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0049,1_una,6,600,gana,3000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261209-0050,4_combinado,7046,700,pierde,0,perdedora: «7046» cambia una cifra de «9046»
+cruz_roja-20261209-0051,3_directo,006,700,pierde,0,perdedora: «006» cambia una cifra de «046»
+cruz_roja-20261209-0052,1_una,7,600,pierde,0,perdedora: «7» cambia una cifra de «6»
+cruz_roja-20261209-0053,3_combinado,066,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+cruz_roja-20261209-0054,4_directo,9006,2000,pierde,0,perdedora: «9006» cambia una cifra de «9046»
+cruz_roja-20261209-0055,3_combinado,036,800,pierde,0,perdedora: «036» cambia una cifra de «046»
+cruz_roja-20261209-0056,3_combinado,086,1000,pierde,0,perdedora: «086» cambia una cifra de «046»
+cruz_roja-20261209-0057,3_directo,040,600,pierde,0,perdedora: «040» cambia una cifra de «046»
+cruz_roja-20261209-0058,4_combinado,7046,1500,pierde,0,perdedora: «7046» cambia una cifra de «9046» (otro conjunto de cifras)
+cruz_roja-20261209-0059,3_combinado,043,700,pierde,0,perdedora: «043» cambia una cifra de «046»
+cruz_roja-20261209-0060,4_directo,9046,600,gana,2700000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0061,4_directo,6046,600,pierde,0,perdedora: «6046» cambia una cifra de «9046»
+cruz_roja-20261209-0062,1_una,0,3000,pierde,0,perdedora: «0» cambia una cifra de «6»
+cruz_roja-20261209-0063,2_pata,41,1000,pierde,0,perdedora: «41» cambia una cifra de «46»
+cruz_roja-20261209-0064,2_pata,06,600,pierde,0,perdedora: «06» cambia una cifra de «46»
+cruz_roja-20261209-0065,4_directo,3046,1000,pierde,0,perdedora: «3046» cambia una cifra de «9046»
+cruz_roja-20261209-0066,4_combinado,9096,3000,pierde,0,perdedora: «9096» cambia una cifra de «9046»
+cruz_roja-20261209-0067,2_pata,46,2000,gana,100000,ganadora: últimas 2 cifras «46» tal cual
+cruz_roja-20261209-0068,3_combinado,946,800,pierde,0,perdedora: «946» cambia una cifra de «046»
+cruz_roja-20261209-0069,2_pata,44,3000,pierde,0,perdedora: «44» cambia una cifra de «46»
+cruz_roja-20261209-0070,4_directo,6046,1500,pierde,0,perdedora: «6046» cambia una cifra de «9046»
+cruz_roja-20261209-0071,2_pata,46,2500,gana,125000,ganadora: últimas 2 cifras «46» tal cual
+cruz_roja-20261209-0072,2_pata,47,600,pierde,0,perdedora: «47» cambia una cifra de «46»
+cruz_roja-20261209-0073,2_pata,43,5000,pierde,0,perdedora: «43» cambia una cifra de «46»
+cruz_roja-20261209-0074,3_directo,042,5000,pierde,0,perdedora: «042» cambia una cifra de «046»
+cruz_roja-20261209-0075,3_combinado,046,700,gana,58100,ganadora: permutación «046» de «046»
+cruz_roja-20261209-0076,2_pata,66,800,pierde,0,perdedora: «66» cambia una cifra de «46»
+cruz_roja-20261209-0077,3_combinado,049,10000,pierde,0,perdedora: «049» cambia una cifra de «046»
+cruz_roja-20261209-0078,3_combinado,086,2000,pierde,0,perdedora: «086» cambia una cifra de «046»
+cruz_roja-20261209-0079,3_combinado,046,600,gana,49800,ganadora: permutación «046» de «046»
+cruz_roja-20261209-0080,3_directo,146,5000,pierde,0,perdedora: «146» cambia una cifra de «046»
+cruz_roja-20261209-0081,1_una,9,800,pierde,0,perdedora: «9» cambia una cifra de «6»
+cruz_roja-20261209-0082,3_directo,026,600,pierde,0,perdedora: «026» cambia una cifra de «046»
+cruz_roja-20261209-0083,4_combinado,9846,3000,pierde,0,perdedora: «9846» cambia una cifra de «9046»
+cruz_roja-20261209-0084,3_combinado,346,5000,pierde,0,perdedora: «346» cambia una cifra de «046»
+cruz_roja-20261209-0085,3_directo,041,600,pierde,0,perdedora: «041» cambia una cifra de «046»
+cruz_roja-20261209-0086,2_pata,46,2000,gana,100000,ganadora: últimas 2 cifras «46» tal cual
+cruz_roja-20261209-0087,3_combinado,640,2500,gana,207500,ganadora: permutación «640» de «046»
+cruz_roja-20261209-0088,3_combinado,460,700,gana,58100,ganadora: permutación «460» de «046»
+cruz_roja-20261209-0089,4_combinado,6046,1000,pierde,0,perdedora: «6046» cambia una cifra de «9046»
+cruz_roja-20261209-0090,2_pata,46,600,gana,30000,"ganadora: últimas 2 cifras «46» tal cual, valor mínimo exacto"
+cruz_roja-20261209-0091,4_directo,6940,2500,pierde,0,"perdedora: «6940» es permutación de «9046», pero la modalidad exige el mismo orden"
+cruz_roja-20261209-0092,1_una,5,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+cruz_roja-20261209-0093,3_combinado,346,600,pierde,0,perdedora: «346» cambia una cifra de «046» (otro conjunto de cifras)
+cruz_roja-20261209-0094,2_pata,45,600,pierde,0,perdedora: «45» cambia una cifra de «46»
+cruz_roja-20261209-0095,4_combinado,4609,800,gana,166400,ganadora: permutación «4609» de «9046»
+cruz_roja-20261209-0096,2_pata,76,1500,pierde,0,perdedora: «76» cambia una cifra de «46»
+cruz_roja-20261209-0097,4_directo,9046,600,gana,2700000,"ganadora: últimas 4 cifras «9046» tal cual, valor mínimo exacto"
+cruz_roja-20261209-0098,1_una,7,600,pierde,0,perdedora: «7» cambia una cifra de «6»
+cruz_roja-20261209-0099,1_una,1,1500,pierde,0,perdedora: «1» cambia una cifra de «6»
+cruz_roja-20261209-0100,3_directo,076,2000,pierde,0,perdedora: «076» cambia una cifra de «046»
+cruz_roja-20261209-0101,3_combinado,048,10000,pierde,0,perdedora: «048» cambia una cifra de «046»
+cruz_roja-20261209-0102,1_una,6,1000,gana,5000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261209-0103,1_una,0,600,pierde,0,perdedora: «0» cambia una cifra de «6»
+cruz_roja-20261209-0104,2_pata,06,1000,pierde,0,perdedora: «06» cambia una cifra de «46»
+cruz_roja-20261209-0105,4_directo,9246,2000,pierde,0,perdedora: «9246» cambia una cifra de «9046»
+cruz_roja-20261209-0106,3_combinado,406,1000,gana,83000,ganadora: permutación «406» de «046»
+cruz_roja-20261209-0107,4_directo,9946,600,pierde,0,perdedora: «9946» cambia una cifra de «9046»
+cruz_roja-20261209-0108,3_combinado,460,1000,gana,83000,ganadora: permutación «460» de «046»
+cruz_roja-20261209-0109,3_combinado,846,1000,pierde,0,perdedora: «846» cambia una cifra de «046»
+cruz_roja-20261209-0110,2_pata,56,1000,pierde,0,perdedora: «56» cambia una cifra de «46»
+cruz_roja-20261209-0111,4_directo,9946,1500,pierde,0,perdedora: «9946» cambia una cifra de «9046»
+cruz_roja-20261209-0112,4_directo,9046,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261209-0113,1_una,4,1000,pierde,0,perdedora: «4» cambia una cifra de «6»
+cruz_roja-20261209-0114,4_combinado,9041,10000,pierde,0,perdedora: «9041» cambia una cifra de «9046»
+cruz_roja-20261209-0115,1_una,3,5000,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261209-0116,2_pata,06,1500,pierde,0,perdedora: «06» cambia una cifra de «46»
+cruz_roja-20261209-0117,3_directo,006,1000,pierde,0,perdedora: «006» cambia una cifra de «046»
+cruz_roja-20261209-0118,4_directo,9046,600,gana,2700000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0119,4_directo,9048,10000,pierde,0,perdedora: «9048» cambia una cifra de «9046»
+cruz_roja-20261209-0120,2_pata,06,2500,pierde,0,perdedora: «06» cambia una cifra de «46»
+cruz_roja-20261209-0121,4_combinado,9076,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+cruz_roja-20261209-0122,4_combinado,4046,1500,pierde,0,perdedora: «4046» cambia una cifra de «9046»
+cruz_roja-20261209-0123,4_directo,9045,10000,pierde,0,perdedora: «9045» cambia una cifra de «9046»
+cruz_roja-20261209-0124,4_directo,3046,700,pierde,0,perdedora: «3046» cambia una cifra de «9046»
+cruz_roja-20261209-0125,3_combinado,036,1000,pierde,0,perdedora: «036» cambia una cifra de «046»
+cruz_roja-20261209-0126,1_una,6,2000,gana,10000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261209-0127,1_una,7,600,pierde,0,perdedora: «7» cambia una cifra de «6»
+cruz_roja-20261209-0128,3_combinado,640,800,gana,66400,ganadora: permutación «640» de «046»
+cruz_roja-20261209-0129,1_una,2,10000,pierde,0,perdedora: «2» cambia una cifra de «6»
+cruz_roja-20261209-0130,3_directo,946,2000,pierde,0,perdedora: «946» cambia una cifra de «046»
+cruz_roja-20261209-0131,3_combinado,048,3000,pierde,0,perdedora: «048» cambia una cifra de «046»
+cruz_roja-20261209-0132,2_pata,49,1500,pierde,0,perdedora: «49» cambia una cifra de «46»
+cruz_roja-20261209-0133,4_directo,9046,3000,gana,13500000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0134,4_directo,2046,1500,pierde,0,perdedora: «2046» cambia una cifra de «9046»
+cruz_roja-20261209-0135,4_combinado,9016,3000,pierde,0,perdedora: «9016» cambia una cifra de «9046»
+cruz_roja-20261209-0136,3_directo,056,1500,pierde,0,perdedora: «056» cambia una cifra de «046»
+cruz_roja-20261209-0137,2_pata,46,1500,gana,75000,ganadora: últimas 2 cifras «46» tal cual
+cruz_roja-20261209-0138,1_una,3,2500,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261209-0139,2_pata,41,2500,pierde,0,perdedora: «41» cambia una cifra de «46»
+cruz_roja-20261209-0140,3_directo,036,1000,pierde,0,perdedora: «036» cambia una cifra de «046»
+cruz_roja-20261209-0141,3_directo,046,1000,gana,400000,ganadora: últimas 3 cifras «046» tal cual
+cruz_roja-20261209-0142,3_directo,046,10000,gana,4000000,ganadora: últimas 3 cifras «046» tal cual
+cruz_roja-20261209-0143,1_una,6,600,gana,3000,"ganadora: últimas 1 cifras «6» tal cual, valor mínimo exacto"
+cruz_roja-20261209-0144,2_pata,06,2500,pierde,0,perdedora: «06» cambia una cifra de «46»
+cruz_roja-20261209-0145,1_una,7,800,pierde,0,perdedora: «7» cambia una cifra de «6»
+cruz_roja-20261209-0146,3_directo,036,10000,pierde,0,perdedora: «036» cambia una cifra de «046»
+cruz_roja-20261209-0147,4_directo,9046,1000,gana,4500000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0148,3_directo,604,3000,pierde,0,"perdedora: «604» es permutación de «046», pero la modalidad exige el mismo orden"
+cruz_roja-20261209-0149,4_combinado,1046,5000,pierde,0,perdedora: «1046» cambia una cifra de «9046»
+cruz_roja-20261209-0150,3_directo,048,1500,pierde,0,perdedora: «048» cambia una cifra de «046»
+cruz_roja-20261209-0151,1_una,3,2000,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261209-0152,4_combinado,9096,1500,pierde,0,perdedora: «9096» cambia una cifra de «9046»
+cruz_roja-20261209-0153,3_combinado,006,600,pierde,0,perdedora: «006» cambia una cifra de «046»
+cruz_roja-20261209-0154,2_pata,40,1500,pierde,0,perdedora: «40» cambia una cifra de «46»
+cruz_roja-20261209-0155,4_combinado,9046,600,gana,124800,"ganadora: últimas 4 cifras «9046» tal cual, valor mínimo exacto"
+cruz_roja-20261209-0156,2_pata,46,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261209-0157,3_combinado,946,800,pierde,0,perdedora: «946» cambia una cifra de «046»
+cruz_roja-20261209-0158,4_directo,9046,600,gana,2700000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0159,2_pata,36,700,pierde,0,perdedora: «36» cambia una cifra de «46»
+cruz_roja-20261209-0160,4_combinado,4046,1000,pierde,0,perdedora: «4046» cambia una cifra de «9046»
+cruz_roja-20261209-0161,1_una,6,1500,gana,7500,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261209-0162,2_pata,41,600,pierde,0,perdedora: «41» cambia una cifra de «46»
+cruz_roja-20261209-0163,4_combinado,9026,1500,pierde,0,perdedora: «9026» cambia una cifra de «9046»
+cruz_roja-20261209-0164,3_combinado,048,800,pierde,0,perdedora: «048» cambia una cifra de «046»
+cruz_roja-20261209-0165,1_una,0,10000,pierde,0,perdedora: «0» cambia una cifra de «6»
+cruz_roja-20261209-0166,4_combinado,6940,600,gana,124800,ganadora: permutación «6940» de «9046»
+cruz_roja-20261209-0167,4_combinado,1046,5000,pierde,0,perdedora: «1046» cambia una cifra de «9046»
+cruz_roja-20261209-0168,3_combinado,042,2000,pierde,0,perdedora: «042» cambia una cifra de «046»
+cruz_roja-20261209-0169,3_directo,042,2000,pierde,0,perdedora: «042» cambia una cifra de «046»
+cruz_roja-20261209-0170,1_una,0,800,pierde,0,perdedora: «0» cambia una cifra de «6»
+cruz_roja-20261209-0171,4_combinado,9056,10000,pierde,0,perdedora: «9056» cambia una cifra de «9046»
+cruz_roja-20261209-0172,2_pata,46,1000,gana,50000,ganadora: últimas 2 cifras «46» tal cual
+cruz_roja-20261209-0173,4_directo,9040,1000,pierde,0,perdedora: «9040» cambia una cifra de «9046»
+cruz_roja-20261209-0174,4_combinado,9076,1000,pierde,0,perdedora: «9076» cambia una cifra de «9046»
+cruz_roja-20261209-0175,1_una,6,5000,gana,25000,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261209-0176,1_una,5,3000,pierde,0,perdedora: «5» cambia una cifra de «6»
+cruz_roja-20261209-0177,3_directo,046,600,gana,240000,"ganadora: últimas 3 cifras «046» tal cual, valor mínimo exacto"
+cruz_roja-20261209-0178,1_una,6,1500,gana,7500,ganadora: últimas 1 cifras «6» tal cual
+cruz_roja-20261209-0179,2_pata,46,3000,gana,150000,ganadora: últimas 2 cifras «46» tal cual
+cruz_roja-20261209-0180,3_directo,446,5000,pierde,0,perdedora: «446» cambia una cifra de «046»
+cruz_roja-20261209-0181,1_una,3,1000,pierde,0,perdedora: «3» cambia una cifra de «6»
+cruz_roja-20261209-0182,4_combinado,9076,800,pierde,0,perdedora: «9076» cambia una cifra de «9046»
+cruz_roja-20261209-0183,2_pata,40,1000,pierde,0,perdedora: «40» cambia una cifra de «46»
+cruz_roja-20261209-0184,4_combinado,0469,600,gana,124800,ganadora: permutación «0469» de «9046»
+cruz_roja-20261209-0185,3_directo,046,600,gana,240000,ganadora: últimas 3 cifras «046» tal cual
+cruz_roja-20261209-0186,2_pata,16,1000,pierde,0,perdedora: «16» cambia una cifra de «46»
+cruz_roja-20261209-0187,2_pata,64,10000,pierde,0,"perdedora: «64» es permutación de «46», pero la modalidad exige el mismo orden"
+cruz_roja-20261209-0188,2_pata,56,700,pierde,0,perdedora: «56» cambia una cifra de «46»
+cruz_roja-20261209-0189,4_combinado,4046,2500,pierde,0,perdedora: «4046» cambia una cifra de «9046»
+cruz_roja-20261209-0190,4_directo,9046,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+cruz_roja-20261209-0191,4_combinado,9016,2000,pierde,0,perdedora: «9016» cambia una cifra de «9046»
+cruz_roja-20261209-0192,3_directo,546,2000,pierde,0,perdedora: «546» cambia una cifra de «046»
+cruz_roja-20261209-0193,4_directo,9045,800,pierde,0,perdedora: «9045» cambia una cifra de «9046»
+cruz_roja-20261209-0194,4_combinado,4906,10000,gana,2080000,ganadora: permutación «4906» de «9046»
+cruz_roja-20261209-0195,4_directo,9046,10000,gana,45000000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0196,1_una,0,700,pierde,0,perdedora: «0» cambia una cifra de «6»
+cruz_roja-20261209-0197,1_una,2,2500,pierde,0,perdedora: «2» cambia una cifra de «6»
+cruz_roja-20261209-0198,4_directo,9046,600,gana,2700000,ganadora: últimas 4 cifras «9046» tal cual
+cruz_roja-20261209-0199,3_directo,046,10000,gana,4000000,ganadora: últimas 3 cifras «046» tal cual
+cruz_roja-20261209-0200,4_combinado,9041,1000,pierde,0,perdedora: «9041» cambia una cifra de «9046»
+cruz_roja-20261209-0201,4_directo,9047,800,pierde,0,perdedora: «9047» cambia una cifra de «9046»
+cruz_roja-20261209-0202,4_combinado,6940,2000,gana,416000,ganadora: permutación «6940» de «9046»
+cruz_roja-20261209-0203,3_directo,046,5000,gana,2000000,ganadora: últimas 3 cifras «046» tal cual
+cruz_roja-20261209-0204,4_combinado,9048,10000,pierde,0,perdedora: «9048» cambia una cifra de «9046»
+cruz_roja-20261209-0205,3_directo,346,1000,pierde,0,perdedora: «346» cambia una cifra de «046»
+cruz_roja-20261209-0206,3_combinado,086,3000,pierde,0,perdedora: «086» cambia una cifra de «046»
+cruz_roja-20261209-0207,4_combinado,9446,2500,pierde,0,perdedora: «9446» cambia una cifra de «9046»
+cruz_roja-20261209-0208,2_pata,49,2000,pierde,0,perdedora: «49» cambia una cifra de «46»
+cruz_roja-20261209-0209,3_directo,746,1000,pierde,0,perdedora: «746» cambia una cifra de «046»
+cruz_roja-20261209-0210,1_una,0,800,pierde,0,perdedora: «0» cambia una cifra de «6»

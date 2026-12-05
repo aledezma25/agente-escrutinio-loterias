@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+medellin-20261113-0001,2_pata,48,1000,gana,50000,ganadora: últimas 2 cifras «48» tal cual
+medellin-20261113-0002,4_combinado,6428,10000,gana,2080000,ganadora: permutación «6428» de «2648»
+medellin-20261113-0003,4_directo,0648,1000,pierde,0,perdedora: «0648» cambia una cifra de «2648»
+medellin-20261113-0004,4_combinado,6648,2000,pierde,0,perdedora: «6648» cambia una cifra de «2648»
+medellin-20261113-0005,3_combinado,848,3000,pierde,0,perdedora: «848» cambia una cifra de «648»
+medellin-20261113-0006,3_directo,648,600,gana,240000,"ganadora: últimas 3 cifras «648» tal cual, valor mínimo exacto"
+medellin-20261113-0007,2_pata,42,2500,pierde,0,perdedora: «42» cambia una cifra de «48»
+medellin-20261113-0008,1_una,6,1000,pierde,0,perdedora: «6» cambia una cifra de «8»
+medellin-20261113-0009,4_directo,2618,1000,pierde,0,perdedora: «2618» cambia una cifra de «2648»
+medellin-20261113-0010,3_combinado,618,800,pierde,0,perdedora: «618» cambia una cifra de «648»
+medellin-20261113-0011,2_pata,43,1500,pierde,0,perdedora: «43» cambia una cifra de «48»
+medellin-20261113-0012,2_pata,88,3000,pierde,0,perdedora: «88» cambia una cifra de «48»
+medellin-20261113-0013,3_directo,642,600,pierde,0,perdedora: «642» cambia una cifra de «648»
+medellin-20261113-0014,4_combinado,2648,600,gana,124800,"ganadora: últimas 4 cifras «2648» tal cual, valor mínimo exacto"
+medellin-20261113-0015,3_combinado,649,600,pierde,0,perdedora: «649» cambia una cifra de «648»
+medellin-20261113-0016,3_directo,348,600,pierde,0,perdedora: «348» cambia una cifra de «648»
+medellin-20261113-0017,4_combinado,2608,2500,pierde,0,perdedora: «2608» cambia una cifra de «2648»
+medellin-20261113-0018,2_pata,84,600,pierde,0,"perdedora: «84» es permutación de «48», pero la modalidad exige el mismo orden"
+medellin-20261113-0019,4_directo,2640,600,pierde,0,perdedora: «2640» cambia una cifra de «2648»
+medellin-20261113-0020,4_directo,2648,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261113-0021,4_directo,2648,800,gana,3600000,ganadora: últimas 4 cifras «2648» tal cual
+medellin-20261113-0022,4_directo,2643,1000,pierde,0,perdedora: «2643» cambia una cifra de «2648»
+medellin-20261113-0023,1_una,3,800,pierde,0,perdedora: «3» cambia una cifra de «8»
+medellin-20261113-0024,3_combinado,678,10000,pierde,0,perdedora: «678» cambia una cifra de «648»
+medellin-20261113-0025,4_directo,4648,3000,pierde,0,perdedora: «4648» cambia una cifra de «2648»
+medellin-20261113-0026,1_una,6,2000,pierde,0,perdedora: «6» cambia una cifra de «8»
+medellin-20261113-0027,3_directo,648,1500,gana,600000,ganadora: últimas 3 cifras «648» tal cual
+medellin-20261113-0028,3_directo,668,600,pierde,0,perdedora: «668» cambia una cifra de «648»
+medellin-20261113-0029,3_directo,640,800,pierde,0,perdedora: «640» cambia una cifra de «648»
+medellin-20261113-0030,1_una,1,10000,pierde,0,perdedora: «1» cambia una cifra de «8»
+medellin-20261113-0031,3_directo,648,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261113-0032,4_directo,2648,600,gana,2700000,ganadora: últimas 4 cifras «2648» tal cual
+medellin-20261113-0033,4_combinado,2643,2000,pierde,0,perdedora: «2643» cambia una cifra de «2648»
+medellin-20261113-0034,4_combinado,2641,5000,pierde,0,perdedora: «2641» cambia una cifra de «2648»
+medellin-20261113-0035,3_directo,644,10000,pierde,0,perdedora: «644» cambia una cifra de «648»
+medellin-20261113-0036,3_directo,248,1500,pierde,0,perdedora: «248» cambia una cifra de «648»
+medellin-20261113-0037,4_directo,2248,600,pierde,0,perdedora: «2248» cambia una cifra de «2648»
+medellin-20261113-0038,4_combinado,2048,1000,pierde,0,perdedora: «2048» cambia una cifra de «2648»
+medellin-20261113-0039,2_pata,48,1000,gana,50000,ganadora: últimas 2 cifras «48» tal cual
+medellin-20261113-0040,4_directo,2048,700,pierde,0,perdedora: «2048» cambia una cifra de «2648»
+medellin-20261113-0041,2_pata,41,1000,pierde,0,perdedora: «41» cambia una cifra de «48»
+medellin-20261113-0042,2_pata,38,1000,pierde,0,perdedora: «38» cambia una cifra de «48»
+medellin-20261113-0043,1_una,3,2000,pierde,0,perdedora: «3» cambia una cifra de «8»
+medellin-20261113-0044,4_directo,2648,1000,gana,4500000,ganadora: últimas 4 cifras «2648» tal cual
+medellin-20261113-0045,4_directo,2448,800,pierde,0,perdedora: «2448» cambia una cifra de «2648»
+medellin-20261113-0046,3_directo,148,600,pierde,0,perdedora: «148» cambia una cifra de «648»
+medellin-20261113-0047,4_directo,2648,600,gana,2700000,"ganadora: últimas 4 cifras «2648» tal cual, valor mínimo exacto"
+medellin-20261113-0048,2_pata,42,700,pierde,0,perdedora: «42» cambia una cifra de «48»
+medellin-20261113-0049,4_combinado,2448,700,pierde,0,perdedora: «2448» cambia una cifra de «2648»
+medellin-20261113-0050,2_pata,98,2000,pierde,0,perdedora: «98» cambia una cifra de «48»
+medellin-20261113-0051,3_combinado,641,2000,pierde,0,perdedora: «641» cambia una cifra de «648»
+medellin-20261113-0052,4_combinado,2148,2000,pierde,0,perdedora: «2148» cambia una cifra de «2648»
+medellin-20261113-0053,3_combinado,647,600,pierde,0,perdedora: «647» cambia una cifra de «648»
+medellin-20261113-0054,3_combinado,448,5000,pierde,0,perdedora: «448» cambia una cifra de «648»
+medellin-20261113-0055,3_directo,648,1500,gana,600000,ganadora: últimas 3 cifras «648» tal cual
+medellin-20261113-0056,1_una,6,600,pierde,0,perdedora: «6» cambia una cifra de «8»
+medellin-20261113-0057,4_combinado,2486,800,gana,166400,ganadora: permutación «2486» de «2648»
+medellin-20261113-0058,3_combinado,248,600,pierde,0,perdedora: «248» cambia una cifra de «648»
+medellin-20261113-0059,2_pata,40,10000,pierde,0,perdedora: «40» cambia una cifra de «48»
+medellin-20261113-0060,3_combinado,649,1000,pierde,0,perdedora: «649» cambia una cifra de «648»
+medellin-20261113-0061,3_combinado,698,800,pierde,0,perdedora: «698» cambia una cifra de «648»
+medellin-20261113-0062,1_una,8,1500,gana,7500,ganadora: últimas 1 cifras «8» tal cual
+medellin-20261113-0063,1_una,2,2000,pierde,0,perdedora: «2» cambia una cifra de «8»
+medellin-20261113-0064,3_directo,641,3000,pierde,0,perdedora: «641» cambia una cifra de «648»
+medellin-20261113-0065,1_una,2,800,pierde,0,perdedora: «2» cambia una cifra de «8»
+medellin-20261113-0066,4_directo,2645,10000,pierde,0,perdedora: «2645» cambia una cifra de «2648»
+medellin-20261113-0067,3_combinado,678,1000,pierde,0,perdedora: «678» cambia una cifra de «648»
+medellin-20261113-0068,4_combinado,2048,800,pierde,0,perdedora: «2048» cambia una cifra de «2648»
+medellin-20261113-0069,4_combinado,2548,1000,pierde,0,perdedora: «2548» cambia una cifra de «2648»
+medellin-20261113-0070,3_combinado,618,800,pierde,0,perdedora: «618» cambia una cifra de «648» (otro conjunto de cifras)
+medellin-20261113-0071,2_pata,48,2000,gana,100000,ganadora: últimas 2 cifras «48» tal cual
+medellin-20261113-0072,4_combinado,2628,2500,pierde,0,perdedora: «2628» cambia una cifra de «2648»
+medellin-20261113-0073,2_pata,49,10000,pierde,0,perdedora: «49» cambia una cifra de «48»
+medellin-20261113-0074,1_una,3,1000,pierde,0,perdedora: «3» cambia una cifra de «8»
+medellin-20261113-0075,4_combinado,2608,600,pierde,0,perdedora: «2608» cambia una cifra de «2648»
+medellin-20261113-0076,4_combinado,8624,10000,gana,2080000,ganadora: permutación «8624» de «2648»
+medellin-20261113-0077,1_una,4,600,pierde,0,perdedora: «4» cambia una cifra de «8»
+medellin-20261113-0078,1_una,8,3000,gana,15000,ganadora: últimas 1 cifras «8» tal cual
+medellin-20261113-0079,4_combinado,1648,10000,pierde,0,perdedora: «1648» cambia una cifra de «2648»
+medellin-20261113-0080,3_directo,638,1000,pierde,0,perdedora: «638» cambia una cifra de «648»
+medellin-20261113-0081,4_directo,2698,10000,pierde,0,perdedora: «2698» cambia una cifra de «2648»
+medellin-20261113-0082,2_pata,45,2500,pierde,0,perdedora: «45» cambia una cifra de «48»
+medellin-20261113-0083,4_directo,2648,2500,gana,11250000,ganadora: últimas 4 cifras «2648» tal cual
+medellin-20261113-0084,3_combinado,668,1000,pierde,0,perdedora: «668» cambia una cifra de «648»
+medellin-20261113-0085,3_combinado,643,600,pierde,0,perdedora: «643» cambia una cifra de «648»
+medellin-20261113-0086,4_combinado,2628,600,pierde,0,perdedora: «2628» cambia una cifra de «2648»
+medellin-20261113-0087,1_una,5,3000,pierde,0,perdedora: «5» cambia una cifra de «8»
+medellin-20261113-0088,2_pata,48,2500,gana,125000,ganadora: últimas 2 cifras «48» tal cual
+medellin-20261113-0089,4_combinado,2643,2000,pierde,0,perdedora: «2643» cambia una cifra de «2648»
+medellin-20261113-0090,4_combinado,2688,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+medellin-20261113-0091,3_directo,647,10000,pierde,0,perdedora: «647» cambia una cifra de «648»
+medellin-20261113-0092,2_pata,48,700,gana,35000,ganadora: últimas 2 cifras «48» tal cual
+medellin-20261113-0093,1_una,8,600,gana,3000,"ganadora: últimas 1 cifras «8» tal cual, valor mínimo exacto"
+medellin-20261113-0094,2_pata,98,2500,pierde,0,perdedora: «98» cambia una cifra de «48»
+medellin-20261113-0095,4_directo,2148,5000,pierde,0,perdedora: «2148» cambia una cifra de «2648»
+medellin-20261113-0096,2_pata,18,1000,pierde,0,perdedora: «18» cambia una cifra de «48»
+medellin-20261113-0097,3_combinado,684,3000,gana,249000,ganadora: permutación «684» de «648»
+medellin-20261113-0098,4_combinado,6648,3000,pierde,0,perdedora: «6648» cambia una cifra de «2648»
+medellin-20261113-0099,3_directo,648,3000,gana,1200000,ganadora: últimas 3 cifras «648» tal cual
+medellin-20261113-0100,2_pata,88,10000,pierde,0,perdedora: «88» cambia una cifra de «48»
+medellin-20261113-0101,4_combinado,2668,600,pierde,0,perdedora: «2668» cambia una cifra de «2648»
+medellin-20261113-0102,3_combinado,645,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+medellin-20261113-0103,4_directo,2642,2500,pierde,0,perdedora: «2642» cambia una cifra de «2648»
+medellin-20261113-0104,4_combinado,2748,1000,pierde,0,perdedora: «2748» cambia una cifra de «2648»
+medellin-20261113-0105,3_combinado,048,3000,pierde,0,perdedora: «048» cambia una cifra de «648»
+medellin-20261113-0106,3_combinado,864,1000,gana,83000,ganadora: permutación «864» de «648»
+medellin-20261113-0107,1_una,2,5000,pierde,0,perdedora: «2» cambia una cifra de «8»
+medellin-20261113-0108,4_directo,2648,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261113-0109,1_una,0,3000,pierde,0,perdedora: «0» cambia una cifra de «8»
+medellin-20261113-0110,3_directo,468,1500,pierde,0,"perdedora: «468» es permutación de «648», pero la modalidad exige el mismo orden"
+medellin-20261113-0111,4_combinado,2618,800,pierde,0,perdedora: «2618» cambia una cifra de «2648»
+medellin-20261113-0112,4_combinado,2647,1000,pierde,0,perdedora: «2647» cambia una cifra de «2648»
+medellin-20261113-0113,1_una,8,1000,gana,5000,ganadora: últimas 1 cifras «8» tal cual
+medellin-20261113-0114,4_directo,2649,3000,pierde,0,perdedora: «2649» cambia una cifra de «2648»
+medellin-20261113-0115,2_pata,47,1000,pierde,0,perdedora: «47» cambia una cifra de «48»
+medellin-20261113-0116,3_combinado,648,600,gana,49800,"ganadora: últimas 3 cifras «648» tal cual, valor mínimo exacto"
+medellin-20261113-0117,1_una,8,800,gana,4000,ganadora: últimas 1 cifras «8» tal cual
+medellin-20261113-0118,3_directo,248,3000,pierde,0,perdedora: «248» cambia una cifra de «648»
+medellin-20261113-0119,4_combinado,8642,5000,gana,1040000,ganadora: permutación «8642» de «2648»
+medellin-20261113-0120,4_directo,0648,5000,pierde,0,perdedora: «0648» cambia una cifra de «2648»
+medellin-20261113-0121,3_directo,646,3000,pierde,0,perdedora: «646» cambia una cifra de «648»
+medellin-20261113-0122,3_combinado,648,2000,gana,166000,ganadora: permutación «648» de «648»
+medellin-20261113-0123,3_directo,668,3000,pierde,0,perdedora: «668» cambia una cifra de «648»
+medellin-20261113-0124,4_combinado,6248,1000,gana,208000,ganadora: permutación «6248» de «2648»
+medellin-20261113-0125,3_directo,649,800,pierde,0,perdedora: «649» cambia una cifra de «648»
+medellin-20261113-0126,3_combinado,748,3000,pierde,0,perdedora: «748» cambia una cifra de «648»
+medellin-20261113-0127,2_pata,78,3000,pierde,0,perdedora: «78» cambia una cifra de «48»
+medellin-20261113-0128,4_directo,2698,3000,pierde,0,perdedora: «2698» cambia una cifra de «2648»
+medellin-20261113-0129,4_combinado,2628,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+medellin-20261113-0130,2_pata,18,600,pierde,0,perdedora: «18» cambia una cifra de «48»
+medellin-20261113-0131,1_una,6,5000,pierde,0,perdedora: «6» cambia una cifra de «8»
+medellin-20261113-0132,2_pata,43,5000,pierde,0,perdedora: «43» cambia una cifra de «48»
+medellin-20261113-0133,1_una,5,5000,pierde,0,perdedora: «5» cambia una cifra de «8»
+medellin-20261113-0134,1_una,4,1000,pierde,0,perdedora: «4» cambia una cifra de «8»
+medellin-20261113-0135,4_combinado,2148,800,pierde,0,perdedora: «2148» cambia una cifra de «2648»
+medellin-20261113-0136,3_combinado,688,600,pierde,0,perdedora: «688» cambia una cifra de «648»
+medellin-20261113-0137,3_directo,648,1000,gana,400000,ganadora: últimas 3 cifras «648» tal cual
+medellin-20261113-0138,4_directo,2648,10000,gana,45000000,ganadora: últimas 4 cifras «2648» tal cual
+medellin-20261113-0139,2_pata,58,5000,pierde,0,perdedora: «58» cambia una cifra de «48»
+medellin-20261113-0140,3_combinado,649,1000,pierde,0,perdedora: «649» cambia una cifra de «648»
+medellin-20261113-0141,4_combinado,2618,2000,pierde,0,perdedora: «2618» cambia una cifra de «2648»
+medellin-20261113-0142,3_combinado,678,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+medellin-20261113-0143,1_una,0,10000,pierde,0,perdedora: «0» cambia una cifra de «8»
+medellin-20261113-0144,4_combinado,2248,700,pierde,0,perdedora: «2248» cambia una cifra de «2648»
+medellin-20261113-0145,4_directo,2148,5000,pierde,0,perdedora: «2148» cambia una cifra de «2648»
+medellin-20261113-0146,3_combinado,608,2000,pierde,0,perdedora: «608» cambia una cifra de «648»
+medellin-20261113-0147,2_pata,49,2500,pierde,0,perdedora: «49» cambia una cifra de «48»
+medellin-20261113-0148,1_una,0,600,pierde,0,perdedora: «0» cambia una cifra de «8»
+medellin-20261113-0149,3_combinado,684,1000,gana,83000,ganadora: permutación «684» de «648»
+medellin-20261113-0150,3_directo,648,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261113-0151,3_directo,148,5000,pierde,0,perdedora: «148» cambia una cifra de «648»
+medellin-20261113-0152,4_directo,2647,5000,pierde,0,perdedora: «2647» cambia una cifra de «2648»
+medellin-20261113-0153,1_una,7,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+medellin-20261113-0154,3_directo,548,2500,pierde,0,perdedora: «548» cambia una cifra de «648»
+medellin-20261113-0155,4_combinado,2642,1000,pierde,0,perdedora: «2642» cambia una cifra de «2648»
+medellin-20261113-0156,3_directo,648,5000,gana,2000000,ganadora: últimas 3 cifras «648» tal cual
+medellin-20261113-0157,4_directo,2644,2500,pierde,0,perdedora: «2644» cambia una cifra de «2648»
+medellin-20261113-0158,3_combinado,048,1000,pierde,0,perdedora: «048» cambia una cifra de «648»
+medellin-20261113-0159,3_directo,642,1500,pierde,0,perdedora: «642» cambia una cifra de «648»
+medellin-20261113-0160,4_combinado,6482,1000,gana,208000,ganadora: permutación «6482» de «2648»
+medellin-20261113-0161,3_combinado,948,600,pierde,0,perdedora: «948» cambia una cifra de «648»
+medellin-20261113-0162,1_una,7,800,pierde,0,perdedora: «7» cambia una cifra de «8»
+medellin-20261113-0163,3_directo,618,1000,pierde,0,perdedora: «618» cambia una cifra de «648»
+medellin-20261113-0164,2_pata,48,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+medellin-20261113-0165,1_una,7,700,pierde,0,perdedora: «7» cambia una cifra de «8»
+medellin-20261113-0166,2_pata,42,1500,pierde,0,perdedora: «42» cambia una cifra de «48»
+medellin-20261113-0167,4_directo,2486,3000,pierde,0,"perdedora: «2486» es permutación de «2648», pero la modalidad exige el mismo orden"
+medellin-20261113-0168,2_pata,46,5000,pierde,0,perdedora: «46» cambia una cifra de «48»
+medellin-20261113-0169,3_combinado,618,2000,pierde,0,perdedora: «618» cambia una cifra de «648»
+medellin-20261113-0170,4_directo,2645,800,pierde,0,perdedora: «2645» cambia una cifra de «2648»
+medellin-20261113-0171,3_directo,638,600,pierde,0,perdedora: «638» cambia una cifra de «648»
+medellin-20261113-0172,3_directo,048,1000,pierde,0,perdedora: «048» cambia una cifra de «648»
+medellin-20261113-0173,1_una,5,3000,pierde,0,perdedora: «5» cambia una cifra de «8»
+medellin-20261113-0174,1_una,4,1000,pierde,0,perdedora: «4» cambia una cifra de «8»
+medellin-20261113-0175,4_directo,2648,5000,gana,22500000,ganadora: últimas 4 cifras «2648» tal cual
+medellin-20261113-0176,2_pata,38,10000,pierde,0,perdedora: «38» cambia una cifra de «48»
+medellin-20261113-0177,1_una,6,5000,pierde,0,perdedora: «6» cambia una cifra de «8»
+medellin-20261113-0178,3_combinado,548,600,pierde,0,perdedora: «548» cambia una cifra de «648»
+medellin-20261113-0179,2_pata,45,1000,pierde,0,perdedora: «45» cambia una cifra de «48»
+medellin-20261113-0180,1_una,8,5000,gana,25000,ganadora: últimas 1 cifras «8» tal cual
+medellin-20261113-0181,2_pata,98,2000,pierde,0,perdedora: «98» cambia una cifra de «48»
+medellin-20261113-0182,3_directo,643,10000,pierde,0,perdedora: «643» cambia una cifra de «648»
+medellin-20261113-0183,4_directo,2648,10000,gana,45000000,ganadora: últimas 4 cifras «2648» tal cual
+medellin-20261113-0184,3_combinado,642,1000,pierde,0,perdedora: «642» cambia una cifra de «648»
+medellin-20261113-0185,3_combinado,864,700,gana,58100,ganadora: permutación «864» de «648»
+medellin-20261113-0186,1_una,8,800,gana,4000,ganadora: últimas 1 cifras «8» tal cual
+medellin-20261113-0187,1_una,6,700,pierde,0,perdedora: «6» cambia una cifra de «8»
+medellin-20261113-0188,4_directo,2678,10000,pierde,0,perdedora: «2678» cambia una cifra de «2648»
+medellin-20261113-0189,3_combinado,642,1500,pierde,0,perdedora: «642» cambia una cifra de «648»
+medellin-20261113-0190,4_combinado,2678,1000,pierde,0,perdedora: «2678» cambia una cifra de «2648»
+medellin-20261113-0191,3_combinado,647,800,pierde,0,perdedora: «647» cambia una cifra de «648»
+medellin-20261113-0192,2_pata,48,600,gana,30000,"ganadora: últimas 2 cifras «48» tal cual, valor mínimo exacto"
+medellin-20261113-0193,3_directo,658,600,pierde,0,perdedora: «658» cambia una cifra de «648»
+medellin-20261113-0194,3_directo,647,800,pierde,0,perdedora: «647» cambia una cifra de «648»
+medellin-20261113-0195,4_combinado,2688,10000,pierde,0,perdedora: «2688» cambia una cifra de «2648» (otro conjunto de cifras)
+medellin-20261113-0196,3_directo,648,10000,gana,4000000,ganadora: últimas 3 cifras «648» tal cual
+medellin-20261113-0197,3_combinado,048,10000,pierde,0,perdedora: «048» cambia una cifra de «648»
+medellin-20261113-0198,2_pata,48,5000,gana,250000,ganadora: últimas 2 cifras «48» tal cual
+medellin-20261113-0199,4_directo,7648,800,pierde,0,perdedora: «7648» cambia una cifra de «2648»
+medellin-20261113-0200,4_directo,2678,600,pierde,0,perdedora: «2678» cambia una cifra de «2648»
+medellin-20261113-0201,1_una,1,2000,pierde,0,perdedora: «1» cambia una cifra de «8»
+medellin-20261113-0202,4_directo,2649,1500,pierde,0,perdedora: «2649» cambia una cifra de «2648»
+medellin-20261113-0203,4_combinado,6428,10000,gana,2080000,ganadora: permutación «6428» de «2648»
+medellin-20261113-0204,3_directo,648,700,gana,280000,ganadora: últimas 3 cifras «648» tal cual
+medellin-20261113-0205,4_directo,2658,600,pierde,0,perdedora: «2658» cambia una cifra de «2648»
+medellin-20261113-0206,3_directo,628,1000,pierde,0,perdedora: «628» cambia una cifra de «648»
+medellin-20261113-0207,3_combinado,848,10000,pierde,0,perdedora: «848» cambia una cifra de «648»
+medellin-20261113-0208,4_combinado,2647,10000,pierde,0,perdedora: «2647» cambia una cifra de «2648»
+medellin-20261113-0209,4_combinado,6482,2500,gana,520000,ganadora: permutación «6482» de «2648»
+medellin-20261113-0210,2_pata,40,1000,pierde,0,perdedora: «40» cambia una cifra de «48»

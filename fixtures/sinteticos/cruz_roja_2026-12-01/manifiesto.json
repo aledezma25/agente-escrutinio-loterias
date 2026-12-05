@@ -1,0 +1,27 @@
+{
+ "escenario": "P16",
+ "loteria": "cruz_roja",
+ "fecha_sorteo": "2026-12-01",
+ "fuentes": {
+  "A": {
+   "formato": "pdf",
+   "falla": null,
+   "publica_desde_min": 11,
+   "variante": "pdf_varias_paginas",
+   "archivos": {
+    "antes": "A_antes.pdf",
+    "publicado": "A_publicado.pdf"
+   }
+  },
+  "B": {
+   "formato": "html",
+   "falla": null,
+   "publica_desde_min": 13,
+   "variante": null,
+   "archivos": {
+    "antes": "B_antes.html",
+    "publicado": "B_publicado.html"
+   }
+  }
+ }
+}

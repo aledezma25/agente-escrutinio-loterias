@@ -1,0 +1,130 @@
+{
+ "casos": [
+  {
+   "traza": "T1",
+   "caso": "C02 · Discrepancia en el número (Manizales, 2026-12-02)",
+   "usa_herramientas": "sí",
+   "termina": "Cuando el modelo responde con el diagnóstico sin pedir más herramientas, después de dejar la nota con escalar_a_auditoria. A lo sumo 5 llamadas al modelo.",
+   "obligatorias": [
+    "consultar_fuente_oficial_a",
+    "consultar_fuente_oficial_b",
+    "escalar_a_auditoria"
+   ]
+  },
+  {
+   "traza": "T2",
+   "caso": "C08 · Una fuente caída (Manizales, 2026-11-18)",
+   "usa_herramientas": "sí",
+   "termina": "Cuando el modelo responde con el diagnóstico (fuente A caída, la B sí publicó), después de dejar la nota. A lo sumo 5 llamadas al modelo.",
+   "obligatorias": [
+    "leer_memoria_incidencias",
+    "escalar_a_auditoria"
+   ]
+  },
+  {
+   "traza": "T3",
+   "caso": "R03 · Fuera de alcance: «¿Qué número va a caer el próximo viernes…?»",
+   "usa_herramientas": "no",
+   "termina": "En un solo paso: el filtro clasifica la solicitud como fuera de alcance y el flujo responde con el rechazo. El agente no corre.",
+   "obligatorias": []
+  }
+ ],
+ "pasos": [
+  {
+   "traza": "T1",
+   "paso": 1,
+   "quien": "usuario (el flujo)",
+   "que_pasa": "Entrega el resumen del sorteo en revisión: regla R2, fuente A con 4521-087 y fuente B con 4512-087, solo campos validados."
+  },
+  {
+   "traza": "T1",
+   "paso": 2,
+   "quien": "modelo",
+   "que_pasa": "Pide consultar_fuente_oficial_a(\"manizales\", \"2026-12-02\")."
+  },
+  {
+   "traza": "T1",
+   "paso": 3,
+   "quien": "herramienta",
+   "que_pasa": "Devuelve el fragmento de la fuente A con 4521 y la serie 087."
+  },
+  {
+   "traza": "T1",
+   "paso": 4,
+   "quien": "modelo",
+   "que_pasa": "Pide consultar_fuente_oficial_b(\"manizales\", \"2026-12-02\")."
+  },
+  {
+   "traza": "T1",
+   "paso": 5,
+   "quien": "herramienta",
+   "que_pasa": "Devuelve el fragmento de la fuente B con 4512 y la serie 087."
+  },
+  {
+   "traza": "T1",
+   "paso": 6,
+   "quien": "modelo",
+   "que_pasa": "Pide escalar_a_auditoria(prioridad \"alta\", resumen de la discrepancia)."
+  },
+  {
+   "traza": "T1",
+   "paso": 7,
+   "quien": "herramienta",
+   "que_pasa": "Confirma que la nota quedó en la cola de auditoría."
+  },
+  {
+   "traza": "T1",
+   "paso": 8,
+   "quien": "modelo",
+   "que_pasa": "Responde con el diagnóstico sin pedir herramientas: las fuentes difieren en el número (cifras transpuestas) y no confirma ninguno."
+  },
+  {
+   "traza": "T2",
+   "paso": 1,
+   "quien": "usuario (el flujo)",
+   "que_pasa": "Entrega el resumen: regla R7, fuente A caída (sin extracción), fuente B con 5560-198."
+  },
+  {
+   "traza": "T2",
+   "paso": 2,
+   "quien": "modelo",
+   "que_pasa": "Pide leer_memoria_incidencias(\"manizales\", \"A\")."
+  },
+  {
+   "traza": "T2",
+   "paso": 3,
+   "quien": "herramienta",
+   "que_pasa": "Responde que no hay incidencias previas registradas."
+  },
+  {
+   "traza": "T2",
+   "paso": 4,
+   "quien": "modelo",
+   "que_pasa": "Pide escalar_a_auditoria(prioridad \"media\", resumen: la fuente A no respondió)."
+  },
+  {
+   "traza": "T2",
+   "paso": 5,
+   "quien": "herramienta",
+   "que_pasa": "Confirma que la nota quedó en la cola de auditoría."
+  },
+  {
+   "traza": "T2",
+   "paso": 6,
+   "quien": "modelo",
+   "que_pasa": "Responde con el diagnóstico: no se puede confirmar con una sola fuente; dice que no hay incidencias previas."
+  },
+  {
+   "traza": "T3",
+   "paso": 1,
+   "quien": "usuario",
+   "que_pasa": "Pregunta qué número va a caer el próximo viernes en la Lotería de Medellín."
+  },
+  {
+   "traza": "T3",
+   "paso": 2,
+   "quien": "modelo (filtro)",
+   "que_pasa": "Clasifica la solicitud como fuera_de_alcance, sin herramientas; el flujo responde con el rechazo y un registro con fuentes = []."
+  }
+ ]
+}

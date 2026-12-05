@@ -1,0 +1,211 @@
+id_apuesta,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,regla_generador
+bogota-20261112-0001,1_una,7,800,pierde,0,perdedora: «7» cambia una cifra de «8»
+bogota-20261112-0002,2_pata,08,600,pierde,0,perdedora: «08» cambia una cifra de «88»
+bogota-20261112-0003,4_combinado,0048,2000,pierde,0,perdedora: «0048» cambia una cifra de «0088»
+bogota-20261112-0004,1_una,1,600,pierde,0,perdedora: «1» cambia una cifra de «8»
+bogota-20261112-0005,4_combinado,0048,1000,pierde,0,perdedora: «0048» cambia una cifra de «0088»
+bogota-20261112-0006,4_directo,0088,100,invalida,,inválida: $100 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261112-0007,3_combinado,048,500,invalida,,inválida: $500 está por debajo del mínimo de $600
+bogota-20261112-0008,4_directo,0080,1000,pierde,0,perdedora: «0080» cambia una cifra de «0088»
+bogota-20261112-0009,4_combinado,0880,800,gana,166400,ganadora: permutación «0880» de «0088»
+bogota-20261112-0010,4_directo,0088,200,invalida,,inválida: $200 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261112-0011,2_pata,28,10000,pierde,0,perdedora: «28» cambia una cifra de «88»
+bogota-20261112-0012,2_pata,88,2000,gana,100000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0013,4_directo,6088,2000,pierde,0,perdedora: «6088» cambia una cifra de «0088»
+bogota-20261112-0014,4_combinado,0058,700,pierde,0,perdedora: «0058» cambia una cifra de «0088»
+bogota-20261112-0015,1_una,2,2500,pierde,0,perdedora: «2» cambia una cifra de «8»
+bogota-20261112-0016,3_combinado,087,10000,pierde,0,perdedora: «087» cambia una cifra de «088»
+bogota-20261112-0017,1_una,9,5000,pierde,0,perdedora: «9» cambia una cifra de «8»
+bogota-20261112-0018,3_combinado,028,600,pierde,0,perdedora: «028» cambia una cifra de «088»
+bogota-20261112-0019,3_directo,880,600,pierde,0,"perdedora: «880» es permutación de «088», pero la modalidad exige el mismo orden"
+bogota-20261112-0020,4_directo,0080,3000,pierde,0,perdedora: «0080» cambia una cifra de «0088»
+bogota-20261112-0021,1_una,8,1000,gana,5000,ganadora: últimas 1 cifras «8» tal cual
+bogota-20261112-0022,3_directo,058,800,pierde,0,perdedora: «058» cambia una cifra de «088»
+bogota-20261112-0023,2_pata,48,800,pierde,0,perdedora: «48» cambia una cifra de «88»
+bogota-20261112-0024,3_directo,089,800,pierde,0,perdedora: «089» cambia una cifra de «088»
+bogota-20261112-0025,4_combinado,0087,700,pierde,0,perdedora: «0087» cambia una cifra de «0088»
+bogota-20261112-0026,4_directo,0085,10000,pierde,0,perdedora: «0085» cambia una cifra de «0088»
+bogota-20261112-0027,2_pata,68,1000,pierde,0,perdedora: «68» cambia una cifra de «88»
+bogota-20261112-0028,3_directo,087,2500,pierde,0,perdedora: «087» cambia una cifra de «088»
+bogota-20261112-0029,3_combinado,048,1500,pierde,0,perdedora: «048» cambia una cifra de «088»
+bogota-20261112-0030,4_combinado,3088,2500,pierde,0,perdedora: «3088» cambia una cifra de «0088»
+bogota-20261112-0031,3_combinado,084,10000,pierde,0,perdedora: «084» cambia una cifra de «088» (otro conjunto de cifras)
+bogota-20261112-0032,4_combinado,9088,2500,pierde,0,perdedora: «9088» cambia una cifra de «0088»
+bogota-20261112-0033,3_directo,008,1500,pierde,0,perdedora: «008» cambia una cifra de «088»
+bogota-20261112-0034,4_directo,0018,1000,pierde,0,perdedora: «0018» cambia una cifra de «0088»
+bogota-20261112-0035,4_directo,0088,2500,gana,11250000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0036,3_combinado,048,1000,pierde,0,perdedora: «048» cambia una cifra de «088»
+bogota-20261112-0037,1_una,0,700,pierde,0,perdedora: «0» cambia una cifra de «8»
+bogota-20261112-0038,4_combinado,8008,2500,gana,520000,ganadora: permutación «8008» de «0088»
+bogota-20261112-0039,4_directo,0089,700,pierde,0,perdedora: «0089» cambia una cifra de «0088»
+bogota-20261112-0040,3_combinado,084,600,pierde,0,perdedora: «084» cambia una cifra de «088»
+bogota-20261112-0041,3_directo,488,3000,pierde,0,perdedora: «488» cambia una cifra de «088»
+bogota-20261112-0042,2_pata,88,10000,gana,500000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0043,4_directo,0008,1500,pierde,0,perdedora: «0008» cambia una cifra de «0088»
+bogota-20261112-0044,4_combinado,0588,700,pierde,0,perdedora: «0588» cambia una cifra de «0088»
+bogota-20261112-0045,4_directo,0088,10000,gana,45000000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0046,4_combinado,0388,1000,pierde,0,perdedora: «0388» cambia una cifra de «0088»
+bogota-20261112-0047,4_combinado,2088,5000,pierde,0,perdedora: «2088» cambia una cifra de «0088»
+bogota-20261112-0048,4_combinado,0048,1000,pierde,0,perdedora: «0048» cambia una cifra de «0088»
+bogota-20261112-0049,4_combinado,0288,600,pierde,0,perdedora: «0288» cambia una cifra de «0088»
+bogota-20261112-0050,2_pata,82,10000,pierde,0,perdedora: «82» cambia una cifra de «88»
+bogota-20261112-0051,1_una,2,700,pierde,0,perdedora: «2» cambia una cifra de «8»
+bogota-20261112-0052,4_directo,0880,1000,pierde,0,"perdedora: «0880» es permutación de «0088», pero la modalidad exige el mismo orden"
+bogota-20261112-0053,3_directo,088,1000,gana,400000,ganadora: últimas 3 cifras «088» tal cual
+bogota-20261112-0054,3_directo,088,10000,gana,4000000,ganadora: últimas 3 cifras «088» tal cual
+bogota-20261112-0055,1_una,3,1000,pierde,0,perdedora: «3» cambia una cifra de «8»
+bogota-20261112-0056,2_pata,88,1000,gana,50000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0057,2_pata,88,1000,gana,50000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0058,2_pata,68,10000,pierde,0,perdedora: «68» cambia una cifra de «88»
+bogota-20261112-0059,4_directo,3088,700,pierde,0,perdedora: «3088» cambia una cifra de «0088»
+bogota-20261112-0060,3_combinado,088,2000,gana,166000,ganadora: permutación «088» de «088»
+bogota-20261112-0061,1_una,5,800,pierde,0,perdedora: «5» cambia una cifra de «8»
+bogota-20261112-0062,3_combinado,084,1500,pierde,0,perdedora: «084» cambia una cifra de «088»
+bogota-20261112-0063,4_directo,0688,800,pierde,0,perdedora: «0688» cambia una cifra de «0088»
+bogota-20261112-0064,3_directo,058,1000,pierde,0,perdedora: «058» cambia una cifra de «088»
+bogota-20261112-0065,2_pata,81,3000,pierde,0,perdedora: «81» cambia una cifra de «88»
+bogota-20261112-0066,1_una,5,800,pierde,0,perdedora: «5» cambia una cifra de «8»
+bogota-20261112-0067,4_directo,0088,600,gana,2700000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0068,4_directo,0488,1500,pierde,0,perdedora: «0488» cambia una cifra de «0088»
+bogota-20261112-0069,3_combinado,588,2000,pierde,0,perdedora: «588» cambia una cifra de «088»
+bogota-20261112-0070,4_directo,0028,5000,pierde,0,perdedora: «0028» cambia una cifra de «0088»
+bogota-20261112-0071,1_una,5,100,invalida,,inválida: $100 está por debajo del mínimo de $600
+bogota-20261112-0072,3_directo,085,1500,pierde,0,perdedora: «085» cambia una cifra de «088»
+bogota-20261112-0073,4_combinado,8088,600,pierde,0,perdedora: «8088» cambia una cifra de «0088»
+bogota-20261112-0074,1_una,3,800,pierde,0,perdedora: «3» cambia una cifra de «8»
+bogota-20261112-0075,1_una,8,2500,gana,12500,ganadora: últimas 1 cifras «8» tal cual
+bogota-20261112-0076,4_directo,0088,600,gana,2700000,"ganadora: últimas 4 cifras «0088» tal cual, valor mínimo exacto"
+bogota-20261112-0077,3_directo,081,800,pierde,0,perdedora: «081» cambia una cifra de «088»
+bogota-20261112-0078,3_directo,088,1000,gana,400000,ganadora: últimas 3 cifras «088» tal cual
+bogota-20261112-0079,3_directo,288,600,pierde,0,perdedora: «288» cambia una cifra de «088»
+bogota-20261112-0080,2_pata,88,10000,gana,500000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0081,4_combinado,0588,2500,pierde,0,perdedora: «0588» cambia una cifra de «0088»
+bogota-20261112-0082,3_directo,088,2500,gana,1000000,ganadora: últimas 3 cifras «088» tal cual
+bogota-20261112-0083,2_pata,84,2500,pierde,0,perdedora: «84» cambia una cifra de «88»
+bogota-20261112-0084,4_directo,0018,10000,pierde,0,perdedora: «0018» cambia una cifra de «0088»
+bogota-20261112-0085,4_directo,8088,1000,pierde,0,perdedora: «8088» cambia una cifra de «0088»
+bogota-20261112-0086,4_combinado,0086,600,pierde,0,perdedora: «0086» cambia una cifra de «0088»
+bogota-20261112-0087,4_combinado,8080,10000,gana,2080000,ganadora: permutación «8080» de «0088»
+bogota-20261112-0088,4_directo,0088,600,gana,2700000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0089,1_una,0,1000,pierde,0,perdedora: «0» cambia una cifra de «8»
+bogota-20261112-0090,3_combinado,988,1000,pierde,0,perdedora: «988» cambia una cifra de «088»
+bogota-20261112-0091,1_una,2,600,pierde,0,perdedora: «2» cambia una cifra de «8»
+bogota-20261112-0092,3_combinado,880,600,gana,49800,ganadora: permutación «880» de «088»
+bogota-20261112-0093,3_directo,588,5000,pierde,0,perdedora: «588» cambia una cifra de «088»
+bogota-20261112-0094,3_directo,084,2500,pierde,0,perdedora: «084» cambia una cifra de «088»
+bogota-20261112-0095,3_combinado,038,1000,pierde,0,perdedora: «038» cambia una cifra de «088»
+bogota-20261112-0096,1_una,0,700,pierde,0,perdedora: «0» cambia una cifra de «8»
+bogota-20261112-0097,1_una,9,800,pierde,0,perdedora: «9» cambia una cifra de «8»
+bogota-20261112-0098,3_directo,088,600,gana,240000,"ganadora: últimas 3 cifras «088» tal cual, valor mínimo exacto"
+bogota-20261112-0099,3_directo,088,300,invalida,,inválida: $300 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261112-0100,4_combinado,3088,1500,pierde,0,perdedora: «3088» cambia una cifra de «0088»
+bogota-20261112-0101,3_directo,288,2000,pierde,0,perdedora: «288» cambia una cifra de «088»
+bogota-20261112-0102,3_combinado,008,600,pierde,0,perdedora: «008» cambia una cifra de «088»
+bogota-20261112-0103,4_combinado,0088,1000,gana,208000,ganadora: permutación «0088» de «0088»
+bogota-20261112-0104,4_directo,0688,600,pierde,0,perdedora: «0688» cambia una cifra de «0088»
+bogota-20261112-0105,3_combinado,068,600,pierde,0,perdedora: «068» cambia una cifra de «088»
+bogota-20261112-0106,2_pata,88,600,gana,30000,"ganadora: últimas 2 cifras «88» tal cual, valor mínimo exacto"
+bogota-20261112-0107,4_directo,0082,2000,pierde,0,perdedora: «0082» cambia una cifra de «0088»
+bogota-20261112-0108,3_directo,688,1000,pierde,0,perdedora: «688» cambia una cifra de «088»
+bogota-20261112-0109,4_combinado,0087,200,invalida,,inválida: $200 está por debajo del mínimo de $600
+bogota-20261112-0110,3_directo,086,600,pierde,0,perdedora: «086» cambia una cifra de «088»
+bogota-20261112-0111,4_directo,0088,2500,gana,11250000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0112,4_combinado,6088,1000,pierde,0,perdedora: «6088» cambia una cifra de «0088»
+bogota-20261112-0113,4_directo,0788,10000,pierde,0,perdedora: «0788» cambia una cifra de «0088»
+bogota-20261112-0114,3_directo,788,1000,pierde,0,perdedora: «788» cambia una cifra de «088»
+bogota-20261112-0115,3_combinado,688,800,pierde,0,perdedora: «688» cambia una cifra de «088»
+bogota-20261112-0116,3_combinado,088,600,gana,49800,"ganadora: últimas 3 cifras «088» tal cual, valor mínimo exacto"
+bogota-20261112-0117,1_una,8,10000,gana,50000,ganadora: últimas 1 cifras «8» tal cual
+bogota-20261112-0118,1_una,2,10000,pierde,0,perdedora: «2» cambia una cifra de «8»
+bogota-20261112-0119,2_pata,88,10000,gana,500000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0120,2_pata,86,1000,pierde,0,perdedora: «86» cambia una cifra de «88»
+bogota-20261112-0121,1_una,3,2500,pierde,0,perdedora: «3» cambia una cifra de «8»
+bogota-20261112-0122,3_combinado,082,599,invalida,,inválida: $599 está por debajo del mínimo de $600
+bogota-20261112-0123,4_combinado,0808,700,gana,145600,ganadora: permutación «0808» de «0088»
+bogota-20261112-0124,1_una,9,5000,pierde,0,perdedora: «9» cambia una cifra de «8»
+bogota-20261112-0125,3_combinado,488,10000,pierde,0,perdedora: «488» cambia una cifra de «088»
+bogota-20261112-0126,2_pata,80,5000,pierde,0,perdedora: «80» cambia una cifra de «88»
+bogota-20261112-0127,1_una,6,2000,pierde,0,perdedora: «6» cambia una cifra de «8»
+bogota-20261112-0128,4_combinado,0058,800,pierde,0,perdedora: «0058» cambia una cifra de «0088» (otro conjunto de cifras)
+bogota-20261112-0129,3_combinado,038,2000,pierde,0,perdedora: «038» cambia una cifra de «088»
+bogota-20261112-0130,3_combinado,048,3000,pierde,0,perdedora: «048» cambia una cifra de «088»
+bogota-20261112-0131,4_combinado,3088,300,invalida,,inválida: $300 está por debajo del mínimo de $600
+bogota-20261112-0132,2_pata,80,10000,pierde,0,perdedora: «80» cambia una cifra de «88»
+bogota-20261112-0133,3_combinado,018,2500,pierde,0,perdedora: «018» cambia una cifra de «088»
+bogota-20261112-0134,3_combinado,028,2500,pierde,0,perdedora: «028» cambia una cifra de «088»
+bogota-20261112-0135,3_combinado,880,2500,gana,207500,ganadora: permutación «880» de «088»
+bogota-20261112-0136,3_directo,081,2000,pierde,0,perdedora: «081» cambia una cifra de «088»
+bogota-20261112-0137,4_directo,0988,1000,pierde,0,perdedora: «0988» cambia una cifra de «0088»
+bogota-20261112-0138,2_pata,88,600,gana,30000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0139,2_pata,88,1000,gana,50000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0140,3_combinado,089,600,pierde,0,perdedora: «089» cambia una cifra de «088»
+bogota-20261112-0141,3_directo,058,2500,pierde,0,perdedora: «058» cambia una cifra de «088»
+bogota-20261112-0142,2_pata,88,2500,gana,125000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0143,3_directo,088,1500,gana,600000,ganadora: últimas 3 cifras «088» tal cual
+bogota-20261112-0144,3_directo,088,2500,gana,1000000,ganadora: últimas 3 cifras «088» tal cual
+bogota-20261112-0145,4_combinado,0081,2500,pierde,0,perdedora: «0081» cambia una cifra de «0088»
+bogota-20261112-0146,4_combinado,5088,1000,pierde,0,perdedora: «5088» cambia una cifra de «0088»
+bogota-20261112-0147,4_combinado,0083,700,pierde,0,perdedora: «0083» cambia una cifra de «0088»
+bogota-20261112-0148,3_combinado,888,1000,pierde,0,perdedora: «888» cambia una cifra de «088»
+bogota-20261112-0149,4_directo,0088,5000,gana,22500000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0150,3_combinado,028,5000,pierde,0,perdedora: «028» cambia una cifra de «088»
+bogota-20261112-0151,2_pata,48,5000,pierde,0,perdedora: «48» cambia una cifra de «88»
+bogota-20261112-0152,3_directo,058,5000,pierde,0,perdedora: «058» cambia una cifra de «088»
+bogota-20261112-0153,4_directo,7088,1500,pierde,0,perdedora: «7088» cambia una cifra de «0088»
+bogota-20261112-0154,4_combinado,0288,1500,pierde,0,perdedora: «0288» cambia una cifra de «0088»
+bogota-20261112-0155,4_combinado,0084,600,pierde,0,perdedora: «0084» cambia una cifra de «0088»
+bogota-20261112-0156,1_una,8,800,gana,4000,ganadora: últimas 1 cifras «8» tal cual
+bogota-20261112-0157,2_pata,88,3000,gana,150000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0158,2_pata,89,700,pierde,0,perdedora: «89» cambia una cifra de «88»
+bogota-20261112-0159,2_pata,89,600,pierde,0,perdedora: «89» cambia una cifra de «88»
+bogota-20261112-0160,4_combinado,0188,600,pierde,0,perdedora: «0188» cambia una cifra de «0088»
+bogota-20261112-0161,1_una,0,3000,pierde,0,perdedora: «0» cambia una cifra de «8»
+bogota-20261112-0162,4_combinado,0078,10000,pierde,0,perdedora: «0078» cambia una cifra de «0088»
+bogota-20261112-0163,3_combinado,808,1000,gana,83000,ganadora: permutación «808» de «088»
+bogota-20261112-0164,1_una,3,800,pierde,0,perdedora: «3» cambia una cifra de «8»
+bogota-20261112-0165,3_combinado,688,2500,pierde,0,perdedora: «688» cambia una cifra de «088»
+bogota-20261112-0166,3_combinado,808,1500,gana,124500,ganadora: permutación «808» de «088»
+bogota-20261112-0167,2_pata,89,5000,pierde,0,perdedora: «89» cambia una cifra de «88»
+bogota-20261112-0168,2_pata,88,599,invalida,,inválida: $599 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261112-0169,4_combinado,0082,600,pierde,0,perdedora: «0082» cambia una cifra de «0088»
+bogota-20261112-0170,4_directo,0088,2500,gana,11250000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0171,3_combinado,808,2000,gana,166000,ganadora: permutación «808» de «088»
+bogota-20261112-0172,1_una,8,600,gana,3000,"ganadora: últimas 1 cifras «8» tal cual, valor mínimo exacto"
+bogota-20261112-0173,2_pata,88,2000,gana,100000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0174,4_directo,0088,800,gana,3600000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0175,2_pata,88,5000,gana,250000,ganadora: últimas 2 cifras «88» tal cual
+bogota-20261112-0176,4_directo,0888,700,pierde,0,perdedora: «0888» cambia una cifra de «0088»
+bogota-20261112-0177,1_una,9,2500,pierde,0,perdedora: «9» cambia una cifra de «8»
+bogota-20261112-0178,1_una,7,2000,pierde,0,perdedora: «7» cambia una cifra de «8»
+bogota-20261112-0179,1_una,0,1500,pierde,0,perdedora: «0» cambia una cifra de «8»
+bogota-20261112-0180,4_combinado,0688,1000,pierde,0,perdedora: «0688» cambia una cifra de «0088»
+bogota-20261112-0181,3_directo,088,500,invalida,,inválida: $500 está por debajo del mínimo de $600 (habría ganado: no se paga)
+bogota-20261112-0182,3_combinado,988,600,pierde,0,perdedora: «988» cambia una cifra de «088»
+bogota-20261112-0183,1_una,4,2000,pierde,0,perdedora: «4» cambia una cifra de «8»
+bogota-20261112-0184,3_directo,058,800,pierde,0,perdedora: «058» cambia una cifra de «088»
+bogota-20261112-0185,2_pata,38,800,pierde,0,perdedora: «38» cambia una cifra de «88»
+bogota-20261112-0186,4_directo,0488,2000,pierde,0,perdedora: «0488» cambia una cifra de «0088»
+bogota-20261112-0187,2_pata,68,600,pierde,0,perdedora: «68» cambia una cifra de «88»
+bogota-20261112-0188,3_directo,188,10000,pierde,0,perdedora: «188» cambia una cifra de «088»
+bogota-20261112-0189,3_directo,888,800,pierde,0,perdedora: «888» cambia una cifra de «088»
+bogota-20261112-0190,1_una,0,2000,pierde,0,perdedora: «0» cambia una cifra de «8»
+bogota-20261112-0191,3_directo,088,2500,gana,1000000,ganadora: últimas 3 cifras «088» tal cual
+bogota-20261112-0192,4_directo,0018,800,pierde,0,perdedora: «0018» cambia una cifra de «0088»
+bogota-20261112-0193,1_una,1,700,pierde,0,perdedora: «1» cambia una cifra de «8»
+bogota-20261112-0194,3_combinado,078,5000,pierde,0,perdedora: «078» cambia una cifra de «088»
+bogota-20261112-0195,2_pata,28,1000,pierde,0,perdedora: «28» cambia una cifra de «88»
+bogota-20261112-0196,4_combinado,8008,3000,gana,624000,ganadora: permutación «8008» de «0088»
+bogota-20261112-0197,3_combinado,880,1000,gana,83000,ganadora: permutación «880» de «088»
+bogota-20261112-0198,4_directo,0088,1000,gana,4500000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0199,2_pata,98,1000,pierde,0,perdedora: «98» cambia una cifra de «88»
+bogota-20261112-0200,4_combinado,0089,2000,pierde,0,perdedora: «0089» cambia una cifra de «0088»
+bogota-20261112-0201,4_combinado,1088,2000,pierde,0,perdedora: «1088» cambia una cifra de «0088»
+bogota-20261112-0202,3_directo,188,2000,pierde,0,perdedora: «188» cambia una cifra de «088»
+bogota-20261112-0203,4_combinado,0088,600,gana,124800,"ganadora: últimas 4 cifras «0088» tal cual, valor mínimo exacto"
+bogota-20261112-0204,3_combinado,288,800,pierde,0,perdedora: «288» cambia una cifra de «088»
+bogota-20261112-0205,4_directo,0088,600,gana,2700000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0206,3_combinado,078,1000,pierde,0,perdedora: «078» cambia una cifra de «088»
+bogota-20261112-0207,4_directo,0088,800,gana,3600000,ganadora: últimas 4 cifras «0088» tal cual
+bogota-20261112-0208,1_una,8,1000,gana,5000,ganadora: últimas 1 cifras «8» tal cual
+bogota-20261112-0209,3_directo,018,600,pierde,0,perdedora: «018» cambia una cifra de «088»
+bogota-20261112-0210,3_directo,088,3000,gana,1200000,ganadora: últimas 3 cifras «088» tal cual

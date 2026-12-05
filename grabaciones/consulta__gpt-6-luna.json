@@ -1,0 +1,120 @@
+{
+ "modelo": "gpt-6-luna",
+ "laboratorio": "",
+ "fecha": "2026-12-05",
+ "parametros": {
+  "reasoning_effort": "none",
+  "max_tokens": 512,
+  "timeout": 60,
+  "max_retries": 2
+ },
+ "versiones": {
+  "langchain": "1.5.0",
+  "langchain-core": "1.8.0",
+  "langgraph": "1.2.22",
+  "langchain-anthropic": "1.7.10",
+  "langchain-google-genai": "4.5.0",
+  "langchain-openai": "1.8.0",
+  "pydantic": "2.14.4"
+ },
+ "simulado": false,
+ "indice": {
+  "1b8afd9587ab9e1a9e1a": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Pregunta: ¿Cuál es la ventana de publicación de la Lotería de Medellín?\n\n<fragmentos>\n[catalogo_fuentes.md] Fuentes de l"
+  },
+  "59f5c50b2a8a74a32560": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Pregunta: ¿Cuánto paga la modalidad 3 cifras directo?\n\n<fragmentos>\n[reglamento_chance.md] Modalidad 3 cifras directo (3"
+  },
+  "f1a39be26c1fc7fe37fb": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Pregunta: ¿Cuánto cuesta el billete entero de la Lotería de Medellín?\n\n<fragmentos>\n[calendario_y_festivos.md] La Loterí"
+  },
+  "d1b834eea4924b8d0ea5": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Pregunta: ¿Cuántos minutos después del sorteo se publica el resultado y cada cuánto se reintenta la consulta?\n\n<fragment"
+  },
+  "a967357aba247f7d1844": {
+   "etiqueta": "",
+   "ultimo_mensaje": "Pregunta: ¿Cuáles son las fuentes autorizadas para verificar el resultado de la Lotería de Medellín?\n\n<fragmentos>\n[proc"
+  }
+ },
+ "respuestas": {
+  "1b8afd9587ab9e1a9e1a": [
+   {
+    "fecha": "2026-12-05T12:26:47",
+    "intento": 1,
+    "texto": "{\"sabe\":true,\"respuesta\":\"La ventana de publicación de la Lotería de Medellín es de 10 a 15 minutos después del sorteo. La primera consulta se realiza 15 minutos después del sorteo.\",\"documentos_citados\":[\"catalogo_fuentes.md\"],\"choque\":false}",
+    "llamadas": [],
+    "tokens_entrada": 615,
+    "tokens_salida": 70,
+    "tokens_razonamiento": 0,
+    "latencia_s": 2.222,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "59f5c50b2a8a74a32560": [
+   {
+    "fecha": "2026-12-05T12:26:49",
+    "intento": 1,
+    "texto": "{\"sabe\":true,\"respuesta\":\"La modalidad 3 cifras directo paga $400 por cada peso apostado.\",\"documentos_citados\":[\"reglamento_chance.md\"],\"choque\":false}",
+    "llamadas": [],
+    "tokens_entrada": 574,
+    "tokens_salida": 48,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.765,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "f1a39be26c1fc7fe37fb": [
+   {
+    "fecha": "2026-12-05T12:26:51",
+    "intento": 1,
+    "texto": "{\"sabe\":false,\"respuesta\":\"No lo sé: los fragmentos no indican cuánto cuesta el billete entero de la Lotería de Medellín.\",\"documentos_citados\":[],\"choque\":false}",
+    "llamadas": [],
+    "tokens_entrada": 609,
+    "tokens_salida": 50,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.664,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "d1b834eea4924b8d0ea5": [
+   {
+    "fecha": "2026-12-05T12:26:52",
+    "intento": 1,
+    "texto": "{\"sabe\":true,\"respuesta\":\"Según la ventana vigente en 2026, el resultado se publica entre 10 y 15 minutos después del sorteo. La primera consulta se hace a los 15 minutos y, si no hay publicación, se reintenta cada 10 minutos durante 1 hora.\",\"documentos_citados\":[\"catalogo_fuentes.md\"],\"choque\":false}",
+    "llamadas": [],
+    "tokens_entrada": 689,
+    "tokens_salida": 87,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.369,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ],
+  "a967357aba247f7d1844": [
+   {
+    "fecha": "2026-12-05T12:27:17",
+    "intento": 1,
+    "texto": "{\"sabe\":true,\"respuesta\":\"Las fuentes autorizadas son el sitio oficial de la Lotería de Medellín (fuente A) y El Espectador (fuente B). El procedimiento exige verificar el resultado con ambas y no confirmarlo usando una sola fuente.\",\"documentos_citados\":[\"procedimiento_escrutinio.md\",\"catalogo_fuentes.md\"],\"choque\":false}",
+    "llamadas": [],
+    "tokens_entrada": 653,
+    "tokens_salida": 88,
+    "tokens_razonamiento": 0,
+    "latencia_s": 1.453,
+    "stop_reason": "stop",
+    "stop_details": null,
+    "error": null
+   }
+  ]
+ }
+}
