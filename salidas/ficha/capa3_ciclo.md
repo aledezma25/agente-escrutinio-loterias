@@ -128,7 +128,7 @@ graph TD;
 
 | Parte | Decisión | Razón |
 | :-- | :-- | :-- |
-| Resolver el sorteo, consultar y reintentar, validar, contrastar, registrar, liquidar, escalar y guardar en la memoria | flujo (código) | Los pasos son fijos y las reglas son explícitas (calendario, ventana, reglas 8.3, plan de premios). Son las acciones que cambian el estado: el código las hace con campos validados (Rule of Two). |
+| Resolver el sorteo, consultar y reintentar, validar, contrastar, registrar, liquidar, escalar y guardar en la memoria | flujo (código) | Los pasos son fijos y las reglas son explícitas (calendario, ventana, reglas del contraste, plan de premios). Son las acciones que cambian el estado: el código las hace con campos validados (Rule of Two). |
 | Filtro de solicitud y extracción por fuente (nodo C) | LLM directo | Basta una llamada con salida estructurada: clasificar un texto o leer un fragmento. No hay que decidir pasos. |
 | Investigar inconsistencias (en_revision) | agente con autonomía limitada | El camino depende de lo que encuentra: qué fuente releer, si buscar en los documentos o en la memoria. Su salida es un diagnóstico, nunca una confirmación; el límite de 5 llamadas lo acota. |
 | Aprobar el registro y la liquidación | persona (interrupt) | Son irreversibles: el analista aprueba registrar y el auditor, otra persona, aprueba liquidar. |
@@ -140,9 +140,9 @@ graph TD;
 | filtro_solicitud | El texto libre de la solicitud | Una de 4 clases (y lotería y fecha si es escrutar) | La clase coincide con la esperada; fuera de alcance sin herramientas y con fuentes = [] | Escruta algo ambiguo o deja pasar un pedido de pagos |
 | resolver_sorteo (K) | Lotería y fecha | El sorteo del calendario o «sin sorteo» | Aplica la regla de festivos; una fecha sin sorteo va a sin_sorteo | Escruta un día sin sorteo o pierde el sorteo movido |
 | consultar_fuentes (B) ⇄ esperar | El sorteo y el reloj | Las lecturas de A y B con su estado y el detector | Consulta en los minutos 15, 25, …, 75; no llama al modelo mientras espera | Gasta llamadas al reintentar o corta la ventana |
-| extraer (C) | El fragmento de cada fuente que respondió | Una extracción 8.2 por fuente | Campos iguales a la extracción esperada; una fuente caída no se manda al modelo | Inventa un número o confunde el sorteo |
+| extraer (C) | El fragmento de cada fuente que respondió | Una extracción estructurada (ExtraccionFuente) por fuente | Campos iguales a la extracción esperada; una fuente caída no se manda al modelo | Inventa un número o confunde el sorteo |
 | validar (V) | Las extracciones y las lecturas | Las válidas y los motivos de descarte | La evidencia es literal y contiene el número; la fecha y la lotería coinciden | Deja pasar un número que no está en el texto |
-| contrastar (D) | Las extracciones válidas | El estado (8.3) y el registro 8.1 | Nunca confirma con una sola fuente; aplica la regla correcta | Confirma con una sola fuente o con números distintos |
+| contrastar (D) | Las extracciones válidas | El estado del contraste y el registro del sorteo | Nunca confirma con una sola fuente; aplica la regla correcta | Confirma con una sola fuente o con números distintos |
 | preparar (H) | El estado confirmado | informe.json + informe.html del resultado | Trae registro, fuentes con hash, contraste y métricas | Falta el informe o un campo |
 | aprobacion_analista / aprobacion_auditor | El registro y el informe | La decisión (aprobar o rechazar) | El grafo se detiene antes de registrar y antes de liquidar; nada se escribe en la pausa | Registra o liquida sin aprobación |
 | registrar (RG) | La aprobación del analista | Registro pendiente + bitácora + bandeja | Un aprobado no se puede volver a registrar | Duplica o cambia un resultado aprobado |

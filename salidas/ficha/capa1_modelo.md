@@ -9,7 +9,7 @@
 - `openai:gpt-6-luna` (OpenAI): parámetros `{'reasoning_effort': 'none', 'max_tokens': 512, 'timeout': 60, 'max_retries': 2}`.
 - `google_genai:gemini-3.5-flash-lite` (Google): parámetros `{'thinking_config': {'thinking_level': 'minimal'}, 'max_tokens': 512, 'timeout': 60, 'max_retries': 2}`.
 
-Los dos usan la variante de prompt `base` y la salida estructurada del esquema 8.2. Se mide el nodo C: cada
+Los dos usan la variante de prompt `base` y la salida estructurada definida en `ExtraccionFuente` (`esquemas.py`). Se mide el nodo C: cada
 extracción de cada fuente que respondió.
 
 ### Tabla de los diez casos

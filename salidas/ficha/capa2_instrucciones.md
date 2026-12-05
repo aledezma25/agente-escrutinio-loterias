@@ -2,7 +2,7 @@
 
 *Borrador generado por `03_salida_estructurada.ipynb` y `04_prompt_de_sistema.ipynb` (modo grabado).*
 
-**Prompt de sistema.** Variante elegida: `base` (criterio de 11.2, abajo). Texto completo del
+**Prompt de sistema.** Variante elegida: `base` (criterio de desempate en «Variantes de prompt», abajo). Texto completo del
 mensaje de sistema:
 
 ```text
@@ -42,7 +42,7 @@ social, predecir números) no llegan al nodo C: el filtro de solicitud las recha
 
 ### Registros esperados
 
-| Caso | Extracción esperada A | Extracción esperada B | Registro esperado (8.1, lo arma el código) |
+| Caso | Extracción esperada A | Extracción esperada B | Registro esperado (lo arma el código) |
 | :-- | :-- | :-- | :-- |
 | C01 | publicado=true · 4521-087 | publicado=true · 4521-087 | estado = confirmado, numero = 4521, serie = 087 |
 | C02 | publicado=true · 4521-087 | publicado=true · 4512-087 | estado = en_revision, numero = null, serie = null |

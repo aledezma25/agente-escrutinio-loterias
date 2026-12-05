@@ -12,6 +12,12 @@
 | leer_memoria_incidencias | Lee las incidencias previas registradas de las fuentes de una lotería (caídas, bloqueos, cambios de formato, no publicaciones y discrepancias). fuente es A o B; si se omite, devuelve las de las dos. | loteria (texto, obligatorio); fuente («A», «B» o se omite para las dos) | Las últimas 10 incidencias como frases armadas con campos fijos; máximo 2000 caracteres | «Error: no se pudo leer la memoria de incidencias (…). Sigue sin ella y dilo en el diagnóstico.» | lectura | Bajo: solo lee; la memoria la escribe el código con campos validados |
 | escalar_a_auditoria | Deja la nota del investigador (prioridad y resumen corto) en la cola interna de auditoría. El flujo la adjunta a la única incidencia del sorteo. Úsala una sola vez. | prioridad («alta», «media» o «baja», obligatorio); resumen (texto, obligatorio, se guarda hasta 500 caracteres) | «Nota registrada en la cola de auditoría.» Una segunda nota se rechaza | «Error: la cola de auditoría no está disponible (…). La nota no se guardó; dilo en el diagnóstico. El flujo escala el sorteo igual.» | escritura | Bajo: escribe solo una nota interna que se adjunta a la incidencia; no cambia ningún resultado, no sale del sistema y una persona la revisa. En solo lectura no se ofrece |
 
+**Cómo se conectan.** Las cinco herramientas se conectan en proceso con `StructuredTool.from_function` (equivalente a
+`@tool` con esquemas Pydantic fijos en `src/escrutinio/agente.py`), usando adaptadores sintéticos o de solo lectura,
+la búsqueda BM25 local, el store JSON de memoria y una cola en memoria. No se usa un servidor FastMCP local porque
+todas las piezas corren en el mismo entorno sin servicios externos que aislar por red o proceso; agregar MCP sumaría
+complejidad de transporte sin mejorar la funcionalidad ni la seguridad del prototipo.
+
 ### Elección y argumentos
 
 La herramienta y los argumentos esperados de cada caso se escribieron antes de correr
