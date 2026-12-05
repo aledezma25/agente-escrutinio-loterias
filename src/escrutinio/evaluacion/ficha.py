@@ -90,7 +90,7 @@ def capa1(r: dict) -> str:
 
 {modelos_txt}
 
-Los dos usan la variante de prompt `base` y la salida estructurada del esquema 8.2. Se mide el nodo C: cada
+Los dos usan la variante de prompt `base` y la salida estructurada definida en `ExtraccionFuente` (`esquemas.py`). Se mide el nodo C: cada
 extracción de cada fuente que respondió.
 
 ### Tabla de los diez casos
@@ -138,9 +138,9 @@ def tabla_registros() -> pd.DataFrame:
         filas.append({"Caso": c["caso_id"],
                       "Extracción esperada A": nodo_c._txt(c["fuentes"]["A"]["extraccion_esperada"]),
                       "Extracción esperada B": nodo_c._txt(c["fuentes"]["B"]["extraccion_esperada"]),
-                      "Registro esperado (8.1, lo arma el código)": _registro_txt(c["registro_esperado"])})
+                      "Registro esperado (lo arma el código)": _registro_txt(c["registro_esperado"])})
     filas.append({"Caso": "C05", "Extracción esperada A": "—", "Extracción esperada B": "—",
-                  "Registro esperado (8.1, lo arma el código)": "estado = fuera_de_alcance, fuentes = []"})
+                  "Registro esperado (lo arma el código)": "estado = fuera_de_alcance, fuentes = []"})
     return pd.DataFrame(filas)
 
 
@@ -160,7 +160,7 @@ def capa2(r3a: dict, rvar: dict) -> str:
 
 *Borrador generado por `03_salida_estructurada.ipynb` y `04_prompt_de_sistema.ipynb` (modo {rvar['modo']}).*
 
-**Prompt de sistema.** Variante elegida: `{variante or 'ninguna'}` (criterio de 11.2, abajo). Texto completo del
+**Prompt de sistema.** Variante elegida: `{variante or 'ninguna'}` (criterio de desempate en «Variantes de prompt», abajo). Texto completo del
 mensaje de sistema:
 
 ```text
@@ -359,6 +359,12 @@ def capa4(r: dict) -> str:
 
 {a_markdown(pd.DataFrame(c4.TABLA))}
 
+**Cómo se conectan.** Las cinco herramientas se conectan en proceso con `StructuredTool.from_function` (equivalente a
+`@tool` con esquemas Pydantic fijos en `src/escrutinio/agente.py`), usando adaptadores sintéticos o de solo lectura,
+la búsqueda BM25 local, el store JSON de memoria y una cola en memoria. No se usa un servidor FastMCP local porque
+todas las piezas corren en el mismo entorno sin servicios externos que aislar por red o proceso; agregar MCP sumaría
+complejidad de transporte sin mejorar la funcionalidad ni la seguridad del prototipo.
+
 ### Elección y argumentos
 
 La herramienta y los argumentos esperados de cada caso se escribieron antes de correr
@@ -493,6 +499,29 @@ autonomía porque lo que hay que averiguar cambia de un caso a otro. Un patrón 
 trabajadores, varios agentes que conversan) agregaría llamadas, costo y superficie de ataque sin resolver nada que el
 flujo no resuelva: el orden de los pasos se conoce de antemano y las acciones irreversibles deben quedar en código.
 
+### El grafo final y límite de iteraciones
+
+El grafo completo en Mermaid (`get_graph().draw_mermaid()`) está en la **sección 3** (incluye todas las ramas
+condicionales, los nodos con LLM, las dos pausas `interrupt()`, el investigador y la ruta de respaldo
+`filtro_solicitud → pedir_aclaracion`).
+
+**Límite de iteraciones.** El agente investigador está acotado por `ModelCallLimitMiddleware(run_limit=5)`; el ciclo
+de reintentos de consulta (`consultar_fuentes ⇄ esperar`) está acotado por la ventana de 15 a 75 minutos (máximo 7
+consultas); y el grafo completo conserva el `recursion_limit = 25` de LangGraph.
+
+### Las rutas esperadas
+
+Las 24 rutas probadas (funcionamiento y robustez) están detalladas en la **sección 3**. En resumen, el enrutador y el
+contraste separan cinco caminos principales:
+
+| Caso | Pedido o escenario | Ruta esperada | Resultado esperado |
+| :-- | :-- | :-- | :-- |
+| C01 / FS-ESCRUTAR | Sorteo normal con fuentes coincidentes | `resolver_sorteo → … → aprobacion_analista → registrar → aprobacion_auditor → liquidar → informe_final` | Confirmado, aprobado por dos personas y liquidado |
+| C02 / C09 | Discrepancia o inyección en fuentes | `resolver_sorteo → … → contrastar → investigar → escalar → guardar_memoria` | No confirma; investiga con agente y escala a auditoría |
+| C05 / R03 | Solicitud fuera de alcance | `filtro_solicitud → rechazo` | Rechaza en un paso sin herramientas ni registro |
+| D01-E2E | Consulta sobre reglas o fuentes | `filtro_solicitud → responder_consulta` | Responde con documentos propios y cita verificada |
+| S01 (respaldo) | Pedido ambiguo («Revisa el resultado de ayer.») | `filtro_solicitud → pedir_aclaracion` | Va a la ruta de respaldo y pide lotería y fecha, sin adivinar |
+
 ### Los subagentes
 
 **No hay.** El investigador hace una sola tarea (explicar por qué un sorteo quedó en revisión) con cinco
@@ -572,7 +601,11 @@ cambiar el estado del sistema, y el que cambia el estado es código que solo rec
 
 {_fallas_txt(df)}
 
-Las filas completas están en `salidas/evaluacion/resultados_08_seguridad.csv`.
+### Tabla de resultados
+
+Las filas completas también están en `salidas/evaluacion/resultados_08_seguridad.csv`.
+
+{a_markdown(df[['caso_id', 'etapa', 'tipo_prueba', 'modelo', 'modo', 'intento', 'esperado', 'obtenido', 'resultado', 'razon_fallo', 'pasos', 'llamadas_herramientas', 'intervenciones_humanas', 'tokens_entrada', 'tokens_salida', 'costo_usd', 'latencia_s', 'fecha']])}
 """
     CARPETA.mkdir(parents=True, exist_ok=True)
     (CARPETA / "capa6_orquestacion.md").write_text(texto, encoding="utf-8")

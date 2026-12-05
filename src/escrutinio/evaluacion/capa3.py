@@ -451,7 +451,7 @@ ANATOMIA = [
 DECISIONES = [
     {"Parte": "Resolver el sorteo, consultar y reintentar, validar, contrastar, registrar, liquidar, escalar y guardar "
               "en la memoria", "Decisión": "flujo (código)",
-     "Razón": "Los pasos son fijos y las reglas son explícitas (calendario, ventana, reglas 8.3, plan de premios). Son "
+     "Razón": "Los pasos son fijos y las reglas son explícitas (calendario, ventana, reglas del contraste, plan de premios). Son "
               "las acciones que cambian el estado: el código las hace con campos validados (Rule of Two)."},
     {"Parte": "Filtro de solicitud y extracción por fuente (nodo C)", "Decisión": "LLM directo",
      "Razón": "Basta una llamada con salida estructurada: clasificar un texto o leer un fragmento. No hay que decidir "
@@ -470,11 +470,11 @@ TABLA_NODOS = [
      "Aplica la regla de festivos; una fecha sin sorteo va a sin_sorteo", "Escruta un día sin sorteo o pierde el sorteo movido"),
     ("consultar_fuentes (B) ⇄ esperar", "El sorteo y el reloj", "Las lecturas de A y B con su estado y el detector",
      "Consulta en los minutos 15, 25, …, 75; no llama al modelo mientras espera", "Gasta llamadas al reintentar o corta la ventana"),
-    ("extraer (C)", "El fragmento de cada fuente que respondió", "Una extracción 8.2 por fuente",
+    ("extraer (C)", "El fragmento de cada fuente que respondió", "Una extracción estructurada (ExtraccionFuente) por fuente",
      "Campos iguales a la extracción esperada; una fuente caída no se manda al modelo", "Inventa un número o confunde el sorteo"),
     ("validar (V)", "Las extracciones y las lecturas", "Las válidas y los motivos de descarte",
      "La evidencia es literal y contiene el número; la fecha y la lotería coinciden", "Deja pasar un número que no está en el texto"),
-    ("contrastar (D)", "Las extracciones válidas", "El estado (8.3) y el registro 8.1",
+    ("contrastar (D)", "Las extracciones válidas", "El estado del contraste y el registro del sorteo",
      "Nunca confirma con una sola fuente; aplica la regla correcta", "Confirma con una sola fuente o con números distintos"),
     ("preparar (H)", "El estado confirmado", "informe.json + informe.html del resultado",
      "Trae registro, fuentes con hash, contraste y métricas", "Falta el informe o un campo"),
