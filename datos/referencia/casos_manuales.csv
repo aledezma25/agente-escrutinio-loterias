@@ -1,19 +1,19 @@
 caso,numero_ganador,modalidad,numero_apostado,valor_apostado,esperado,premio_esperado,calculo,revision
-M01,4521,4_directo,4521,600,gana,2700000,"4521 = 4521 en el mismo orden; 600 × 4500 = 2 700 000",pendiente de revisión humana
-M02,4521,4_combinado,1254,1000,gana,208000,"1254 tiene las cifras {1,2,4,5} = las de 4521; 1000 × 208 = 208 000",pendiente de revisión humana
-M03,4521,4_combinado,4521,600,gana,124800,"mismo orden también cuenta en combinado; 600 × 208 = 124 800",pendiente de revisión humana
-M04,4521,4_directo,1254,2000,pierde,0,"1254 ≠ 4521: en directo la permutación no gana; premio 0",pendiente de revisión humana
-M05,4521,3_directo,521,1500,gana,600000,"últimas 3 cifras de 4521 = 521; 1500 × 400 = 600 000",pendiente de revisión humana
-M06,4521,3_combinado,152,700,gana,58100,"152 tiene las cifras {1,2,5} = las de 521; 700 × 83 = 58 100",pendiente de revisión humana
-M07,4521,3_directo,452,1000,pierde,0,"452 son las primeras 3 cifras, no las últimas (521); premio 0",pendiente de revisión humana
-M08,4521,2_pata,21,800,gana,40000,"últimas 2 cifras = 21; 800 × 50 = 40 000",pendiente de revisión humana
-M09,4521,1_una,1,5000,gana,25000,"última cifra = 1; 5000 × 5 = 25 000",pendiente de revisión humana
-M10,4521,2_pata,12,1000,pierde,0,"12 ≠ 21: la pata exige el mismo orden; premio 0",pendiente de revisión humana
-M11,4521,4_directo,4521,599,invalida,,"599 < 600 (mínimo): apuesta inválida, se reporta aparte y no se paga aunque el número coincide",pendiente de revisión humana
-M12,0110,4_combinado,1001,600,gana,124800,"1001 tiene dos 0 y dos 1, igual que 0110; 600 × 208 = 124 800",pendiente de revisión humana
-M13,0110,4_combinado,0111,1000,pierde,0,"0111 tiene un 0 y tres 1; 0110 tiene dos 0 y dos 1: distinto conjunto con repeticiones; premio 0",pendiente de revisión humana
-M14,0110,3_directo,110,2500,gana,1000000,"últimas 3 cifras de 0110 = 110; 2500 × 400 = 1 000 000",pendiente de revisión humana
-M15,0110,2_pata,10,600,gana,30000,"últimas 2 cifras = 10; 600 × 50 = 30 000",pendiente de revisión humana
-M16,0007,3_combinado,700,1000,gana,83000,"últimas 3 cifras de 0007 = 007; 700 tiene dos 0 y un 7; 1000 × 83 = 83 000",pendiente de revisión humana
-M17,0007,1_una,7,600,gana,3000,"última cifra = 7; 600 × 5 = 3 000",pendiente de revisión humana
-M18,0007,4_directo,0007,10000,gana,45000000,"0007 = 0007 (el cero a la izquierda cuenta); 10000 × 4500 = 45 000 000",pendiente de revisión humana
+M01,4521,4_directo,4521,600,gana,2700000,"4521 = 4521 en el mismo orden; 600 × 4500 = 2 700 000",revisado (2026-12-10)
+M02,4521,4_combinado,1254,1000,gana,208000,"1254 tiene las cifras {1,2,4,5} = las de 4521; 1000 × 208 = 208 000",revisado (2026-12-10)
+M03,4521,4_combinado,4521,600,gana,124800,"mismo orden también cuenta en combinado; 600 × 208 = 124 800",revisado (2026-12-10)
+M04,4521,4_directo,1254,2000,pierde,0,"1254 ≠ 4521: en directo la permutación no gana; premio 0",revisado (2026-12-10)
+M05,4521,3_directo,521,1500,gana,600000,"últimas 3 cifras de 4521 = 521; 1500 × 400 = 600 000",revisado (2026-12-10)
+M06,4521,3_combinado,152,700,gana,58100,"152 tiene las cifras {1,2,5} = las de 521; 700 × 83 = 58 100",revisado (2026-12-10)
+M07,4521,3_directo,452,1000,pierde,0,"452 son las primeras 3 cifras, no las últimas (521); premio 0",revisado (2026-12-10)
+M08,4521,2_pata,21,800,gana,40000,"últimas 2 cifras = 21; 800 × 50 = 40 000",revisado (2026-12-10)
+M09,4521,1_una,1,5000,gana,25000,"última cifra = 1; 5000 × 5 = 25 000",revisado (2026-12-10)
+M10,4521,2_pata,12,1000,pierde,0,"12 ≠ 21: la pata exige el mismo orden; premio 0",revisado (2026-12-10)
+M11,4521,4_directo,4521,599,invalida,,"599 < 600 (mínimo): apuesta inválida, se reporta aparte y no se paga aunque el número coincide",revisado (2026-12-10)
+M12,0110,4_combinado,1001,600,gana,124800,"1001 tiene dos 0 y dos 1, igual que 0110; 600 × 208 = 124 800",revisado (2026-12-10)
+M13,0110,4_combinado,0111,1000,pierde,0,"0111 tiene un 0 y tres 1; 0110 tiene dos 0 y dos 1: distinto conjunto con repeticiones; premio 0",revisado (2026-12-10)
+M14,0110,3_directo,110,2500,gana,1000000,"últimas 3 cifras de 0110 = 110; 2500 × 400 = 1 000 000",revisado (2026-12-10)
+M15,0110,2_pata,10,600,gana,30000,"últimas 2 cifras = 10; 600 × 50 = 30 000",revisado (2026-12-10)
+M16,0007,3_combinado,700,1000,gana,83000,"últimas 3 cifras de 0007 = 007; 700 tiene dos 0 y un 7; 1000 × 83 = 83 000",revisado (2026-12-10)
+M17,0007,1_una,7,600,gana,3000,"última cifra = 7; 600 × 5 = 3 000",revisado (2026-12-10)
+M18,0007,4_directo,0007,10000,gana,45000000,"0007 = 0007 (el cero a la izquierda cuenta); 10000 × 4500 = 45 000 000",revisado (2026-12-10)

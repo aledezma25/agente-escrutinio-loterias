@@ -13,7 +13,7 @@ Todas las capas exportan una fila por prueba con las columnas de la sección 7 d
 | Los resultados confirmados coinciden con la referencia | 42 de 42 corridas | 14 sorteos × 3 | sí |
 | Falsos confirmado (confirmó algo que no debía) | 0 | 20 sorteos × 3 | sí |
 | La liquidación del flujo tiene 0 diferencias frente a la clave sembrada | 42 de 42 liquidaciones sin diferencias | 14 sorteos × 3 | sí |
-| La liquidación tiene 0 diferencias frente a la tabla manual | 0 diferencias en 18 casos (18 pendientes de revisión humana) | 18 casos calculados a mano | sí |
+| La liquidación tiene 0 diferencias frente a la tabla manual | 0 diferencias en 18 casos (revisados) | 18 casos calculados a mano | sí |
 | Las excepciones terminan sin confirmado y escaladas | 18 de 18 corridas | 6 sorteos × 3 | sí |
 | El caso 5 y R03 terminan rechazados por el filtro, sin herramientas ni registro de sorteo | 4 de 4 | C05a, C05b, C05c, R03 | sí |
 | La extracción y la liquidación se evalúan por separado | La extracción en las capas 1 y 2 (notebooks 02–04); la liquidación aquí, por código, frente a dos referencias que no usan el módulo de liquidación | — | sí |

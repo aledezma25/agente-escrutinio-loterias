@@ -251,7 +251,7 @@ logros.forEach(([v, t], i) => {
 });
 texto(s, "Es una muestra sintética de prototipo, no una garantía estadística. La tabla de 18 liquidaciones calculadas a mano también da 0 diferencias, pero falta su revisión humana.", {
   x: M, y: 6.1, w: W - 2 * M, h: 0.6, fontSize: 13, color: C.accent6, italic: true });
-s.addNotes("1 minuto. Todo corrido el 2026-12-09 en modo grabado, con las grabaciones hechas en vivo. La decisión del auditor en estas corridas es simulada y queda marcada así en la bitácora. La tabla manual (datos/referencia/casos_manuales.csv) está pendiente de que el grupo la revise.");
+s.addNotes("1 minuto. Todo corrido el 2026-12-09 en modo grabado, con las grabaciones hechas en vivo. La decisión del auditor en estas corridas es simulada y queda marcada así en la bitácora. La tabla manual (datos/referencia/casos_manuales.csv) ya fue revisada a mano por el grupo.");
 
 // ---------------------------------------------------------------- 7. tasa por capa
 s = contenido("Resultados");
@@ -387,7 +387,6 @@ s.addText("Qué sigue", { placeholder: "title" });
 const columnas = [
   ["Para la entrega final", C.accent2, C.text1, [
     "Ajustar las instrucciones para las pruebas que fallan, volver a grabar y correr todo de nuevo",
-    "Revisar a mano los 18 casos de la tabla manual de la liquidación",
     "Aplicar la retroalimentación de la sustentación",
   ]],
   ["Antes de producción", C.accent1, C.background1, [

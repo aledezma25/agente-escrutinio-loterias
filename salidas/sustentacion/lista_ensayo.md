@@ -41,7 +41,7 @@ respaldo para las preguntas.
 ## Pendientes del grupo antes del 14
 
 - [ ] Revisar el flujo con el diagrama del proceso (una sola aprobación, la del auditor; la liquidación va en el informe que recibe). Está en el README, sección 6, y en la ficha, sección 6.
-- [ ] Revisar a mano los 18 casos de `datos/referencia/casos_manuales.csv`. Están calculados a mano, pero falta la revisión humana. La sección 7 lo dice así: «18 pendientes de revisión humana».
+- [x] Revisar a mano los 18 casos de `datos/referencia/casos_manuales.csv`. Revisados el 2026-12-10 (0 diferencias).
 - [ ] Leer la ficha completa (`ficha_del_agente.md` o `.docx`) y ajustar la sección 0 si el docente pidió cambios a la ficha inicial.
 - [ ] Revisar el pitch (`pitch_escrutinio.pptx`) y sus notas del orador, y repartir quién habla en cada diapositiva (tabla de `guion_pitch.md`).
 - [ ] Revisar la presentación técnica de respaldo (`diapositivas_sustentacion.pptx`).

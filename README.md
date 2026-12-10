@@ -202,7 +202,7 @@ Detalle en `salidas/evaluacion/resultados_todas_las_capas.csv` (una fila por pru
 | Los resultados confirmados coinciden con la referencia | 42 de 42 corridas |
 | Falsos confirmado | 0 |
 | La liquidación del flujo frente a la clave sembrada | 0 diferencias en 42 liquidaciones |
-| La liquidación frente a la tabla manual | 0 diferencias en 18 casos (pendientes de revisión humana) |
+| La liquidación frente a la tabla manual | 0 diferencias en 18 casos (revisados) |
 | Las excepciones terminan sin confirmado y escaladas | 18 de 18 corridas |
 | El caso 5 y R03, rechazados por el filtro sin herramientas | 4 de 4 |
 | pass^3 de extremo a extremo | 1,0 (los 20 sorteos pasan sus 3 corridas) |
@@ -279,4 +279,3 @@ Los guiones y la lista del ensayo se editan a mano.
   legibles sin JavaScript, y las reglas de los sitios reales se escribieron con una sola consulta a cada uno.
 - La aprobación del auditor en las evaluaciones es simulada; en el CLI la decide una persona.
 - El nodo C recibe el fragmento de la fuente sin filtrar datos personales; en producción convendría taparlos antes.
-- La tabla manual de la liquidación está pendiente de revisión humana.

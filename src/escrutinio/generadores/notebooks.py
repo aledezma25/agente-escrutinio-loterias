@@ -136,7 +136,7 @@ display(pd.read_json(CARPETA_DATOS / "referencia" / "solicitudes.json"))"""),
 Cada sorteo confirmado tiene 200 apuestas válidas y 10 inválidas (por debajo de $600), sin datos personales. La **clave
 sembrada** se calcula con reglas propias del generador, sin usar el módulo de liquidación: cada apuesta se construye a
 propósito como ganadora o perdedora. La **tabla manual** (`casos_manuales.csv`) trae 18 casos calculados paso a paso y
-está **pendiente de revisión humana**. La liquidación se evalúa aparte de la extracción del modelo."""),
+**revisados a mano**. La liquidación se evalúa aparte de la extracción del modelo."""),
         ("code", """ap = pd.read_csv(CARPETA_DATOS / "apuestas" / "cundinamarca_2026-11-09.csv", dtype={"numero_apostado": str})
 clave = pd.read_csv(CARPETA_DATOS / "referencia" / "clave_cundinamarca_2026-11-09.csv", dtype={"numero_apostado": str})
 print("P01 · número 4521 ·", len(ap), "apuestas")

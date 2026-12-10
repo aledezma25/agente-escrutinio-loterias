@@ -111,8 +111,9 @@ def fila_tabla_manual(modo: str) -> dict:
         ok = len(liq.invalidas) == 1 if c["esperado"] == "invalida" else liq.total_a_pagar == int(c["premio_esperado"])
         dif += not ok
     pendiente = sum(c["revision"].startswith("pendiente") for c in casos)
+    nota = f" ({pendiente} pendientes de revisión humana)" if pendiente else " (revisados)"
     return fila("e2e", "L-MANUAL", "liquidacion", "funcionamiento", "0 diferencias frente a la tabla manual",
-                f"{dif} diferencias en {len(casos)} casos ({pendiente} pendientes de revisión humana)", dif == 0,
+                f"{dif} diferencias en {len(casos)} casos{nota}", dif == 0,
                 f"{dif} diferencias", forma="codigo", modo=modo)
 
 
