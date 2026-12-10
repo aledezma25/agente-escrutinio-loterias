@@ -254,8 +254,9 @@ python -m escrutinio.congelado --fijar          # después de cambiar un prompt,
 Si se cambia un prompt, un esquema o una herramienta, sus grabaciones dejan de servir: hay que volver a grabar,
 congelar otra vez y revisar que no quede ninguna llamada sin grabación (`limpieza.py` explica cómo).
 
-**Los materiales de la sustentación** están en `salidas/sustentacion/`: la ficha completa (`.md` y `.docx`), las
-diapositivas, el guion de la demostración y la lista del ensayo. Si cambian los resultados o los textos, se regeneran
+**Los materiales de la sustentación** están en `salidas/sustentacion/`: la ficha completa (`.md` y `.docx`), el
+pitch de 10 minutos (`pitch_escrutinio.pptx` y `guion_pitch.md`), la presentación técnica de respaldo con el guion de
+su demostración, y la lista del ensayo. Si cambian los resultados o los textos, se regeneran
 con `herramientas/sustentacion/`:
 
 ```bash
@@ -267,9 +268,10 @@ python herramientas/sustentacion/armar_ficha.py --docx     # también el .docx (
 cd herramientas/sustentacion
 npm install
 node diapositivas.js ../../salidas/sustentacion/diapositivas_sustentacion.pptx
+node pitch.js ../../salidas/sustentacion/pitch_escrutinio.pptx   # el pitch: textos, cifras y notas en pitch.js
 ```
 
-El guion y la lista del ensayo se editan a mano.
+Los guiones y la lista del ensayo se editan a mano.
 
 ## 11. Limitaciones
 

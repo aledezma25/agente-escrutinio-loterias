@@ -107,7 +107,7 @@ pres.addSection({ title: "Apertura" });
 let s = pres.addSlide({ masterName: "PORTADA", sectionTitle: "Apertura" });
 s.addText("Agente de escrutinio de resultados de loterías", { placeholder: "title" });
 s.addText("Flujo con un paso de agente y la aprobación del auditor", { placeholder: "body" });
-texto(s, "Grupo 1 · Agentes de IA (aplicado) · Universidad Nacional de Colombia · 14 de diciembre de 2026", {
+texto(s, "Grupo 1 · Agentes de IA (aplicado) · Universidad Nacional de Colombia · 11 de diciembre de 2026", {
   x: M, y: 5.5, w: 8.2, h: 0.35, fontSize: 14, color: C.background2 });
 texto(s, "Natalia Segura Ramírez · Gabriela Martínez Vaca · Adrián Camilo Ledezma Beltrán · Santiago Rincón Agudelo · María José Giraldo Gutiérrez", {
   x: M, y: 5.9, w: 8.2, h: 0.6, fontSize: 12, color: C.background2 });
