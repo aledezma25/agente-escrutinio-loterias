@@ -1,4 +1,4 @@
-"""Los 20 sorteos de punta a punta (P01–P20), cada uno k = 3 veces (sección 15), con las aprobaciones simuladas.
+"""Los 20 sorteos de punta a punta (P01–P20), cada uno k = 3 veces (sección 15), con la aprobación del auditor simulada.
 
     python -m escrutinio.evaluacion.sorteos grabar     # hito H1: graba las corridas finales
     python -m escrutinio.evaluacion.sorteos grabado

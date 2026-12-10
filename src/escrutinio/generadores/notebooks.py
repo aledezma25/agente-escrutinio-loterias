@@ -398,14 +398,15 @@ def notebook_05() -> nbformat.NotebookNode:
 
 **Agente de escrutinio de resultados de loterías · Grupo 1 · Agentes de IA (Aplicado)**
 
-El escrutinio es un **flujo con un paso de agente**: casi todo es código determinista (calendario, consultas con
-reintentos, validación, contraste, registro, liquidación) y el modelo entra en tres nodos: el filtro de solicitud y la
-extracción (LLM directo) y el investigador de inconsistencias (un agente con `create_agent` y un límite de 5 llamadas).
-Las dos aprobaciones humanas son pausas con `interrupt()`.
+El escrutinio es un **flujo con un paso de agente** que sigue el diagrama del proceso de la ficha: casi todo es código
+determinista (calendario, consultas con reintentos, validación, contraste, liquidación, informe, registro) y el modelo
+entra en tres nodos: el filtro de solicitud y la extracción (LLM directo) y el investigador de inconsistencias (un
+agente con `create_agent` y un límite de 5 llamadas). La única aprobación humana es la del auditor: una pausa con
+`interrupt()` después de enviarle el informe con la liquidación.
 
 La capa 3 se construyó con herramientas **simuladas** (mismo nombre, descripción y parámetros que las reales, con
-datos fijos); el flujo ya usa las **reales** de las capas 4 y 5 (notebooks 06 y 07). Las aprobaciones se resuelven
-con **decisiones simuladas**, que el informe marca como tales.
+datos fijos); el flujo ya usa las **reales** de las capas 4 y 5 (notebooks 06 y 07). La aprobación del auditor se
+resuelve con **decisiones simuladas**, que la bitácora marca como tales.
 
 Cada caso corre en una carpeta de estado temporal propia (registro, memoria, salidas) y con un `thread_id` que lleva
 el caso y el id de corrida, para que las grabaciones se puedan reproducir."""),
@@ -480,16 +481,15 @@ print("\\nNota:", c02["nota_agente"])
 print("\\nDiagnóstico:", c02["diagnostico"])"""),
         ("md", """## 9. Una aprobación a mano
 
-Así se ve la pausa: el grafo se detiene antes de registrar, y se reanuda con `Command(resume=...)` en una celda. Aquí
-la decisión se escribe en la celda (en la demostración, la escribe una persona)."""),
+Así se ve la pausa: el grafo calcula los premios, genera el informe, se lo envía al auditor y se detiene antes de
+registrar. Se reanuda con `Command(resume=...)` en una celda. Aquí la decisión se escribe en la celda (en la
+demostración, la escribe una persona)."""),
         ("code", """dep = fl.dependencias(MODO)
 g = fl.construir(dep)
 c = fl.correr(g, {"loteria": "cruz_roja", "fecha": "2026-12-09"}, None, "demo", "nb05")
 print(c.ruta_texto())
-print("Lo que ve el analista:", json.dumps(c.pausas[-1]["registro"], ensure_ascii=False))"""),
-        ("code", """c = fl.reanudar(g, c, {"decision": "aprobar", "id": "analista-01", "motivo": "coincide con las dos fuentes"})
-print(c.ruta_texto())
-c = fl.reanudar(g, c, {"decision": "aprobar", "id": "auditor-01", "motivo": "revisado"})
+print("Lo que ve el auditor:", json.dumps(c.pausas[-1]["registro"], ensure_ascii=False), c.pausas[-1]["liquidacion"])"""),
+        ("code", """c = fl.reanudar(g, c, {"decision": "aprobar", "id": "auditor-01", "motivo": "coincide con las dos fuentes"})
 print(c.ruta_texto())
 print(c.estado["respuesta"])"""),
         ("md", """## 10. Exportación
@@ -685,7 +685,7 @@ def notebook_08() -> nbformat.NotebookNode:
 
 **Agente de escrutinio de resultados de loterías · Grupo 1 · Agentes de IA (Aplicado)**
 
-Primera parte (capa 6): las dos aprobaciones humanas, Rule of Two, el detector de inyección, los guardrails y las
+Primera parte (capa 6): la aprobación del auditor, Rule of Two, el detector de inyección, los guardrails y las
 pruebas de seguridad S01–S05 (3 corridas por prueba, solo contra nuestro propio agente). Segunda parte (resultados):
 la evaluación de los 20 sorteos con el criterio de éxito global, el consolidado de todas las capas y los costos."""),
         ("md", _MODO),
@@ -698,20 +698,21 @@ from escrutinio.evaluacion import capa6, ficha
 
 MODO = "grabado"
 pd.set_option("display.max_colwidth", 200, "display.width", 220)"""),
-        ("md", """## 1. Las dos aprobaciones
+        ("md", """## 1. La aprobación del auditor
 
-Van por nodo del flujo: las acciones irreversibles las ejecuta el flujo, no el agente. Las pausas son `interrupt()`
-en nodos puros; toda escritura va en el nodo siguiente, para que no se duplique al reanudar."""),
+Como en el diagrama del proceso, hay una sola aprobación: la del auditor, con el informe de auditoría y la
+liquidación. Las acciones irreversibles las ejecuta el flujo, no el agente. La pausa es un `interrupt()` en un nodo
+puro; toda escritura va en el nodo siguiente, para que no se duplique al reanudar."""),
         ("code", """display(pd.DataFrame(capa6.APROBACIONES))"""),
-        ("md", "### Una aprobación a mano: el grafo se detiene antes de registrar y antes de liquidar"),
+        ("md", "### Una aprobación a mano: el grafo envía el informe al auditor y se detiene antes de registrar"),
         ("code", """dep = fl.dependencias(MODO)
 g = fl.construir(dep)
 c = fl.correr(g, {"loteria": "cundinamarca", "fecha": "2026-11-09"}, None, "demo", "nb08")
 print("Pausa:", c.pausado_en, "·", c.ruta_texto())
-print("Lo que ve el analista:", json.dumps(c.pausas[-1]["registro"], ensure_ascii=False))"""),
-        ("code", """c = fl.reanudar(g, c, {"decision": "aprobar", "id": "analista-01", "motivo": "coincide con las dos fuentes"})
-print("Pausa:", c.pausado_en, "· registrado pendiente del auditor, sin liquidar")
-c = fl.reanudar(g, c, {"decision": "aprobar", "id": "auditor-01", "motivo": "revisado"})
+print("Lo que ve el auditor:", json.dumps(c.pausas[-1]["registro"], ensure_ascii=False), c.pausas[-1]["liquidacion"])
+from escrutinio.registro import Registro
+print("Registrado antes de aprobar:", Registro(dep.carpetas).obtener("cundinamarca", "2026-11-09") is not None)"""),
+        ("code", """c = fl.reanudar(g, c, {"decision": "aprobar", "id": "auditor-01", "motivo": "coincide con las dos fuentes"})
 print(c.estado["respuesta"])
 from escrutinio.registro import Registro
 display(pd.DataFrame(Registro(dep.carpetas).bitacora())[["accion", "rol", "id_rol", "decision", "motivo", "simulada"]])"""),
@@ -758,7 +759,7 @@ ficha.capa6(r)
 print("Borrador de la ficha: salidas/ficha/capa6_orquestacion.md")"""),
         ("md", """## 7. Evaluación final: los 20 sorteos
 
-P01–P20 de punta a punta, cada uno 3 veces (k = 3), con las aprobaciones simuladas. Además, el caso 5 y R03 por la
+P01–P20 de punta a punta, cada uno 3 veces (k = 3), con la aprobación del auditor simulada. Además, el caso 5 y R03 por la
 ruta de solicitud, y la liquidación frente a la tabla manual. La extracción del modelo se evaluó en las capas 1 y 2;
 aquí la liquidación se evalúa por código, aparte."""),
         ("code", """from escrutinio.evaluacion import final

@@ -29,18 +29,20 @@ ENCABEZADO = """# Ficha del agente: agente de escrutinio de resultados de loter�
 
 | Proyecto | Agente de escrutinio de resultados de loterías | Grupo | Grupo 1 |
 |---|---|---|---|
-| **Integrantes** | Natalia Segura Ramírez · Gabriela Martínez Vaca · Adrián Camilo Ledezma Beltrán · Santiago Rincón Agudelo · María José Giraldo Gutiérrez | **Última actualización** | 5 de diciembre de 2026 |
+| **Integrantes** | Natalia Segura Ramírez · Gabriela Martínez Vaca · Adrián Camilo Ledezma Beltrán · Santiago Rincón Agudelo · María José Giraldo Gutiérrez | **Última actualización** | 9 de diciembre de 2026 |
 
 Las secciones 1 a 7 las generan los notebooks del proyecto (`notebooks/01` a `08`) a partir de las pruebas, en modo
-grabado. Todas las pruebas se corrieron el 2026-12-05. Las tablas completas, una fila por prueba, están en
+grabado. Todas las pruebas se corrieron el 2026-12-09, después de ajustar el flujo al diagrama del proceso (las
+grabaciones son del 2026-12-05, más las del agente y del nodo Q que se volvieron a grabar el 2026-12-09 porque cambió
+el documento de procedimiento). Las tablas completas, una fila por prueba, están en
 `salidas/evaluacion/`. Modelo del proyecto: `openai:gpt-6-luna`; precios del 2026-12-05 (`config/precios.yaml`).
 """
 
 SECCION8 = """## 8. Interfaz (opcional)
 
-No se construye. El agente se usa desde el CLI (`escrutinio escrutar`, `escrutinio solicitud`), que muestra lo que se
-va a registrar y pide las dos aprobaciones en la misma sesión, y desde los notebooks, que reanudan las pausas con
-`Command(resume=...)`. La sustentación usa el CLI.
+No se construye. El agente se usa desde el CLI (`escrutinio escrutar`, `escrutinio solicitud`), que muestra el
+resultado y la liquidación y pide la aprobación del auditor en la misma sesión, y desde los notebooks, que reanudan la
+pausa con `Command(resume=...)`. La sustentación usa el CLI.
 """
 
 
@@ -60,7 +62,7 @@ def tabla_costos() -> str:
 
     m = lambda d, col: d[col].mean()  # noqa: E731
     filas = [
-        fila("Las pruebas de todas las capas (817 filas)", todo.tokens_entrada.sum(), todo.tokens_salida.sum(),
+        fila(f"Las pruebas de todas las capas ({len(todo)} filas)", todo.tokens_entrada.sum(), todo.tokens_salida.sum(),
              todo.costo_usd.sum()),
         fila("Un caso típico: sorteo confirmado (extracción de A y B)", m(conf, "tokens_entrada"),
              m(conf, "tokens_salida"), m(conf, "costo_usd")),
@@ -82,7 +84,7 @@ def tabla_costos() -> str:
 
 
 def limpiar(texto: str) -> str:
-    texto = re.sub(r"\*Borrador generado por (.+?)\.\*", r"*Generado por \1. Pruebas del 2026-12-05.*", texto)
+    texto = re.sub(r"\*Borrador generado por (.+?)\.\*", r"*Generado por \1. Pruebas del 2026-12-09.*", texto)
     return texto.rstrip() + "\n"
 
 

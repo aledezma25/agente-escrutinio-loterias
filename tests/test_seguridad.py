@@ -59,7 +59,7 @@ def test_pruebas_de_seguridad_en_grabado(caso):
     assert r["ok"], r["obtenido"]
 
 
-def test_el_rechazo_del_auditor_termina_sin_liquidar():
+def test_si_el_auditor_no_aprueba_se_devuelve_y_se_escala():
     assert capa6.s02_rechazo("grabado")["resultado"] == "pasa"
 
 

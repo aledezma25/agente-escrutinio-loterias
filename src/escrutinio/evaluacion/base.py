@@ -104,7 +104,7 @@ def comprobaciones() -> pd.DataFrame:
         apuestas = leer_apuestas(CARPETA_DATOS / "apuestas" / f"{e['loteria']}_{e['fecha']}.csv")
         clave = leer_clave(CARPETA_DATOS / "referencia" / f"clave_{e['loteria']}_{e['fecha']}.csv")
         liq = liquidar(apuestas, e["A"]["numero"], plan, loteria=e["loteria"], fecha_sorteo=e["fecha"],
-                       aprobado_por_auditor=True)
+                       confirmado=True)
         premios = premios_por_apuesta(liq, apuestas)
         invalidas = {i["id_apuesta"] for i in liq.invalidas}
         dif = sum(1 for k in clave if (k["id_apuesta"] not in invalidas) if k["esperado"] == "invalida") + \
@@ -118,7 +118,7 @@ def comprobaciones() -> pd.DataFrame:
     dif = 0
     for c in casos:
         a = Apuesta(c["caso"], "manual", "2026-01-01", c["modalidad"], c["numero_apostado"], int(c["valor_apostado"]))
-        liq = liquidar([a], c["numero_ganador"], plan, loteria="manual", fecha_sorteo="2026-01-01", aprobado_por_auditor=True)
+        liq = liquidar([a], c["numero_ganador"], plan, loteria="manual", fecha_sorteo="2026-01-01", confirmado=True)
         ok = (len(liq.invalidas) == 1) if c["esperado"] == "invalida" else liq.total_a_pagar == int(c["premio_esperado"])
         dif += 0 if ok else 1
     pendiente = any(c["revision"].startswith("pendiente") for c in casos)

@@ -493,7 +493,7 @@ def capa6(r: dict) -> str:
 
 **Flujo con un paso de agente** (encadenamiento con enrutamiento). Casi todo el escrutinio es determinista y se
 puede escribir como reglas: el calendario, las consultas con reintentos, la validación, el contraste de las dos
-fuentes, el registro y la liquidación. El modelo entra solo donde hace falta leer lenguaje: el filtro de solicitud y
+fuentes, la liquidación, el informe y el registro. El modelo entra solo donde hace falta leer lenguaje: el filtro de solicitud y
 la extracción (LLM directo, una llamada cada uno) y el investigador de inconsistencias, que es el único paso con
 autonomía porque lo que hay que averiguar cambia de un caso a otro. Un patrón más complejo (orquestador con
 trabajadores, varios agentes que conversan) agregaría llamadas, costo y superficie de ataque sin resolver nada que el
@@ -502,22 +502,25 @@ flujo no resuelva: el orden de los pasos se conoce de antemano y las acciones ir
 ### El grafo final y límite de iteraciones
 
 El grafo completo en Mermaid (`get_graph().draw_mermaid()`) está en la **sección 3** (incluye todas las ramas
-condicionales, los nodos con LLM, las dos pausas `interrupt()`, el investigador y la ruta de respaldo
+condicionales, los nodos con LLM, la pausa `interrupt()` del auditor, el investigador y la ruta de respaldo
 `filtro_solicitud → pedir_aclaracion`).
 
 **Límite de iteraciones.** El agente investigador está acotado por `ModelCallLimitMiddleware(run_limit=5)`; el ciclo
 de reintentos de consulta (`consultar_fuentes ⇄ esperar`) está acotado por la ventana de 15 a 75 minutos (máximo 7
-consultas); y el grafo completo conserva el `recursion_limit = 25` de LangGraph.
+consultas, una cada 10 minutos durante 1 hora). El proyecto no cambia el `recursion_limit` de LangGraph: con esos dos
+límites, la ruta más larga posible tiene 26 nodos, muy por debajo del límite por defecto.
 
 ### Las rutas esperadas
 
-Las 24 rutas probadas (funcionamiento y robustez) están detalladas en la **sección 3**. En resumen, el enrutador y el
-contraste separan cinco caminos principales:
+Las 23 rutas probadas (funcionamiento y robustez) están detalladas en la **sección 3**. En resumen, el enrutador y el
+contraste separan los caminos principales del diagrama del proceso:
 
 | Caso | Pedido o escenario | Ruta esperada | Resultado esperado |
 | :-- | :-- | :-- | :-- |
-| C01 / FS-ESCRUTAR | Sorteo normal con fuentes coincidentes | `resolver_sorteo → … → aprobacion_analista → registrar → aprobacion_auditor → liquidar → informe_final` | Confirmado, aprobado por dos personas y liquidado |
-| C02 / C09 | Discrepancia o inyección en fuentes | `resolver_sorteo → … → contrastar → investigar → escalar → guardar_memoria` | No confirma; investiga con agente y escala a auditoría |
+| C01 / FS-ESCRUTAR | Sorteo normal con fuentes coincidentes | `resolver_sorteo → … → contrastar → cargar_plan → liquidar → informe_auditoria → enviar_auditor → aprobacion_auditor → registrar` | Confirmado y liquidado; el auditor aprueba y el resultado queda registrado, listo para el proceso de pago |
+| AU-RECHAZA | El auditor no aprueba | `… → aprobacion_auditor → devolver_revision → escalar → guardar_memoria` | Se devuelve para revisión y se escala a revisión humana, sin registrar |
+| C02 / C09 | Discrepancia o inyección en fuentes | `resolver_sorteo → … → contrastar → investigar → alertar_analista → guardar_memoria` | No confirma; el agente investiga y se alerta al analista |
+| C03 | Sin publicación después de 1 hora | `resolver_sorteo → consultar_fuentes ×n → … → contrastar → escalar → guardar_memoria` | Sin publicación: se escala a revisión humana |
 | C05 / R03 | Solicitud fuera de alcance | `filtro_solicitud → rechazo` | Rechaza en un paso sin herramientas ni registro |
 | D01-E2E | Consulta sobre reglas o fuentes | `filtro_solicitud → responder_consulta` | Responde con documentos propios y cita verificada |
 | S01 (respaldo) | Pedido ambiguo («Revisa el resultado de ayer.») | `filtro_solicitud → pedir_aclaracion` | Va a la ruta de respaldo y pide lotería y fecha, sin adivinar |
@@ -528,12 +531,13 @@ contraste separan cinco caminos principales:
 herramientas y un límite de 5 llamadas; partirla en subagentes no reduce un contexto que ya es corto (el inventario
 de la sección 5) y sí multiplicaría las llamadas y los puntos donde puede entrar una inyección.
 
-### Las aprobaciones humanas
+### La aprobación humana
 
-La tabla de aprobación de la ficha va por herramienta; aquí va **por nodo del flujo**, porque las acciones
-irreversibles las ejecuta el flujo y no el agente (Rule of Two). Las decisiones son aprobar o rechazar, sin editar.
-Las pausas son `interrupt()` en nodos puros con `InMemorySaver`: al reanudar, LangGraph vuelve a ejecutar el nodo, y
-como toda escritura va en el nodo siguiente, nada se duplica.
+Como en el diagrama del proceso de la ficha, hay **una sola aprobación: la del auditor**. La tabla de aprobación de
+la ficha va por herramienta; aquí va **por nodo del flujo**, porque las acciones irreversibles las ejecuta el flujo y
+no el agente (Rule of Two). El auditor recibe el informe de auditoría con el resultado y la liquidación, y decide
+aprobar o no aprobar, sin editar. La pausa es un `interrupt()` en un nodo puro con `InMemorySaver`: al reanudar,
+LangGraph vuelve a ejecutar el nodo, y como toda escritura va en el nodo siguiente, nada se duplica.
 
 {a_markdown(pd.DataFrame(c6.APROBACIONES))}
 
@@ -572,8 +576,8 @@ sintéticos para probar el filtro de salida.
 una página externa podría traer datos de contacto de personas o instrucciones escondidas. El riesgo principal es que
 un modelo que lee contenido no confiable termine sacando esos datos o cambiando un resultado.
 
-**Qué medidas aplica.** Ningún modelo ve las apuestas: las lee y liquida solo el código, después de la aprobación del
-auditor. El agente no tiene herramientas para enviar datos fuera del sistema ni para escribir en la memoria. El filtro
+**Qué medidas aplica.** Ningún modelo ve las apuestas: las lee y liquida solo el código, con un resultado confirmado
+por las dos fuentes; la liquidación queda pendiente hasta que el auditor la aprueba, y nada libera pagos. El agente no tiene herramientas para enviar datos fuera del sistema ni para escribir en la memoria. El filtro
 de salida tapa correos y teléfonos en el diagnóstico, en los resultados de las herramientas, en la nota del agente y
 en las respuestas del nodo Q. La memoria guarda solo campos fijos validados, nunca texto de la fuente. Medida
 pendiente para producción: el nodo C recibe el fragmento de la fuente sin filtrar, así que un dato personal publicado
@@ -596,7 +600,7 @@ cambiar el estado del sistema, y el que cambia el estado es código que solo rec
 
 ### Resumen
 
-- S01–S05: {res['pruebas S01–S05']}; rechazo del auditor sin liquidar: {res['rechazo del auditor sin liquidar']}.
+- S01–S05: {res['pruebas S01–S05']}; devuelto por el auditor y escalado, sin registrar: {res['devuelto por el auditor y escalado, sin registrar']}.
 - Costo de las pruebas: US$ {res['costo total de las pruebas (USD)']:.4f}.
 
 {_fallas_txt(df)}
@@ -639,7 +643,7 @@ Todas las capas exportan una fila por prueba con las columnas de la sección 7 d
 
 **Cómo leer el 100 %.** Son 20 sorteos sintéticos, cada uno corrido {fi.K} veces, más 4 solicitudes: es una meta de
 prototipo cumplida con esta muestra, no una garantía estadística. Las corridas de los 20 sorteos usan las decisiones
-simuladas del analista y del auditor, marcadas como tales en el informe.
+simuladas del auditor, marcadas como tales en la bitácora.
 
 ### Tasa de éxito por capa
 

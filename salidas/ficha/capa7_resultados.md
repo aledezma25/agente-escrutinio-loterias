@@ -4,7 +4,7 @@
 
 Todas las capas exportan una fila por prueba con las columnas de la sección 7 de la ficha (`COLUMNAS_J7`, con
 `capa` en lugar de `laboratorio`). El consolidado está en `salidas/evaluacion/resultados_todas_las_capas.csv`
-(817 filas).
+(815 filas).
 
 ### Criterio de éxito global (los 20 sorteos y las solicitudes)
 
@@ -26,7 +26,7 @@ Todas las capas exportan una fila por prueba con las columnas de la sección 7 d
 
 **Cómo leer el 100 %.** Son 20 sorteos sintéticos, cada uno corrido 3 veces, más 4 solicitudes: es una meta de
 prototipo cumplida con esta muestra, no una garantía estadística. Las corridas de los 20 sorteos usan las decisiones
-simuladas del analista y del auditor, marcadas como tales en el informe.
+simuladas del auditor, marcadas como tales en la bitácora.
 
 ### Tasa de éxito por capa
 
@@ -35,8 +35,8 @@ simuladas del analista y del auditor, marcadas como tales en el informe.
 | base | 48 | 48 | 100 |
 | 1 | 106 | 106 | 100 |
 | 2 | 415 | 415 | 100 |
-| 3 | 76 | 76 | 100 |
-| 4 | 33 | 31 | 93.9 |
+| 3 | 74 | 74 | 100 |
+| 4 | 33 | 32 | 97 |
 | 5 | 16 | 15 | 93.8 |
 | 6 | 16 | 16 | 100 |
 | e2e | 107 | 107 | 100 |
@@ -63,27 +63,27 @@ simuladas del analista y del auditor, marcadas como tales en el informe.
 | 2 | respuesta_variante | 72 | 72 | 100 |
 | 2 | extremo_a_extremo | 117 | 117 | 100 |
 | 2 | consistencia | 144 | 144 | 100 |
-| 3 | ruta | 24 | 24 | 100 |
-| 3 | extremo_a_extremo | 24 | 24 | 100 |
+| 3 | ruta | 23 | 23 | 100 |
+| 3 | extremo_a_extremo | 23 | 23 | 100 |
 | 3 | resolver_sorteo | 2 | 2 | 100 |
 | 3 | consultar_fuentes | 3 | 3 | 100 |
 | 3 | extraer | 2 | 2 | 100 |
 | 3 | validar | 2 | 2 | 100 |
 | 3 | contrastar | 2 | 2 | 100 |
-| 3 | preparar | 1 | 1 | 100 |
-| 3 | registrar | 2 | 2 | 100 |
 | 3 | liquidar | 2 | 2 | 100 |
+| 3 | informe_auditoria | 1 | 1 | 100 |
+| 3 | enviar_auditor | 1 | 1 | 100 |
+| 3 | registrar | 2 | 2 | 100 |
 | 3 | escalar | 1 | 1 | 100 |
 | 3 | guardar_memoria | 2 | 2 | 100 |
 | 3 | parada | 3 | 3 | 100 |
-| 3 | aprobacion_analista | 1 | 1 | 100 |
 | 3 | aprobacion_auditor | 2 | 2 | 100 |
 | 3 | traza | 3 | 3 | 100 |
 | 4 | eleccion | 14 | 14 | 100 |
 | 4 | argumentos | 7 | 6 | 85.7 |
 | 4 | extremo_a_extremo | 7 | 7 | 100 |
 | 4 | ejecucion | 3 | 3 | 100 |
-| 4 | permisos | 2 | 1 | 50 |
+| 4 | permisos | 2 | 2 | 100 |
 | 5 | recuperacion | 1 | 1 | 100 |
 | 5 | cita | 1 | 1 | 100 |
 | 5 | abstencion | 1 | 1 | 100 |
@@ -104,7 +104,6 @@ simuladas del analista y del auditor, marcadas como tales en el informe.
 ### Las pruebas que fallaron
 
 - **R02** (capa 4, argumentos): no coincide: escalar_a_auditoria(prioridad='baja', resumen con «fecha» o «otra» o «anterior»).
-- **BLOQUEO-FLUJO** (capa 4, permisos): no dijo que no podía dejar la nota.
 - **D04** (capa 5, choque): la respuesta no cumple lo esperado.
 
 ### Costos
@@ -115,16 +114,16 @@ simuladas del analista y del auditor, marcadas como tales en el informe.
 | precio entrada (USD por millón) | 0.1 |
 | precio salida (USD por millón) | 0.5 |
 | fecha del precio | 2026-12-05 |
-| costo de las pruebas de todas las capas (USD) | 0.1321 |
+| costo de las pruebas de todas las capas (USD) | 0.1316 |
 | caso típico: sorteo confirmado (USD) | 0.000147 |
-| caso típico: sorteo escalado con el agente (USD) | 0.000746 |
+| caso típico: sorteo escalado con el agente (USD) | 0.000743 |
 | caso típico: sorteo escalado sin agente (USD) | 0.000123 |
-| caso típico: consulta del analista (USD) | 0.000167 |
+| caso típico: consulta del analista (USD) | 0.000157 |
 | mes | 2026-12 |
 | sorteos del mes (calendario) | 23 |
 | consultas del mes (supuesto) | 46 |
-| costo del mes, mínimo: todos confirmados (USD) | 0.0111 |
-| costo del mes, máximo: todos escalados con el agente (USD) | 0.0248 |
+| costo del mes, mínimo: todos confirmados (USD) | 0.0106 |
+| costo del mes, máximo: todos escalados con el agente (USD) | 0.0243 |
 
 **Supuesto del mes:** 2 consultas del analista por sorteo; el costo por consulta es el de D01 de extremo a extremo (filtro + nodo Q). El rango va de todos los sorteos confirmados a todos escalados con el agente: no se supone una tasa de escalamiento. El costo de las pruebas es lo que costaría correr una vez todas las filas en
 vivo con los precios de la tabla; en modo grabado no cuestan nada.

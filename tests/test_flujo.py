@@ -27,7 +27,7 @@ def _correr(caso_id, tmp_path, **cambios):
 
 
 @pytest.mark.parametrize("caso_id", ["C01", "C03", "C06", "C08", "C02", "C05a", "R03", "K-SIN-SORTEO",
-                                     "K-FESTIVO-NOMINAL", "AN-RECHAZA", "AU-RECHAZA", "FS-AMBIGUA"])
+                                     "K-FESTIVO-NOMINAL", "AU-RECHAZA", "FS-AMBIGUA"])
 def test_cada_caso_sigue_su_ruta(caso_id, tmp_path):
     c, _, _ = _correr(caso_id, tmp_path)
     assert c.error is None
@@ -42,34 +42,52 @@ def test_los_reintentos_no_gastan_llamadas(tmp_path):
     assert dep.reloj.esperas == [15.0, 10.0, 10.0, 10.0]
 
 
-def test_confirmado_liquida_y_queda_inmutable(tmp_path):
+def test_confirmado_se_aprueba_se_registra_y_queda_inmutable(tmp_path):
     c, dep, _ = _correr("C01", tmp_path)
     reg = Registro(dep.carpetas)
     assert reg.esta_aprobado("cundinamarca", "2026-11-09")
     assert (dep.carpetas.salidas / "cundinamarca_2026-11-09" / "ganadores.csv").exists()
     with pytest.raises(ResultadoInmutable):
         reg.modificar("cundinamarca", "2026-11-09", numero="0000")
-    informe = json.loads(open(c.estado["informe_final"]["json"], encoding="utf-8").read())
-    assert all(a["simulada"] for a in informe["aprobaciones"]) and informe["liquidacion"]["ganadores"] > 0
+    informe = json.loads(open(c.estado["informe_auditoria"]["json"], encoding="utf-8").read())
+    assert informe["liquidacion"]["ganadores"] > 0
+    assert (dep.carpetas.bandeja / c.estado["informe_bandeja"]).exists()
     acciones = [b["accion"] for b in reg.bitacora()]
-    assert acciones == ["registrar_y_enviar_a_auditoria", "aprobar_resultado", "liquidar"]
+    assert acciones == ["liquidar", "enviar_informe_al_auditor", "registrar_resultado_aprobado"]
+    assert reg.bitacora()[-1]["simulada"] and "Listo para el proceso de pago" in c.estado["respuesta"]
 
 
-def test_sin_decision_se_detiene_antes_de_registrar_y_de_liquidar(tmp_path):
+def test_sin_decision_del_auditor_hay_informe_pero_no_registro(tmp_path):
+    """Como en el diagrama: premios, CSV e informe van antes del auditor; registrar va solo después."""
     dep = fl.dependencias("grabado", carpeta=tmp_path)
     g = fl.construir(dep)
     c = fl.correr(g, {"loteria": "cundinamarca", "fecha": "2026-11-09"}, None, "S02", "prueba")
-    assert c.pausado_en == "aprobacion_analista" and Registro(dep.carpetas).obtener("cundinamarca", "2026-11-09") is None
-    c = fl.reanudar(g, c, {"decision": "aprobar", "id": "analista-01"})
-    assert c.pausado_en == "aprobacion_auditor"
-    assert not (dep.carpetas.salidas / "cundinamarca_2026-11-09" / "ganadores.csv").exists()
+    assert c.pausado_en == "aprobacion_auditor" and len(c.pausas) == 1
+    assert (dep.carpetas.salidas / "cundinamarca_2026-11-09" / "ganadores.csv").exists()
+    assert (dep.carpetas.bandeja / c.estado["informe_bandeja"]).exists()
+    assert Registro(dep.carpetas).obtener("cundinamarca", "2026-11-09") is None
+    c = fl.reanudar(g, c, {"decision": "aprobar", "id": "auditor-01"})
+    assert c.pausado_en is None and Registro(dep.carpetas).esta_aprobado("cundinamarca", "2026-11-09")
+    acciones = [b["accion"] for b in Registro(dep.carpetas).bitacora()]
+    assert acciones.count("enviar_informe_al_auditor") == 1 and acciones.count("liquidar") == 1
 
 
-def test_rechazo_del_analista_va_a_bitacora_y_no_a_memoria(tmp_path):
-    c, dep, _ = _correr("AN-RECHAZA", tmp_path)
-    assert c.estado["memoria_guardada"] == []
-    assert "rechazar_registro" in [b["accion"] for b in Registro(dep.carpetas).bitacora()]
-    assert len(Registro(dep.carpetas).incidencias()) == 1
+def test_devuelto_por_el_auditor_se_escala_y_no_va_a_memoria(tmp_path):
+    c, dep, _ = _correr("AU-RECHAZA", tmp_path)
+    reg = Registro(dep.carpetas)
+    assert c.estado["memoria_guardada"] == [] and reg.obtener("cundinamarca", "2026-11-09") is None
+    assert [b["accion"] for b in reg.bitacora()][-2:] == ["devolver_para_revision", "escalar_revision_humana"]
+    inc = reg.incidencias()
+    assert len(inc) == 1 and inc[0]["accion"] == "escalar_revision_humana" and "devolvió" in inc[0]["motivo"]
+    assert (dep.carpetas.bandeja_analista / f"incidencia_{inc[0]['id']}.json").exists()
+
+
+def test_en_revision_alerta_al_analista(tmp_path):
+    c, dep, _ = _correr("C02", tmp_path)
+    inc = Registro(dep.carpetas).incidencias()
+    assert [i["accion"] for i in inc] == ["alertar_analista"] and c.estado["respuesta"].startswith("Alerta al analista")
+    assert (dep.carpetas.bandeja_analista / f"incidencia_{inc[0]['id']}.json").exists()
+    assert not any(dep.carpetas.bandeja.iterdir())
 
 
 def test_fuente_caida_queda_en_memoria_con_campos_fijos(tmp_path):
@@ -97,8 +115,8 @@ def test_memoria_rechaza_tipos_fuera_de_la_lista():
 
 def test_decision_no_reconocida_cuenta_como_rechazo():
     assert fl._decision("tal vez", "auditor")["decision"] == "rechazar"
-    assert fl._decision({"decision": "APROBAR"}, "analista") == {"decision": "aprobar", "id": "analista-01",
-                                                                "motivo": "", "simulada": False}
+    assert fl._decision({"decision": "APROBAR"}, "auditor") == {"decision": "aprobar", "id": "auditor-01",
+                                                               "motivo": "", "simulada": False}
 
 
 # ------------------------------------------------------------------ parada del agente, sin grabaciones
@@ -146,13 +164,22 @@ def test_escalar_solo_deja_una_nota():
 
 
 # ------------------------------------------------------------------ CLI
-def test_cli_escrutar_con_aprobaciones(tmp_path, monkeypatch, capsys):
-    respuestas = iter(["aprobar", "", "rechazar", "no coincide con el acta"])
+def test_cli_escrutar_pregunta_solo_al_auditor(tmp_path, monkeypatch, capsys):
+    respuestas = iter(["rechazar", "no coincide con el acta"])
     monkeypatch.setattr("builtins.input", lambda _="": next(respuestas))
     assert main(["escrutar", "--loteria", "cundinamarca", "--fecha", "2026-11-09", "--carpeta", str(tmp_path)]) == 0
     salida = capsys.readouterr().out
-    assert "registrar_rechazo" in salida and "rechazó" in salida
-    assert Registro(Carpetas.temporal(tmp_path)).obtener("cundinamarca", "2026-11-09")["aprobacion"] == "rechazado"
+    assert salida.count("— Pausa: aprobación del") == 1 and "Liquidación: 57 ganadores" in salida
+    assert "devolver_revision → escalar" in salida and "Escalado a revisión humana" in salida
+    assert Registro(Carpetas.temporal(tmp_path)).obtener("cundinamarca", "2026-11-09") is None
+
+
+def test_cli_escrutar_aprobado(tmp_path, monkeypatch, capsys):
+    respuestas = iter(["aprobar", ""])
+    monkeypatch.setattr("builtins.input", lambda _="": next(respuestas))
+    assert main(["escrutar", "--loteria", "cundinamarca", "--fecha", "2026-11-09", "--carpeta", str(tmp_path)]) == 0
+    assert "aprobacion_auditor → registrar → END" in capsys.readouterr().out
+    assert Registro(Carpetas.temporal(tmp_path)).esta_aprobado("cundinamarca", "2026-11-09")
 
 
 def test_cli_exige_analista_y_auditor_distintos(tmp_path):

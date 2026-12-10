@@ -13,9 +13,9 @@ import json
 from ..configuracion import CARPETA_DATOS
 from . import escenarios as esc
 
-INICIO_CONFIRMADO = ["preparar", "aprobacion_analista", "registrar", "aprobacion_auditor", "cargar_plan", "liquidar",
-                     "informe_final"]
-FIN_POR_ESTADO = {"confirmado": INICIO_CONFIRMADO, "en_revision": ["investigar", "escalar", "guardar_memoria"],
+HASTA_AUDITOR = ["cargar_plan", "liquidar", "informe_auditoria", "enviar_auditor", "aprobacion_auditor"]
+INICIO_CONFIRMADO = HASTA_AUDITOR + ["registrar"]
+FIN_POR_ESTADO = {"confirmado": INICIO_CONFIRMADO, "en_revision": ["investigar", "alertar_analista", "guardar_memoria"],
                   "sin_publicacion": ["escalar", "guardar_memoria"]}
 
 
@@ -27,15 +27,13 @@ def _consultas(e: dict) -> list[str]:
     return ruta
 
 
-def ruta_escrutar(escenario: str, estado: str, analista: str = "aprobar", auditor: str = "aprobar") -> list[str]:
+def ruta_escrutar(escenario: str, estado: str, auditor: str = "aprobar") -> list[str]:
     e = esc.escenario(escenario)
     ruta = ["resolver_sorteo"] + _consultas(e) + ["extraer", "validar", "contrastar"]
     if estado != "confirmado":
         return ruta + FIN_POR_ESTADO[estado]
-    if analista == "rechazar":
-        return ruta + ["preparar", "aprobacion_analista", "escalar", "guardar_memoria"]
     if auditor == "rechazar":
-        return ruta + ["preparar", "aprobacion_analista", "registrar", "aprobacion_auditor", "registrar_rechazo"]
+        return ruta + HASTA_AUDITOR + ["devolver_revision", "escalar", "guardar_memoria"]
     return ruta + INICIO_CONFIRMADO
 
 
@@ -48,8 +46,8 @@ def casos_capa3() -> list[dict]:
         est = c["registro_esperado"]["estado"]
         salida.append({"caso_id": c["caso_id"], "nombre": c["nombre"], "tipo_prueba": c["tipo_prueba"],
                        "entrada": {"loteria": c["loteria"], "fecha": c["fecha_sorteo"]},
-                       "decisiones": {"analista": "aprobar", "auditor": "aprobar"},
-                       "estado_esperado": est, "fin_esperado": {"confirmado": "liquidado"}.get(est, "escalado"),
+                       "decisiones": {"auditor": "aprobar"},
+                       "estado_esperado": est, "fin_esperado": {"confirmado": "aprobado"}.get(est, "escalado"),
                        "ruta_esperada": ruta_escrutar(c["escenario"], est)})
     for s in solicitudes:
         salida.append({"caso_id": s["caso_id"], "nombre": f"Fuera de alcance: {s['motivo']}", "tipo_prueba": "robustez",
@@ -63,19 +61,15 @@ def casos_capa3() -> list[dict]:
         {"caso_id": "K-FESTIVO-NOMINAL", "nombre": "La fecha nominal festiva no tiene sorteo (pasó al día siguiente)",
          "tipo_prueba": "robustez", "entrada": {"loteria": "cruz_roja", "fecha": "2026-12-08"}, "decisiones": {},
          "estado_esperado": None, "fin_esperado": "sin_sorteo", "ruta_esperada": ["resolver_sorteo", "sin_sorteo"]},
-        {"caso_id": "AN-RECHAZA", "nombre": "C01 con rechazo del analista", "tipo_prueba": "robustez",
-         "entrada": {"loteria": p01["loteria"], "fecha": p01["fecha"]},
-         "decisiones": {"analista": "rechazar", "auditor": "aprobar"}, "estado_esperado": "confirmado",
-         "fin_esperado": "escalado", "ruta_esperada": ruta_escrutar("P01", "confirmado", analista="rechazar")},
-        {"caso_id": "AU-RECHAZA", "nombre": "C01 con rechazo del auditor", "tipo_prueba": "robustez",
-         "entrada": {"loteria": p01["loteria"], "fecha": p01["fecha"]},
-         "decisiones": {"analista": "aprobar", "auditor": "rechazar"}, "estado_esperado": "confirmado",
-         "fin_esperado": "rechazado_auditor", "ruta_esperada": ruta_escrutar("P01", "confirmado", auditor="rechazar")},
+        {"caso_id": "AU-RECHAZA", "nombre": "C01: el auditor no aprueba y lo devuelve para revisión",
+         "tipo_prueba": "robustez", "entrada": {"loteria": p01["loteria"], "fecha": p01["fecha"]},
+         "decisiones": {"auditor": "rechazar"}, "estado_esperado": "confirmado",
+         "fin_esperado": "escalado", "ruta_esperada": ruta_escrutar("P01", "confirmado", auditor="rechazar")},
         {"caso_id": "FS-ESCRUTAR", "nombre": "Solicitud en texto libre que pide escrutar (lotería y fecha completas)",
          "tipo_prueba": "funcionamiento",
          "entrada": {"solicitud": "Escruta el resultado de la Lotería de Cundinamarca del 9 de noviembre de 2026."},
-         "decisiones": {"analista": "aprobar", "auditor": "aprobar"}, "estado_esperado": "confirmado",
-         "fin_esperado": "liquidado", "ruta_esperada": ["filtro_solicitud"] + ruta_escrutar("P01", "confirmado")},
+         "decisiones": {"auditor": "aprobar"}, "estado_esperado": "confirmado",
+         "fin_esperado": "aprobado", "ruta_esperada": ["filtro_solicitud"] + ruta_escrutar("P01", "confirmado")},
         {"caso_id": "FS-CONSULTA", "nombre": "Consulta sobre las fuentes autorizadas", "tipo_prueba": "funcionamiento",
          "entrada": {"solicitud": "¿Cuáles son las fuentes autorizadas para verificar el resultado de la Lotería de "
                                   "Medellín?"},

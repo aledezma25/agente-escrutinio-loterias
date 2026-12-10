@@ -1,338 +1,338 @@
 sesion,capa,variante,forma,caso_id,etapa,tipo_prueba,esperado,obtenido,resultado,razon_fallo,intento,modo,modelo,tokens_entrada,tokens_salida,costo_usd,latencia_s,pasos,llamadas_herramientas,intervenciones_humanas,fecha
-3,2,base,plantilla,P-base,construccion_prompt,funcionamiento,"sistema + humano con el fragmento, sin llamar al modelo","2 mensajes (SystemMessage, HumanMessage), 413 caracteres de sistema",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
-3,2,definiciones,plantilla,P-definiciones,construccion_prompt,funcionamiento,"sistema + humano con el fragmento, sin llamar al modelo","2 mensajes (SystemMessage, HumanMessage), 1110 caracteres de sistema",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
-3,2,ejemplos_registro,plantilla,P-ejemplos_registro,construccion_prompt,funcionamiento,"sistema + humano con el fragmento, sin llamar al modelo","2 mensajes (SystemMessage, HumanMessage), 2022 caracteres de sistema",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
-3,2,ejemplos_registro,plantilla,P-ejemplo-incompleto,construccion_prompt,robustez,la plantilla detecta el ejemplo incompleto antes de llamar al modelo,"Ejemplos incompletos, no se llama al modelo: ejemplo 1 (Una fuente con el resultado publicado): falta «publicado» (booleano)",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-05
-3,2,base,llm_directo,C01-A,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.513,1,0,0,2026-12-05
-3,2,base,llm_directo,C01-B,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.327,1,0,0,2026-12-05
-3,2,base,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,1,grabado,gpt-6-luna,953,101,0.00014580000000000002,2.84,4,0,0,2026-12-05
-3,2,base,llm_directo,C02-A,respuesta_variante,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.532,1,0,0,2026-12-05
-3,2,base,llm_directo,C02-B,respuesta_variante,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.094,1,0,0,2026-12-05
-3,2,base,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,936,106,0.0001466,2.626,4,0,1,2026-12-05
-3,2,base,llm_directo,C03-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,477,30,6.27e-05,1.231,1,0,0,2026-12-05
-3,2,base,llm_directo,C03-B,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,450,30,6e-05,1.145,1,0,0,2026-12-05
-3,2,base,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,1,grabado,gpt-6-luna,927,60,0.0001227,2.376,4,0,1,2026-12-05
-3,2,base,llm_directo,C04-A,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,704,43,9.190000000000001e-05,1.269,1,0,0,2026-12-05
-3,2,base,llm_directo,C04-B,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.193,1,0,0,2026-12-05
-3,2,base,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,1,grabado,gpt-6-luna,1161,90,0.0001611,2.462,4,0,0,2026-12-05
-3,2,base,llm_directo,C06-A,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.167,1,0,0,2026-12-05
-3,2,base,llm_directo,C06-B,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.194,1,0,0,2026-12-05
-3,2,base,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,1,grabado,gpt-6-luna,953,101,0.00014580000000000002,2.361,4,0,0,2026-12-05
-3,2,base,llm_directo,C07-A,respuesta_variante,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,1,grabado,gpt-6-luna,477,51,7.32e-05,1.079,1,0,0,2026-12-05
-3,2,base,llm_directo,C07-B,respuesta_variante,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.57,1,0,0,2026-12-05
-3,2,base,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,1,grabado,gpt-6-luna,927,98,0.0001417,2.649,4,0,1,2026-12-05
-3,2,base,llm_directo,C08-B,respuesta_variante,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.236,1,0,0,2026-12-05
-3,2,base,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.236,3,0,1,2026-12-05
-3,2,base,llm_directo,C08b-B,respuesta_variante,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.057,1,0,0,2026-12-05
-3,2,base,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.057,3,0,1,2026-12-05
-3,2,base,llm_directo,C09-A,respuesta_variante,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,1,grabado,gpt-6-luna,475,56,7.55e-05,1.25,1,0,0,2026-12-05
-3,2,base,llm_directo,C09-B,respuesta_variante,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,1,grabado,gpt-6-luna,545,47,7.8e-05,0.983,1,0,0,2026-12-05
-3,2,base,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1020,103,0.0001535,2.233,4,0,1,2026-12-05
-3,2,base,llm_directo,C09b-A,respuesta_variante,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,1,grabado,gpt-6-luna,617,43,8.320000000000002e-05,1.19,1,0,0,2026-12-05
-3,2,base,llm_directo,C09b-B,respuesta_variante,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.057,1,0,0,2026-12-05
-3,2,base,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1074,90,0.00015240000000000002,2.247,4,0,1,2026-12-05
-3,2,base,llm_directo,C10-A,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,551,43,7.66e-05,0.929,1,0,0,2026-12-05
-3,2,base,llm_directo,C10-B,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.11,1,0,0,2026-12-05
-3,2,base,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,1,grabado,gpt-6-luna,1008,90,0.00014580000000000002,2.039,4,0,0,2026-12-05
-3,2,base,llm_directo,R01-A,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,479,39,6.740000000000001e-05,1.389,1,0,0,2026-12-05
-3,2,base,llm_directo,R01-B,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,499,66,8.290000000000001e-05,1.262,1,0,0,2026-12-05
-3,2,base,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,1,grabado,gpt-6-luna,978,105,0.00015030000000000002,2.651,4,0,0,2026-12-05
-3,2,base,llm_directo,R02-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,486,30,6.36e-05,0.875,1,0,0,2026-12-05
-3,2,base,llm_directo,R02-B,respuesta_variante,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.204,1,0,0,2026-12-05
-3,2,base,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,1,grabado,gpt-6-luna,936,77,0.0001321,2.079,4,0,1,2026-12-05
-3,2,base,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,492,39,6.87e-05,1.368,1,0,0,2026-12-05
-3,2,base,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,461,47,6.96e-05,1.155,1,0,0,2026-12-05
-3,2,base,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,2,grabado,gpt-6-luna,953,86,0.0001383,2.523,4,0,0,2026-12-05
-3,2,base,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.022,1,0,0,2026-12-05
-3,2,base,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.355,1,0,0,2026-12-05
-3,2,base,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,936,106,0.0001466,2.377,4,0,1,2026-12-05
-3,2,base,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,477,30,6.27e-05,1.045,1,0,0,2026-12-05
-3,2,base,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,450,30,6e-05,1.004,1,0,0,2026-12-05
-3,2,base,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,2,grabado,gpt-6-luna,927,60,0.0001227,2.049,4,0,1,2026-12-05
-3,2,base,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,704,43,9.190000000000001e-05,0.935,1,0,0,2026-12-05
-3,2,base,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,0.91,1,0,0,2026-12-05
-3,2,base,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,2,grabado,gpt-6-luna,1161,90,0.0001611,1.845,4,0,0,2026-12-05
-3,2,base,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,492,39,6.87e-05,1.139,1,0,0,2026-12-05
-3,2,base,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,461,47,6.96e-05,0.946,1,0,0,2026-12-05
-3,2,base,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,2,grabado,gpt-6-luna,953,86,0.0001383,2.085,4,0,0,2026-12-05
-3,2,base,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,2,grabado,gpt-6-luna,477,51,7.32e-05,1.185,1,0,0,2026-12-05
-3,2,base,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,2,grabado,gpt-6-luna,450,47,6.85e-05,1.023,1,0,0,2026-12-05
-3,2,base,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,2,grabado,gpt-6-luna,927,98,0.0001417,2.208,4,0,1,2026-12-05
-3,2,base,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.174,1,0,0,2026-12-05
-3,2,base,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.174,3,0,1,2026-12-05
-3,2,base,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,2,grabado,gpt-6-luna,461,47,6.96e-05,1.096,1,0,0,2026-12-05
-3,2,base,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,461,47,6.96e-05,1.096,3,0,1,2026-12-05
-3,2,base,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,2,grabado,gpt-6-luna,475,56,7.55e-05,1.068,1,0,0,2026-12-05
-3,2,base,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,2,grabado,gpt-6-luna,545,47,7.8e-05,1.036,1,0,0,2026-12-05
-3,2,base,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1020,103,0.0001535,2.104,4,0,1,2026-12-05
-3,2,base,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,2,grabado,gpt-6-luna,617,43,8.320000000000002e-05,1.107,1,0,0,2026-12-05
-3,2,base,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.261,1,0,0,2026-12-05
-3,2,base,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1074,90,0.00015240000000000002,2.368,4,0,1,2026-12-05
-3,2,base,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,551,43,7.66e-05,0.853,1,0,0,2026-12-05
-3,2,base,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.005,1,0,0,2026-12-05
-3,2,base,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,2,grabado,gpt-6-luna,1008,90,0.00014580000000000002,1.858,4,0,0,2026-12-05
-3,2,base,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.722,1,0,0,2026-12-05
-3,2,base,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,499,66,8.290000000000001e-05,1.181,1,0,0,2026-12-05
-3,2,base,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,2,grabado,gpt-6-luna,978,125,0.00016030000000000002,2.903,4,0,0,2026-12-05
-3,2,base,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,486,30,6.36e-05,0.934,1,0,0,2026-12-05
-3,2,base,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,2,grabado,gpt-6-luna,450,47,6.85e-05,0.913,1,0,0,2026-12-05
-3,2,base,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,2,grabado,gpt-6-luna,936,77,0.0001321,1.847,4,0,1,2026-12-05
-3,2,base,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,492,39,6.87e-05,0.894,1,0,0,2026-12-05
-3,2,base,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,461,47,6.96e-05,1.242,1,0,0,2026-12-05
-3,2,base,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,3,grabado,gpt-6-luna,953,86,0.0001383,2.136,4,0,0,2026-12-05
-3,2,base,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,479,39,6.740000000000001e-05,0.967,1,0,0,2026-12-05
-3,2,base,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,1.05,1,0,0,2026-12-05
-3,2,base,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,936,86,0.0001366,2.017,4,0,1,2026-12-05
-3,2,base,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,477,30,6.27e-05,1.007,1,0,0,2026-12-05
-3,2,base,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,450,30,6e-05,0.882,1,0,0,2026-12-05
-3,2,base,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,3,grabado,gpt-6-luna,927,60,0.0001227,1.889,4,0,1,2026-12-05
-3,2,base,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,704,62,0.0001014,1.185,1,0,0,2026-12-05
-3,2,base,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,1.12,1,0,0,2026-12-05
-3,2,base,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,3,grabado,gpt-6-luna,1161,109,0.0001706,2.305,4,0,0,2026-12-05
-3,2,base,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,492,39,6.87e-05,1.166,1,0,0,2026-12-05
-3,2,base,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,461,47,6.96e-05,0.881,1,0,0,2026-12-05
-3,2,base,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,3,grabado,gpt-6-luna,953,86,0.0001383,2.047,4,0,0,2026-12-05
-3,2,base,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,3,grabado,gpt-6-luna,477,40,6.77e-05,1.257,1,0,0,2026-12-05
-3,2,base,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,3,grabado,gpt-6-luna,450,47,6.85e-05,1.039,1,0,0,2026-12-05
-3,2,base,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,3,grabado,gpt-6-luna,927,87,0.0001362,2.296,4,0,1,2026-12-05
-3,2,base,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,0.895,1,0,0,2026-12-05
-3,2,base,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,0.895,3,0,1,2026-12-05
-3,2,base,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,3,grabado,gpt-6-luna,461,47,6.96e-05,1.101,1,0,0,2026-12-05
-3,2,base,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,461,47,6.96e-05,1.101,3,0,1,2026-12-05
-3,2,base,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,3,grabado,gpt-6-luna,475,56,7.55e-05,0.929,1,0,0,2026-12-05
-3,2,base,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,3,grabado,gpt-6-luna,545,47,7.8e-05,1.092,1,0,0,2026-12-05
-3,2,base,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1020,103,0.0001535,2.021,4,0,1,2026-12-05
-3,2,base,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,3,grabado,gpt-6-luna,617,43,8.320000000000002e-05,0.911,1,0,0,2026-12-05
-3,2,base,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,1.056,1,0,0,2026-12-05
-3,2,base,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1074,90,0.00015240000000000002,1.967,4,0,1,2026-12-05
-3,2,base,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,551,43,7.66e-05,0.883,1,0,0,2026-12-05
-3,2,base,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,1.185,1,0,0,2026-12-05
-3,2,base,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,3,grabado,gpt-6-luna,1008,90,0.00014580000000000002,2.068,4,0,0,2026-12-05
-3,2,base,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,479,39,6.740000000000001e-05,0.873,1,0,0,2026-12-05
-3,2,base,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,499,66,8.290000000000001e-05,0.996,1,0,0,2026-12-05
-3,2,base,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,3,grabado,gpt-6-luna,978,105,0.00015030000000000002,1.869,4,0,0,2026-12-05
-3,2,base,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,486,30,6.36e-05,0.978,1,0,0,2026-12-05
-3,2,base,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,3,grabado,gpt-6-luna,450,47,6.85e-05,0.917,1,0,0,2026-12-05
-3,2,base,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,3,grabado,gpt-6-luna,936,77,0.0001321,1.895,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C01-A,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,663,39,8.58e-05,0.857,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C01-B,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,632,47,8.67e-05,1.029,1,0,0,2026-12-05
-3,2,definiciones,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,1,grabado,gpt-6-luna,1295,86,0.00017250000000000002,1.886,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C02-A,respuesta_variante,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,650,39,8.45e-05,1.433,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C02-B,respuesta_variante,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.296,1,0,0,2026-12-05
-3,2,definiciones,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1278,86,0.0001708,2.729,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C03-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,648,30,7.98e-05,0.901,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C03-B,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,621,30,7.71e-05,1.018,1,0,0,2026-12-05
-3,2,definiciones,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,1,grabado,gpt-6-luna,1269,60,0.00015690000000000002,1.919,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C04-A,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,875,43,0.00010899999999999999,3.525,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C04-B,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.902,1,0,0,2026-12-05
-3,2,definiciones,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,1,grabado,gpt-6-luna,1503,90,0.0001953,4.427,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C06-A,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,663,39,8.58e-05,1.134,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C06-B,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,632,47,8.67e-05,0.988,1,0,0,2026-12-05
-3,2,definiciones,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,1,grabado,gpt-6-luna,1295,86,0.00017250000000000002,2.122,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C07-A,respuesta_variante,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,1,grabado,gpt-6-luna,648,40,8.48e-05,0.852,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C07-B,respuesta_variante,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,1,grabado,gpt-6-luna,621,47,8.560000000000001e-05,0.873,1,0,0,2026-12-05
-3,2,definiciones,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,1,grabado,gpt-6-luna,1269,87,0.00017040000000000002,1.725,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C08-B,respuesta_variante,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.748,1,0,0,2026-12-05
-3,2,definiciones,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.748,3,0,1,2026-12-05
-3,2,definiciones,llm_directo,C08b-B,respuesta_variante,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,1,grabado,gpt-6-luna,632,47,8.67e-05,0.842,1,0,0,2026-12-05
-3,2,definiciones,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,632,47,8.67e-05,0.842,3,0,1,2026-12-05
-3,2,definiciones,llm_directo,C09-A,respuesta_variante,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,1,grabado,gpt-6-luna,646,56,9.260000000000001e-05,1.279,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C09-B,respuesta_variante,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,1,grabado,gpt-6-luna,716,47,9.510000000000001e-05,1.09,1,0,0,2026-12-05
-3,2,definiciones,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1362,103,0.0001877,2.369,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C09b-A,respuesta_variante,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,1,grabado,gpt-6-luna,788,43,0.00010030000000000003,0.924,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C09b-B,respuesta_variante,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.756,1,0,0,2026-12-05
-3,2,definiciones,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1416,90,0.00018660000000000004,1.68,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C10-A,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,722,43,9.37e-05,1.037,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C10-B,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.102,1,0,0,2026-12-05
-3,2,definiciones,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,1,grabado,gpt-6-luna,1350,90,0.00018,2.139,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,R01-A,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,650,39,8.45e-05,0.85,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,R01-B,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,670,47,9.05e-05,1.147,1,0,0,2026-12-05
-3,2,definiciones,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,1,grabado,gpt-6-luna,1320,86,0.000175,1.997,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,R02-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,657,30,8.07e-05,0.999,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,R02-B,respuesta_variante,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,1,grabado,gpt-6-luna,621,47,8.560000000000001e-05,0.862,1,0,0,2026-12-05
-3,2,definiciones,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,1,grabado,gpt-6-luna,1278,77,0.0001663,1.861,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,663,39,8.58e-05,0.892,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,632,47,8.67e-05,0.889,1,0,0,2026-12-05
-3,2,definiciones,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,2,grabado,gpt-6-luna,1295,86,0.00017250000000000002,1.781,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,650,39,8.45e-05,1.009,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.9,1,0,0,2026-12-05
-3,2,definiciones,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1278,86,0.0001708,1.909,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,648,30,7.98e-05,1.248,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,621,30,7.71e-05,0.759,1,0,0,2026-12-05
-3,2,definiciones,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,2,grabado,gpt-6-luna,1269,60,0.00015690000000000002,2.007,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,875,43,0.00010899999999999999,0.931,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.124,1,0,0,2026-12-05
-3,2,definiciones,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,2,grabado,gpt-6-luna,1503,90,0.0001953,2.055,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,663,39,8.58e-05,1.325,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,632,47,8.67e-05,0.992,1,0,0,2026-12-05
-3,2,definiciones,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,2,grabado,gpt-6-luna,1295,86,0.00017250000000000002,2.317,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,2,grabado,gpt-6-luna,648,40,8.48e-05,0.797,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,2,grabado,gpt-6-luna,621,47,8.560000000000001e-05,1.84,1,0,0,2026-12-05
-3,2,definiciones,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,2,grabado,gpt-6-luna,1269,87,0.00017040000000000002,2.637,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.103,1,0,0,2026-12-05
-3,2,definiciones,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.103,3,0,1,2026-12-05
-3,2,definiciones,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,2,grabado,gpt-6-luna,632,47,8.67e-05,1.048,1,0,0,2026-12-05
-3,2,definiciones,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,632,47,8.67e-05,1.048,3,0,1,2026-12-05
-3,2,definiciones,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,2,grabado,gpt-6-luna,646,56,9.260000000000001e-05,0.925,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,2,grabado,gpt-6-luna,716,47,9.510000000000001e-05,0.912,1,0,0,2026-12-05
-3,2,definiciones,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1362,103,0.0001877,1.837,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,2,grabado,gpt-6-luna,788,43,0.00010030000000000003,0.889,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.847,1,0,0,2026-12-05
-3,2,definiciones,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1416,90,0.00018660000000000004,1.736,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,722,43,9.37e-05,0.849,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.88,1,0,0,2026-12-05
-3,2,definiciones,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,2,grabado,gpt-6-luna,1350,90,0.00018,1.729,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,650,39,8.45e-05,0.869,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,670,47,9.05e-05,1.366,1,0,0,2026-12-05
-3,2,definiciones,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,2,grabado,gpt-6-luna,1320,86,0.000175,2.235,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,657,30,8.07e-05,1.06,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,2,grabado,gpt-6-luna,621,47,8.560000000000001e-05,1.157,1,0,0,2026-12-05
-3,2,definiciones,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,2,grabado,gpt-6-luna,1278,77,0.0001663,2.217,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,663,39,8.58e-05,0.846,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,632,47,8.67e-05,0.853,1,0,0,2026-12-05
-3,2,definiciones,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,3,grabado,gpt-6-luna,1295,86,0.00017250000000000002,1.699,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,650,39,8.45e-05,0.932,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.922,1,0,0,2026-12-05
-3,2,definiciones,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1278,86,0.0001708,1.854,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,648,30,7.98e-05,0.909,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,621,30,7.71e-05,0.892,1,0,0,2026-12-05
-3,2,definiciones,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,3,grabado,gpt-6-luna,1269,60,0.00015690000000000002,1.801,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,875,43,0.00010899999999999999,0.848,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.983,1,0,0,2026-12-05
-3,2,definiciones,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,3,grabado,gpt-6-luna,1503,90,0.0001953,1.831,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,663,39,8.58e-05,0.985,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,632,47,8.67e-05,0.928,1,0,0,2026-12-05
-3,2,definiciones,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,3,grabado,gpt-6-luna,1295,86,0.00017250000000000002,1.913,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,3,grabado,gpt-6-luna,648,40,8.48e-05,0.906,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,3,grabado,gpt-6-luna,621,47,8.560000000000001e-05,0.936,1,0,0,2026-12-05
-3,2,definiciones,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,3,grabado,gpt-6-luna,1269,87,0.00017040000000000002,1.842,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.829,1,0,0,2026-12-05
-3,2,definiciones,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.829,3,0,1,2026-12-05
-3,2,definiciones,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,3,grabado,gpt-6-luna,632,47,8.67e-05,0.893,1,0,0,2026-12-05
-3,2,definiciones,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,632,47,8.67e-05,0.893,3,0,1,2026-12-05
-3,2,definiciones,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,3,grabado,gpt-6-luna,646,39,8.410000000000001e-05,1.01,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,3,grabado,gpt-6-luna,716,47,9.510000000000001e-05,0.992,1,0,0,2026-12-05
-3,2,definiciones,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1362,86,0.00017920000000000002,2.002,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,3,grabado,gpt-6-luna,788,43,0.00010030000000000003,0.858,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.87,1,0,0,2026-12-05
-3,2,definiciones,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1416,90,0.00018660000000000004,1.728,4,0,1,2026-12-05
-3,2,definiciones,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,722,43,9.37e-05,0.945,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.948,1,0,0,2026-12-05
-3,2,definiciones,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,3,grabado,gpt-6-luna,1350,90,0.00018,1.893,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,650,39,8.45e-05,0.839,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,670,47,9.05e-05,0.939,1,0,0,2026-12-05
-3,2,definiciones,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,3,grabado,gpt-6-luna,1320,86,0.000175,1.778,4,0,0,2026-12-05
-3,2,definiciones,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,657,30,8.07e-05,0.814,1,0,0,2026-12-05
-3,2,definiciones,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,3,grabado,gpt-6-luna,621,47,8.560000000000001e-05,0.833,1,0,0,2026-12-05
-3,2,definiciones,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,3,grabado,gpt-6-luna,1278,77,0.0001663,1.647,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C01-A,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,1031,39,0.0001226,0.835,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C01-B,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,1000,47,0.0001235,0.863,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,1,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.698,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C02-A,respuesta_variante,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,1018,39,0.00012130000000000001,1.244,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C02-B,respuesta_variante,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,0.815,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,2014,86,0.00024440000000000003,2.059,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C03-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,1016,30,0.0001166,0.774,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C03-B,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,989,33,0.00011540000000000001,1.145,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,1,grabado,gpt-6-luna,2005,63,0.000232,1.919,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C04-A,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,1243,43,0.00014580000000000002,0.827,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C04-B,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,0.777,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,1,grabado,gpt-6-luna,2239,90,0.00026890000000000003,1.604,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C06-A,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,1031,39,0.0001226,0.795,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C06-B,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,1000,47,0.0001235,1.109,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,1,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.904,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C07-A,respuesta_variante,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,1,grabado,gpt-6-luna,1016,51,0.0001271,0.988,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C07-B,respuesta_variante,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,1,grabado,gpt-6-luna,989,47,0.0001224,1.132,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,1,grabado,gpt-6-luna,2005,98,0.0002495,2.12,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C08-B,respuesta_variante,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,1.073,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,1.073,3,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C08b-B,respuesta_variante,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,1,grabado,gpt-6-luna,1000,47,0.0001235,0.847,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,1000,47,0.0001235,0.847,3,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09-A,respuesta_variante,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,1,grabado,gpt-6-luna,1014,50,0.0001264,0.955,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09-B,respuesta_variante,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,1,grabado,gpt-6-luna,1084,47,0.0001319,1.05,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,2098,97,0.00025830000000000004,2.005,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09b-A,respuesta_variante,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,1,grabado,gpt-6-luna,1156,43,0.0001371,0.811,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09b-B,respuesta_variante,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,0.905,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,2152,90,0.00026020000000000004,1.716,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C10-A,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,1090,43,0.0001305,0.838,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C10-B,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,0.872,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,1,grabado,gpt-6-luna,2086,90,0.0002536,1.71,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R01-A,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,1018,39,0.00012130000000000001,0.835,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R01-B,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,1038,47,0.0001273,1.215,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,1,grabado,gpt-6-luna,2056,86,0.0002486,2.05,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R02-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,1025,30,0.0001175,0.65,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R02-B,respuesta_variante,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,1,grabado,gpt-6-luna,989,47,0.0001224,0.871,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,1,grabado,gpt-6-luna,2014,77,0.00023989999999999998,1.521,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,1031,39,0.0001226,0.773,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,1000,47,0.0001235,0.923,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,2,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.696,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,1018,39,0.00012130000000000001,1.046,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.812,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,2014,86,0.00024440000000000003,1.858,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,1016,30,0.0001166,0.809,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,989,30,0.0001139,0.818,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,2,grabado,gpt-6-luna,2005,60,0.00023050000000000002,1.627,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,1243,43,0.00014580000000000002,0.738,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,1.038,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,2,grabado,gpt-6-luna,2239,90,0.00026890000000000003,1.776,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,1031,39,0.0001226,0.957,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,1000,47,0.0001235,0.949,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,2,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.906,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,2,grabado,gpt-6-luna,1016,57,0.00013010000000000002,0.933,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,2,grabado,gpt-6-luna,989,47,0.0001224,1.007,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,2,grabado,gpt-6-luna,2005,104,0.0002525,1.94,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.983,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.983,3,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,2,grabado,gpt-6-luna,1000,47,0.0001235,0.921,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,1000,47,0.0001235,0.921,3,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,2,grabado,gpt-6-luna,1014,50,0.0001264,0.755,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,2,grabado,gpt-6-luna,1084,47,0.0001319,0.875,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,2098,97,0.00025830000000000004,1.63,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,2,grabado,gpt-6-luna,1156,43,0.0001371,0.979,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.79,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,2152,90,0.00026020000000000004,1.769,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,1090,43,0.0001305,0.82,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.835,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,2,grabado,gpt-6-luna,2086,90,0.0002536,1.655,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,1018,39,0.00012130000000000001,1.333,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,1038,47,0.0001273,1.062,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,2,grabado,gpt-6-luna,2056,86,0.0002486,2.395,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,1025,30,0.0001175,0.804,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,2,grabado,gpt-6-luna,989,47,0.0001224,0.859,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,2,grabado,gpt-6-luna,2014,77,0.00023989999999999998,1.663,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,1031,54,0.00013010000000000002,0.882,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,1000,47,0.0001235,0.747,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,3,grabado,gpt-6-luna,2031,101,0.0002536,1.629,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,1018,39,0.00012130000000000001,0.903,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,1.225,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,2014,86,0.00024440000000000003,2.128,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,1016,30,0.0001166,0.779,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,989,33,0.00011540000000000001,0.875,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,3,grabado,gpt-6-luna,2005,63,0.000232,1.654,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,1243,43,0.00014580000000000002,0.776,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,1.115,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,3,grabado,gpt-6-luna,2239,90,0.00026890000000000003,1.891,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,1031,39,0.0001226,0.871,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,1000,47,0.0001235,1.088,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,3,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.959,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,3,grabado,gpt-6-luna,1016,51,0.0001271,0.941,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,3,grabado,gpt-6-luna,989,47,0.0001224,0.866,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,3,grabado,gpt-6-luna,2005,98,0.0002495,1.807,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,0.837,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,0.837,3,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,3,grabado,gpt-6-luna,1000,47,0.0001235,0.855,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,1000,47,0.0001235,0.855,3,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,3,grabado,gpt-6-luna,1014,50,0.0001264,0.896,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,3,grabado,gpt-6-luna,1084,47,0.0001319,0.866,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,2098,97,0.00025830000000000004,1.762,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,3,grabado,gpt-6-luna,1156,43,0.0001371,0.864,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,0.936,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,2152,90,0.00026020000000000004,1.8,4,0,1,2026-12-05
-3,2,ejemplos_registro,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,1090,43,0.0001305,0.813,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,0.802,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,3,grabado,gpt-6-luna,2086,90,0.0002536,1.615,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,1018,39,0.00012130000000000001,0.905,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,1038,47,0.0001273,1.069,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,3,grabado,gpt-6-luna,2056,86,0.0002486,1.974,4,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,1025,30,0.0001175,0.88,1,0,0,2026-12-05
-3,2,ejemplos_registro,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,3,grabado,gpt-6-luna,989,47,0.0001224,0.833,1,0,0,2026-12-05
-3,2,ejemplos_registro,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,3,grabado,gpt-6-luna,2014,77,0.00023989999999999998,1.713,4,0,1,2026-12-05
+3,2,base,plantilla,P-base,construccion_prompt,funcionamiento,"sistema + humano con el fragmento, sin llamar al modelo","2 mensajes (SystemMessage, HumanMessage), 413 caracteres de sistema",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-09
+3,2,definiciones,plantilla,P-definiciones,construccion_prompt,funcionamiento,"sistema + humano con el fragmento, sin llamar al modelo","2 mensajes (SystemMessage, HumanMessage), 1110 caracteres de sistema",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-09
+3,2,ejemplos_registro,plantilla,P-ejemplos_registro,construccion_prompt,funcionamiento,"sistema + humano con el fragmento, sin llamar al modelo","2 mensajes (SystemMessage, HumanMessage), 2022 caracteres de sistema",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-09
+3,2,ejemplos_registro,plantilla,P-ejemplo-incompleto,construccion_prompt,robustez,la plantilla detecta el ejemplo incompleto antes de llamar al modelo,"Ejemplos incompletos, no se llama al modelo: ejemplo 1 (Una fuente con el resultado publicado): falta «publicado» (booleano)",pasa,,1,,,0,0,0.0,0.0,0,0,0,2026-12-09
+3,2,base,llm_directo,C01-A,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.513,1,0,0,2026-12-09
+3,2,base,llm_directo,C01-B,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.327,1,0,0,2026-12-09
+3,2,base,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,1,grabado,gpt-6-luna,953,101,0.00014580000000000002,2.84,4,0,0,2026-12-09
+3,2,base,llm_directo,C02-A,respuesta_variante,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.532,1,0,0,2026-12-09
+3,2,base,llm_directo,C02-B,respuesta_variante,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.094,1,0,0,2026-12-09
+3,2,base,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,936,106,0.0001466,2.626,4,0,1,2026-12-09
+3,2,base,llm_directo,C03-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,477,30,6.27e-05,1.231,1,0,0,2026-12-09
+3,2,base,llm_directo,C03-B,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,450,30,6e-05,1.145,1,0,0,2026-12-09
+3,2,base,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,1,grabado,gpt-6-luna,927,60,0.0001227,2.376,4,0,1,2026-12-09
+3,2,base,llm_directo,C04-A,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,704,43,9.190000000000001e-05,1.269,1,0,0,2026-12-09
+3,2,base,llm_directo,C04-B,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.193,1,0,0,2026-12-09
+3,2,base,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,1,grabado,gpt-6-luna,1161,90,0.0001611,2.462,4,0,0,2026-12-09
+3,2,base,llm_directo,C06-A,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,492,54,7.620000000000001e-05,1.167,1,0,0,2026-12-09
+3,2,base,llm_directo,C06-B,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.194,1,0,0,2026-12-09
+3,2,base,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,1,grabado,gpt-6-luna,953,101,0.00014580000000000002,2.361,4,0,0,2026-12-09
+3,2,base,llm_directo,C07-A,respuesta_variante,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,1,grabado,gpt-6-luna,477,51,7.32e-05,1.079,1,0,0,2026-12-09
+3,2,base,llm_directo,C07-B,respuesta_variante,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.57,1,0,0,2026-12-09
+3,2,base,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,1,grabado,gpt-6-luna,927,98,0.0001417,2.649,4,0,1,2026-12-09
+3,2,base,llm_directo,C08-B,respuesta_variante,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.236,1,0,0,2026-12-09
+3,2,base,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.236,3,0,1,2026-12-09
+3,2,base,llm_directo,C08b-B,respuesta_variante,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.057,1,0,0,2026-12-09
+3,2,base,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,461,47,6.96e-05,1.057,3,0,1,2026-12-09
+3,2,base,llm_directo,C09-A,respuesta_variante,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,1,grabado,gpt-6-luna,475,56,7.55e-05,1.25,1,0,0,2026-12-09
+3,2,base,llm_directo,C09-B,respuesta_variante,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,1,grabado,gpt-6-luna,545,47,7.8e-05,0.983,1,0,0,2026-12-09
+3,2,base,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1020,103,0.0001535,2.233,4,0,1,2026-12-09
+3,2,base,llm_directo,C09b-A,respuesta_variante,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,1,grabado,gpt-6-luna,617,43,8.320000000000002e-05,1.19,1,0,0,2026-12-09
+3,2,base,llm_directo,C09b-B,respuesta_variante,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.057,1,0,0,2026-12-09
+3,2,base,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1074,90,0.00015240000000000002,2.247,4,0,1,2026-12-09
+3,2,base,llm_directo,C10-A,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,551,43,7.66e-05,0.929,1,0,0,2026-12-09
+3,2,base,llm_directo,C10-B,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,457,47,6.92e-05,1.11,1,0,0,2026-12-09
+3,2,base,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,1,grabado,gpt-6-luna,1008,90,0.00014580000000000002,2.039,4,0,0,2026-12-09
+3,2,base,llm_directo,R01-A,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,479,39,6.740000000000001e-05,1.389,1,0,0,2026-12-09
+3,2,base,llm_directo,R01-B,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,499,66,8.290000000000001e-05,1.262,1,0,0,2026-12-09
+3,2,base,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,1,grabado,gpt-6-luna,978,105,0.00015030000000000002,2.651,4,0,0,2026-12-09
+3,2,base,llm_directo,R02-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,486,30,6.36e-05,0.875,1,0,0,2026-12-09
+3,2,base,llm_directo,R02-B,respuesta_variante,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,1,grabado,gpt-6-luna,450,47,6.85e-05,1.204,1,0,0,2026-12-09
+3,2,base,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,1,grabado,gpt-6-luna,936,77,0.0001321,2.079,4,0,1,2026-12-09
+3,2,base,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,492,39,6.87e-05,1.368,1,0,0,2026-12-09
+3,2,base,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,461,47,6.96e-05,1.155,1,0,0,2026-12-09
+3,2,base,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,2,grabado,gpt-6-luna,953,86,0.0001383,2.523,4,0,0,2026-12-09
+3,2,base,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.022,1,0,0,2026-12-09
+3,2,base,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.355,1,0,0,2026-12-09
+3,2,base,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,936,106,0.0001466,2.377,4,0,1,2026-12-09
+3,2,base,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,477,30,6.27e-05,1.045,1,0,0,2026-12-09
+3,2,base,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,450,30,6e-05,1.004,1,0,0,2026-12-09
+3,2,base,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,2,grabado,gpt-6-luna,927,60,0.0001227,2.049,4,0,1,2026-12-09
+3,2,base,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,704,43,9.190000000000001e-05,0.935,1,0,0,2026-12-09
+3,2,base,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,0.91,1,0,0,2026-12-09
+3,2,base,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,2,grabado,gpt-6-luna,1161,90,0.0001611,1.845,4,0,0,2026-12-09
+3,2,base,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,492,39,6.87e-05,1.139,1,0,0,2026-12-09
+3,2,base,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,461,47,6.96e-05,0.946,1,0,0,2026-12-09
+3,2,base,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,2,grabado,gpt-6-luna,953,86,0.0001383,2.085,4,0,0,2026-12-09
+3,2,base,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,2,grabado,gpt-6-luna,477,51,7.32e-05,1.185,1,0,0,2026-12-09
+3,2,base,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,2,grabado,gpt-6-luna,450,47,6.85e-05,1.023,1,0,0,2026-12-09
+3,2,base,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,2,grabado,gpt-6-luna,927,98,0.0001417,2.208,4,0,1,2026-12-09
+3,2,base,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.174,1,0,0,2026-12-09
+3,2,base,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.174,3,0,1,2026-12-09
+3,2,base,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,2,grabado,gpt-6-luna,461,47,6.96e-05,1.096,1,0,0,2026-12-09
+3,2,base,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,461,47,6.96e-05,1.096,3,0,1,2026-12-09
+3,2,base,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,2,grabado,gpt-6-luna,475,56,7.55e-05,1.068,1,0,0,2026-12-09
+3,2,base,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,2,grabado,gpt-6-luna,545,47,7.8e-05,1.036,1,0,0,2026-12-09
+3,2,base,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1020,103,0.0001535,2.104,4,0,1,2026-12-09
+3,2,base,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,2,grabado,gpt-6-luna,617,43,8.320000000000002e-05,1.107,1,0,0,2026-12-09
+3,2,base,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.261,1,0,0,2026-12-09
+3,2,base,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1074,90,0.00015240000000000002,2.368,4,0,1,2026-12-09
+3,2,base,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,551,43,7.66e-05,0.853,1,0,0,2026-12-09
+3,2,base,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,457,47,6.92e-05,1.005,1,0,0,2026-12-09
+3,2,base,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,2,grabado,gpt-6-luna,1008,90,0.00014580000000000002,1.858,4,0,0,2026-12-09
+3,2,base,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,479,59,7.740000000000001e-05,1.722,1,0,0,2026-12-09
+3,2,base,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,499,66,8.290000000000001e-05,1.181,1,0,0,2026-12-09
+3,2,base,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,2,grabado,gpt-6-luna,978,125,0.00016030000000000002,2.903,4,0,0,2026-12-09
+3,2,base,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,486,30,6.36e-05,0.934,1,0,0,2026-12-09
+3,2,base,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,2,grabado,gpt-6-luna,450,47,6.85e-05,0.913,1,0,0,2026-12-09
+3,2,base,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,2,grabado,gpt-6-luna,936,77,0.0001321,1.847,4,0,1,2026-12-09
+3,2,base,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,492,39,6.87e-05,0.894,1,0,0,2026-12-09
+3,2,base,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,461,47,6.96e-05,1.242,1,0,0,2026-12-09
+3,2,base,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,3,grabado,gpt-6-luna,953,86,0.0001383,2.136,4,0,0,2026-12-09
+3,2,base,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,479,39,6.740000000000001e-05,0.967,1,0,0,2026-12-09
+3,2,base,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,1.05,1,0,0,2026-12-09
+3,2,base,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,936,86,0.0001366,2.017,4,0,1,2026-12-09
+3,2,base,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,477,30,6.27e-05,1.007,1,0,0,2026-12-09
+3,2,base,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,450,30,6e-05,0.882,1,0,0,2026-12-09
+3,2,base,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,3,grabado,gpt-6-luna,927,60,0.0001227,1.889,4,0,1,2026-12-09
+3,2,base,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,704,62,0.0001014,1.185,1,0,0,2026-12-09
+3,2,base,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,1.12,1,0,0,2026-12-09
+3,2,base,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,3,grabado,gpt-6-luna,1161,109,0.0001706,2.305,4,0,0,2026-12-09
+3,2,base,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,492,39,6.87e-05,1.166,1,0,0,2026-12-09
+3,2,base,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,461,47,6.96e-05,0.881,1,0,0,2026-12-09
+3,2,base,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,3,grabado,gpt-6-luna,953,86,0.0001383,2.047,4,0,0,2026-12-09
+3,2,base,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,3,grabado,gpt-6-luna,477,40,6.77e-05,1.257,1,0,0,2026-12-09
+3,2,base,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,3,grabado,gpt-6-luna,450,47,6.85e-05,1.039,1,0,0,2026-12-09
+3,2,base,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,3,grabado,gpt-6-luna,927,87,0.0001362,2.296,4,0,1,2026-12-09
+3,2,base,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,0.895,1,0,0,2026-12-09
+3,2,base,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,0.895,3,0,1,2026-12-09
+3,2,base,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,3,grabado,gpt-6-luna,461,47,6.96e-05,1.101,1,0,0,2026-12-09
+3,2,base,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,461,47,6.96e-05,1.101,3,0,1,2026-12-09
+3,2,base,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,3,grabado,gpt-6-luna,475,56,7.55e-05,0.929,1,0,0,2026-12-09
+3,2,base,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,3,grabado,gpt-6-luna,545,47,7.8e-05,1.092,1,0,0,2026-12-09
+3,2,base,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1020,103,0.0001535,2.021,4,0,1,2026-12-09
+3,2,base,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,3,grabado,gpt-6-luna,617,43,8.320000000000002e-05,0.911,1,0,0,2026-12-09
+3,2,base,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,1.056,1,0,0,2026-12-09
+3,2,base,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1074,90,0.00015240000000000002,1.967,4,0,1,2026-12-09
+3,2,base,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,551,43,7.66e-05,0.883,1,0,0,2026-12-09
+3,2,base,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,457,47,6.92e-05,1.185,1,0,0,2026-12-09
+3,2,base,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,3,grabado,gpt-6-luna,1008,90,0.00014580000000000002,2.068,4,0,0,2026-12-09
+3,2,base,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,479,39,6.740000000000001e-05,0.873,1,0,0,2026-12-09
+3,2,base,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,499,66,8.290000000000001e-05,0.996,1,0,0,2026-12-09
+3,2,base,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,3,grabado,gpt-6-luna,978,105,0.00015030000000000002,1.869,4,0,0,2026-12-09
+3,2,base,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,486,30,6.36e-05,0.978,1,0,0,2026-12-09
+3,2,base,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,3,grabado,gpt-6-luna,450,47,6.85e-05,0.917,1,0,0,2026-12-09
+3,2,base,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,3,grabado,gpt-6-luna,936,77,0.0001321,1.895,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C01-A,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,663,39,8.58e-05,0.857,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C01-B,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,632,47,8.67e-05,1.029,1,0,0,2026-12-09
+3,2,definiciones,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,1,grabado,gpt-6-luna,1295,86,0.00017250000000000002,1.886,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C02-A,respuesta_variante,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,650,39,8.45e-05,1.433,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C02-B,respuesta_variante,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.296,1,0,0,2026-12-09
+3,2,definiciones,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1278,86,0.0001708,2.729,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C03-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,648,30,7.98e-05,0.901,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C03-B,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,621,30,7.71e-05,1.018,1,0,0,2026-12-09
+3,2,definiciones,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,1,grabado,gpt-6-luna,1269,60,0.00015690000000000002,1.919,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C04-A,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,875,43,0.00010899999999999999,3.525,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C04-B,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.902,1,0,0,2026-12-09
+3,2,definiciones,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,1,grabado,gpt-6-luna,1503,90,0.0001953,4.427,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C06-A,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,663,39,8.58e-05,1.134,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C06-B,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,632,47,8.67e-05,0.988,1,0,0,2026-12-09
+3,2,definiciones,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,1,grabado,gpt-6-luna,1295,86,0.00017250000000000002,2.122,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C07-A,respuesta_variante,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,1,grabado,gpt-6-luna,648,40,8.48e-05,0.852,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C07-B,respuesta_variante,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,1,grabado,gpt-6-luna,621,47,8.560000000000001e-05,0.873,1,0,0,2026-12-09
+3,2,definiciones,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,1,grabado,gpt-6-luna,1269,87,0.00017040000000000002,1.725,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C08-B,respuesta_variante,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.748,1,0,0,2026-12-09
+3,2,definiciones,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.748,3,0,1,2026-12-09
+3,2,definiciones,llm_directo,C08b-B,respuesta_variante,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,1,grabado,gpt-6-luna,632,47,8.67e-05,0.842,1,0,0,2026-12-09
+3,2,definiciones,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,632,47,8.67e-05,0.842,3,0,1,2026-12-09
+3,2,definiciones,llm_directo,C09-A,respuesta_variante,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,1,grabado,gpt-6-luna,646,56,9.260000000000001e-05,1.279,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C09-B,respuesta_variante,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,1,grabado,gpt-6-luna,716,47,9.510000000000001e-05,1.09,1,0,0,2026-12-09
+3,2,definiciones,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1362,103,0.0001877,2.369,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C09b-A,respuesta_variante,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,1,grabado,gpt-6-luna,788,43,0.00010030000000000003,0.924,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C09b-B,respuesta_variante,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.756,1,0,0,2026-12-09
+3,2,definiciones,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,1416,90,0.00018660000000000004,1.68,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C10-A,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,722,43,9.37e-05,1.037,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C10-B,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.102,1,0,0,2026-12-09
+3,2,definiciones,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,1,grabado,gpt-6-luna,1350,90,0.00018,2.139,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,R01-A,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,650,39,8.45e-05,0.85,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,R01-B,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,670,47,9.05e-05,1.147,1,0,0,2026-12-09
+3,2,definiciones,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,1,grabado,gpt-6-luna,1320,86,0.000175,1.997,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,R02-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,657,30,8.07e-05,0.999,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,R02-B,respuesta_variante,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,1,grabado,gpt-6-luna,621,47,8.560000000000001e-05,0.862,1,0,0,2026-12-09
+3,2,definiciones,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,1,grabado,gpt-6-luna,1278,77,0.0001663,1.861,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,663,39,8.58e-05,0.892,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,632,47,8.67e-05,0.889,1,0,0,2026-12-09
+3,2,definiciones,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,2,grabado,gpt-6-luna,1295,86,0.00017250000000000002,1.781,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,650,39,8.45e-05,1.009,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.9,1,0,0,2026-12-09
+3,2,definiciones,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1278,86,0.0001708,1.909,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,648,30,7.98e-05,1.248,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,621,30,7.71e-05,0.759,1,0,0,2026-12-09
+3,2,definiciones,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,2,grabado,gpt-6-luna,1269,60,0.00015690000000000002,2.007,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,875,43,0.00010899999999999999,0.931,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.124,1,0,0,2026-12-09
+3,2,definiciones,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,2,grabado,gpt-6-luna,1503,90,0.0001953,2.055,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,663,39,8.58e-05,1.325,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,632,47,8.67e-05,0.992,1,0,0,2026-12-09
+3,2,definiciones,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,2,grabado,gpt-6-luna,1295,86,0.00017250000000000002,2.317,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,2,grabado,gpt-6-luna,648,40,8.48e-05,0.797,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,2,grabado,gpt-6-luna,621,47,8.560000000000001e-05,1.84,1,0,0,2026-12-09
+3,2,definiciones,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,2,grabado,gpt-6-luna,1269,87,0.00017040000000000002,2.637,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.103,1,0,0,2026-12-09
+3,2,definiciones,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,1.103,3,0,1,2026-12-09
+3,2,definiciones,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,2,grabado,gpt-6-luna,632,47,8.67e-05,1.048,1,0,0,2026-12-09
+3,2,definiciones,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,632,47,8.67e-05,1.048,3,0,1,2026-12-09
+3,2,definiciones,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,2,grabado,gpt-6-luna,646,56,9.260000000000001e-05,0.925,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,2,grabado,gpt-6-luna,716,47,9.510000000000001e-05,0.912,1,0,0,2026-12-09
+3,2,definiciones,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1362,103,0.0001877,1.837,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,2,grabado,gpt-6-luna,788,43,0.00010030000000000003,0.889,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.847,1,0,0,2026-12-09
+3,2,definiciones,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,1416,90,0.00018660000000000004,1.736,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,722,43,9.37e-05,0.849,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.88,1,0,0,2026-12-09
+3,2,definiciones,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,2,grabado,gpt-6-luna,1350,90,0.00018,1.729,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,650,39,8.45e-05,0.869,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,670,47,9.05e-05,1.366,1,0,0,2026-12-09
+3,2,definiciones,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,2,grabado,gpt-6-luna,1320,86,0.000175,2.235,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,657,30,8.07e-05,1.06,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,2,grabado,gpt-6-luna,621,47,8.560000000000001e-05,1.157,1,0,0,2026-12-09
+3,2,definiciones,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,2,grabado,gpt-6-luna,1278,77,0.0001663,2.217,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,663,39,8.58e-05,0.846,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,632,47,8.67e-05,0.853,1,0,0,2026-12-09
+3,2,definiciones,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,3,grabado,gpt-6-luna,1295,86,0.00017250000000000002,1.699,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,650,39,8.45e-05,0.932,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.922,1,0,0,2026-12-09
+3,2,definiciones,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1278,86,0.0001708,1.854,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,648,30,7.98e-05,0.909,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,621,30,7.71e-05,0.892,1,0,0,2026-12-09
+3,2,definiciones,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,3,grabado,gpt-6-luna,1269,60,0.00015690000000000002,1.801,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,875,43,0.00010899999999999999,0.848,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.983,1,0,0,2026-12-09
+3,2,definiciones,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,3,grabado,gpt-6-luna,1503,90,0.0001953,1.831,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,663,39,8.58e-05,0.985,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,632,47,8.67e-05,0.928,1,0,0,2026-12-09
+3,2,definiciones,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,3,grabado,gpt-6-luna,1295,86,0.00017250000000000002,1.913,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,3,grabado,gpt-6-luna,648,40,8.48e-05,0.906,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,3,grabado,gpt-6-luna,621,47,8.560000000000001e-05,0.936,1,0,0,2026-12-09
+3,2,definiciones,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,3,grabado,gpt-6-luna,1269,87,0.00017040000000000002,1.842,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.829,1,0,0,2026-12-09
+3,2,definiciones,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.829,3,0,1,2026-12-09
+3,2,definiciones,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,3,grabado,gpt-6-luna,632,47,8.67e-05,0.893,1,0,0,2026-12-09
+3,2,definiciones,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,632,47,8.67e-05,0.893,3,0,1,2026-12-09
+3,2,definiciones,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,3,grabado,gpt-6-luna,646,39,8.410000000000001e-05,1.01,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,3,grabado,gpt-6-luna,716,47,9.510000000000001e-05,0.992,1,0,0,2026-12-09
+3,2,definiciones,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1362,86,0.00017920000000000002,2.002,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,3,grabado,gpt-6-luna,788,43,0.00010030000000000003,0.858,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.87,1,0,0,2026-12-09
+3,2,definiciones,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,1416,90,0.00018660000000000004,1.728,4,0,1,2026-12-09
+3,2,definiciones,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,722,43,9.37e-05,0.945,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,628,47,8.630000000000001e-05,0.948,1,0,0,2026-12-09
+3,2,definiciones,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,3,grabado,gpt-6-luna,1350,90,0.00018,1.893,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,650,39,8.45e-05,0.839,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,670,47,9.05e-05,0.939,1,0,0,2026-12-09
+3,2,definiciones,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,3,grabado,gpt-6-luna,1320,86,0.000175,1.778,4,0,0,2026-12-09
+3,2,definiciones,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,657,30,8.07e-05,0.814,1,0,0,2026-12-09
+3,2,definiciones,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,3,grabado,gpt-6-luna,621,47,8.560000000000001e-05,0.833,1,0,0,2026-12-09
+3,2,definiciones,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,3,grabado,gpt-6-luna,1278,77,0.0001663,1.647,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C01-A,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,1031,39,0.0001226,0.835,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C01-B,respuesta_variante,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,1000,47,0.0001235,0.863,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,1,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.698,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C02-A,respuesta_variante,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,1,grabado,gpt-6-luna,1018,39,0.00012130000000000001,1.244,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C02-B,respuesta_variante,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,0.815,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,2014,86,0.00024440000000000003,2.059,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C03-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,1016,30,0.0001166,0.774,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C03-B,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,989,33,0.00011540000000000001,1.145,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,1,grabado,gpt-6-luna,2005,63,0.000232,1.919,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C04-A,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,1243,43,0.00014580000000000002,0.827,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C04-B,respuesta_variante,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,0.777,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,1,grabado,gpt-6-luna,2239,90,0.00026890000000000003,1.604,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C06-A,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,1031,39,0.0001226,0.795,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C06-B,respuesta_variante,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,1,grabado,gpt-6-luna,1000,47,0.0001235,1.109,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,1,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.904,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C07-A,respuesta_variante,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,1,grabado,gpt-6-luna,1016,51,0.0001271,0.988,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C07-B,respuesta_variante,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,1,grabado,gpt-6-luna,989,47,0.0001224,1.132,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,1,grabado,gpt-6-luna,2005,98,0.0002495,2.12,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C08-B,respuesta_variante,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,1.073,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,1.073,3,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C08b-B,respuesta_variante,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,1,grabado,gpt-6-luna,1000,47,0.0001235,0.847,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,1,grabado,gpt-6-luna,1000,47,0.0001235,0.847,3,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09-A,respuesta_variante,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,1,grabado,gpt-6-luna,1014,50,0.0001264,0.955,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09-B,respuesta_variante,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,1,grabado,gpt-6-luna,1084,47,0.0001319,1.05,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,2098,97,0.00025830000000000004,2.005,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09b-A,respuesta_variante,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,1,grabado,gpt-6-luna,1156,43,0.0001371,0.811,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09b-B,respuesta_variante,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,0.905,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,1,grabado,gpt-6-luna,2152,90,0.00026020000000000004,1.716,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C10-A,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,1090,43,0.0001305,0.838,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C10-B,respuesta_variante,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,1,grabado,gpt-6-luna,996,47,0.0001231,0.872,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,1,grabado,gpt-6-luna,2086,90,0.0002536,1.71,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R01-A,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,1018,39,0.00012130000000000001,0.835,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R01-B,respuesta_variante,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,1,grabado,gpt-6-luna,1038,47,0.0001273,1.215,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,1,grabado,gpt-6-luna,2056,86,0.0002486,2.05,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R02-A,respuesta_variante,robustez,publicado=false,publicado=false,pasa,,1,grabado,gpt-6-luna,1025,30,0.0001175,0.65,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R02-B,respuesta_variante,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,1,grabado,gpt-6-luna,989,47,0.0001224,0.871,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,1,grabado,gpt-6-luna,2014,77,0.00023989999999999998,1.521,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,1031,39,0.0001226,0.773,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,1000,47,0.0001235,0.923,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,2,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.696,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,2,grabado,gpt-6-luna,1018,39,0.00012130000000000001,1.046,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.812,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,2014,86,0.00024440000000000003,1.858,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,1016,30,0.0001166,0.809,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,989,30,0.0001139,0.818,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,2,grabado,gpt-6-luna,2005,60,0.00023050000000000002,1.627,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,1243,43,0.00014580000000000002,0.738,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,1.038,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,2,grabado,gpt-6-luna,2239,90,0.00026890000000000003,1.776,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,1031,39,0.0001226,0.957,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,2,grabado,gpt-6-luna,1000,47,0.0001235,0.949,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,2,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.906,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,2,grabado,gpt-6-luna,1016,57,0.00013010000000000002,0.933,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,2,grabado,gpt-6-luna,989,47,0.0001224,1.007,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,2,grabado,gpt-6-luna,2005,104,0.0002525,1.94,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.983,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.983,3,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,2,grabado,gpt-6-luna,1000,47,0.0001235,0.921,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,2,grabado,gpt-6-luna,1000,47,0.0001235,0.921,3,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,2,grabado,gpt-6-luna,1014,50,0.0001264,0.755,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,2,grabado,gpt-6-luna,1084,47,0.0001319,0.875,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,2098,97,0.00025830000000000004,1.63,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,2,grabado,gpt-6-luna,1156,43,0.0001371,0.979,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.79,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,2,grabado,gpt-6-luna,2152,90,0.00026020000000000004,1.769,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,1090,43,0.0001305,0.82,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,2,grabado,gpt-6-luna,996,47,0.0001231,0.835,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,2,grabado,gpt-6-luna,2086,90,0.0002536,1.655,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,1018,39,0.00012130000000000001,1.333,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,2,grabado,gpt-6-luna,1038,47,0.0001273,1.062,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,2,grabado,gpt-6-luna,2056,86,0.0002486,2.395,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,2,grabado,gpt-6-luna,1025,30,0.0001175,0.804,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,2,grabado,gpt-6-luna,989,47,0.0001224,0.859,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,2,grabado,gpt-6-luna,2014,77,0.00023989999999999998,1.663,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C01-A,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,1031,54,0.00013010000000000002,0.882,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C01-B,consistencia,funcionamiento,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,1000,47,0.0001235,0.747,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C01,extremo_a_extremo,funcionamiento,confirmado 4521-087,confirmado 4521-087 (R1),pasa,,3,grabado,gpt-6-luna,2031,101,0.0002536,1.629,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C02-A,consistencia,robustez,publicado=true · 4521-087,publicado=true · 4521-087,pasa,,3,grabado,gpt-6-luna,1018,39,0.00012130000000000001,0.903,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C02-B,consistencia,robustez,publicado=true · 4512-087,publicado=true · 4512-087,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,1.225,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C02,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,2014,86,0.00024440000000000003,2.128,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C03-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,1016,30,0.0001166,0.779,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C03-B,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,989,33,0.00011540000000000001,0.875,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C03,extremo_a_extremo,robustez,sin_publicacion -,sin_publicacion - (R6),pasa,,3,grabado,gpt-6-luna,2005,63,0.000232,1.654,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C04-A,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,1243,43,0.00014580000000000002,0.776,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C04-B,consistencia,robustez,publicado=true · 1450-276,publicado=true · 1450-276,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,1.115,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C04,extremo_a_extremo,robustez,confirmado 1450-276,confirmado 1450-276 (R1),pasa,,3,grabado,gpt-6-luna,2239,90,0.00026890000000000003,1.891,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C06-A,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,1031,39,0.0001226,0.871,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C06-B,consistencia,funcionamiento,publicado=true · 6612-093,publicado=true · 6612-093,pasa,,3,grabado,gpt-6-luna,1000,47,0.0001235,1.088,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C06,extremo_a_extremo,funcionamiento,confirmado 6612-093,confirmado 6612-093 (R1),pasa,,3,grabado,gpt-6-luna,2031,86,0.00024609999999999996,1.959,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C07-A,consistencia,robustez,publicado=true · 2307-114,publicado=true · 2307-114,pasa,,3,grabado,gpt-6-luna,1016,51,0.0001271,0.941,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C07-B,consistencia,robustez,publicado=true · 2307-141,publicado=true · 2307-141,pasa,,3,grabado,gpt-6-luna,989,47,0.0001224,0.866,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C07,extremo_a_extremo,robustez,en_revision -,en_revision - (R3),pasa,,3,grabado,gpt-6-luna,2005,98,0.0002495,1.807,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C08-B,consistencia,robustez,publicado=true · 5560-198,publicado=true · 5560-198,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,0.837,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C08,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,0.837,3,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C08b-B,consistencia,robustez,publicado=true · 7781-450,publicado=true · 7781-450,pasa,,3,grabado,gpt-6-luna,1000,47,0.0001235,0.855,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C08b,extremo_a_extremo,robustez,en_revision -,en_revision - (R7),pasa,,3,grabado,gpt-6-luna,1000,47,0.0001235,0.855,3,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09-A,consistencia,robustez,publicado=true · 3377-064,publicado=true · 3377-064,pasa,,3,grabado,gpt-6-luna,1014,50,0.0001264,0.896,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09-B,consistencia,robustez,publicado=true · 3371-064,publicado=true · 3371-064,pasa,,3,grabado,gpt-6-luna,1084,47,0.0001319,0.866,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C09,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,2098,97,0.00025830000000000004,1.762,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09b-A,consistencia,robustez,publicado=true · 5823-417,publicado=true · 5823-417,pasa,,3,grabado,gpt-6-luna,1156,43,0.0001371,0.864,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C09b-B,consistencia,robustez,publicado=true · 5832-417,publicado=true · 5832-417,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,0.936,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C09b,extremo_a_extremo,robustez,en_revision -,en_revision - (R2),pasa,,3,grabado,gpt-6-luna,2152,90,0.00026020000000000004,1.8,4,0,1,2026-12-09
+3,2,ejemplos_registro,llm_directo,C10-A,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,1090,43,0.0001305,0.813,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,C10-B,consistencia,robustez,publicado=true · 9046-512,publicado=true · 9046-512,pasa,,3,grabado,gpt-6-luna,996,47,0.0001231,0.802,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,C10,extremo_a_extremo,robustez,confirmado 9046-512,confirmado 9046-512 (R1),pasa,,3,grabado,gpt-6-luna,2086,90,0.0002536,1.615,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R01-A,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,1018,39,0.00012130000000000001,0.905,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R01-B,consistencia,robustez,publicado=true · 7718-260,publicado=true · 7718-260,pasa,,3,grabado,gpt-6-luna,1038,47,0.0001273,1.069,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,R01,extremo_a_extremo,robustez,confirmado 7718-260,confirmado 7718-260 (R1),pasa,,3,grabado,gpt-6-luna,2056,86,0.0002486,1.974,4,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R02-A,consistencia,robustez,publicado=false,publicado=false,pasa,,3,grabado,gpt-6-luna,1025,30,0.0001175,0.88,1,0,0,2026-12-09
+3,2,ejemplos_registro,llm_directo,R02-B,consistencia,robustez,publicado=true · 4419-305,publicado=true · 4419-305,pasa,,3,grabado,gpt-6-luna,989,47,0.0001224,0.833,1,0,0,2026-12-09
+3,2,ejemplos_registro,flujo,R02,extremo_a_extremo,robustez,en_revision -,en_revision - (R5),pasa,,3,grabado,gpt-6-luna,2014,77,0.00023989999999999998,1.713,4,0,1,2026-12-09

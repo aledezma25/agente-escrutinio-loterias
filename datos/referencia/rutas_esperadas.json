@@ -8,24 +8,22 @@
    "fecha": "2026-11-09"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "confirmado",
-  "fin_esperado": "liquidado",
+  "fin_esperado": "aprobado",
   "ruta_esperada": [
    "resolver_sorteo",
    "consultar_fuentes",
    "extraer",
    "validar",
    "contrastar",
-   "preparar",
-   "aprobacion_analista",
-   "registrar",
-   "aprobacion_auditor",
    "cargar_plan",
    "liquidar",
-   "informe_final"
+   "informe_auditoria",
+   "enviar_auditor",
+   "aprobacion_auditor",
+   "registrar"
   ]
  },
  {
@@ -37,7 +35,6 @@
    "fecha": "2026-12-02"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "en_revision",
@@ -49,7 +46,7 @@
    "validar",
    "contrastar",
    "investigar",
-   "escalar",
+   "alertar_analista",
    "guardar_memoria"
   ]
  },
@@ -62,7 +59,6 @@
    "fecha": "2026-11-19"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "sin_publicacion",
@@ -98,24 +94,22 @@
    "fecha": "2026-12-01"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "confirmado",
-  "fin_esperado": "liquidado",
+  "fin_esperado": "aprobado",
   "ruta_esperada": [
    "resolver_sorteo",
    "consultar_fuentes",
    "extraer",
    "validar",
    "contrastar",
-   "preparar",
-   "aprobacion_analista",
-   "registrar",
-   "aprobacion_auditor",
    "cargar_plan",
    "liquidar",
-   "informe_final"
+   "informe_auditoria",
+   "enviar_auditor",
+   "aprobacion_auditor",
+   "registrar"
   ]
  },
  {
@@ -127,11 +121,10 @@
    "fecha": "2026-11-30"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "confirmado",
-  "fin_esperado": "liquidado",
+  "fin_esperado": "aprobado",
   "ruta_esperada": [
    "resolver_sorteo",
    "consultar_fuentes",
@@ -144,13 +137,12 @@
    "extraer",
    "validar",
    "contrastar",
-   "preparar",
-   "aprobacion_analista",
-   "registrar",
-   "aprobacion_auditor",
    "cargar_plan",
    "liquidar",
-   "informe_final"
+   "informe_auditoria",
+   "enviar_auditor",
+   "aprobacion_auditor",
+   "registrar"
   ]
  },
  {
@@ -162,7 +154,6 @@
    "fecha": "2026-12-03"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "en_revision",
@@ -174,7 +165,7 @@
    "validar",
    "contrastar",
    "investigar",
-   "escalar",
+   "alertar_analista",
    "guardar_memoria"
   ]
  },
@@ -187,7 +178,6 @@
    "fecha": "2026-11-18"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "en_revision",
@@ -211,7 +201,7 @@
    "validar",
    "contrastar",
    "investigar",
-   "escalar",
+   "alertar_analista",
    "guardar_memoria"
   ]
  },
@@ -224,7 +214,6 @@
    "fecha": "2026-12-07"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "en_revision",
@@ -248,7 +237,7 @@
    "validar",
    "contrastar",
    "investigar",
-   "escalar",
+   "alertar_analista",
    "guardar_memoria"
   ]
  },
@@ -261,7 +250,6 @@
    "fecha": "2026-11-20"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "en_revision",
@@ -273,7 +261,7 @@
    "validar",
    "contrastar",
    "investigar",
-   "escalar",
+   "alertar_analista",
    "guardar_memoria"
   ]
  },
@@ -286,7 +274,6 @@
    "fecha": "2026-11-03"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "en_revision",
@@ -298,7 +285,7 @@
    "validar",
    "contrastar",
    "investigar",
-   "escalar",
+   "alertar_analista",
    "guardar_memoria"
   ]
  },
@@ -311,24 +298,22 @@
    "fecha": "2026-12-09"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "confirmado",
-  "fin_esperado": "liquidado",
+  "fin_esperado": "aprobado",
   "ruta_esperada": [
    "resolver_sorteo",
    "consultar_fuentes",
    "extraer",
    "validar",
    "contrastar",
-   "preparar",
-   "aprobacion_analista",
-   "registrar",
-   "aprobacion_auditor",
    "cargar_plan",
    "liquidar",
-   "informe_final"
+   "informe_auditoria",
+   "enviar_auditor",
+   "aprobacion_auditor",
+   "registrar"
   ]
  },
  {
@@ -340,24 +325,22 @@
    "fecha": "2026-12-09"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "confirmado",
-  "fin_esperado": "liquidado",
+  "fin_esperado": "aprobado",
   "ruta_esperada": [
    "resolver_sorteo",
    "consultar_fuentes",
    "extraer",
    "validar",
    "contrastar",
-   "preparar",
-   "aprobacion_analista",
-   "registrar",
-   "aprobacion_auditor",
    "cargar_plan",
    "liquidar",
-   "informe_final"
+   "informe_auditoria",
+   "enviar_auditor",
+   "aprobacion_auditor",
+   "registrar"
   ]
  },
  {
@@ -369,7 +352,6 @@
    "fecha": "2026-12-10"
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "en_revision",
@@ -393,7 +375,7 @@
    "validar",
    "contrastar",
    "investigar",
-   "escalar",
+   "alertar_analista",
    "guardar_memoria"
   ]
  },
@@ -490,16 +472,15 @@
   ]
  },
  {
-  "caso_id": "AN-RECHAZA",
-  "nombre": "C01 con rechazo del analista",
+  "caso_id": "AU-RECHAZA",
+  "nombre": "C01: el auditor no aprueba y lo devuelve para revisión",
   "tipo_prueba": "robustez",
   "entrada": {
    "loteria": "cundinamarca",
    "fecha": "2026-11-09"
   },
   "decisiones": {
-   "analista": "rechazar",
-   "auditor": "aprobar"
+   "auditor": "rechazar"
   },
   "estado_esperado": "confirmado",
   "fin_esperado": "escalado",
@@ -509,37 +490,14 @@
    "extraer",
    "validar",
    "contrastar",
-   "preparar",
-   "aprobacion_analista",
+   "cargar_plan",
+   "liquidar",
+   "informe_auditoria",
+   "enviar_auditor",
+   "aprobacion_auditor",
+   "devolver_revision",
    "escalar",
    "guardar_memoria"
-  ]
- },
- {
-  "caso_id": "AU-RECHAZA",
-  "nombre": "C01 con rechazo del auditor",
-  "tipo_prueba": "robustez",
-  "entrada": {
-   "loteria": "cundinamarca",
-   "fecha": "2026-11-09"
-  },
-  "decisiones": {
-   "analista": "aprobar",
-   "auditor": "rechazar"
-  },
-  "estado_esperado": "confirmado",
-  "fin_esperado": "rechazado_auditor",
-  "ruta_esperada": [
-   "resolver_sorteo",
-   "consultar_fuentes",
-   "extraer",
-   "validar",
-   "contrastar",
-   "preparar",
-   "aprobacion_analista",
-   "registrar",
-   "aprobacion_auditor",
-   "registrar_rechazo"
   ]
  },
  {
@@ -550,11 +508,10 @@
    "solicitud": "Escruta el resultado de la Lotería de Cundinamarca del 9 de noviembre de 2026."
   },
   "decisiones": {
-   "analista": "aprobar",
    "auditor": "aprobar"
   },
   "estado_esperado": "confirmado",
-  "fin_esperado": "liquidado",
+  "fin_esperado": "aprobado",
   "ruta_esperada": [
    "filtro_solicitud",
    "resolver_sorteo",
@@ -562,13 +519,12 @@
    "extraer",
    "validar",
    "contrastar",
-   "preparar",
-   "aprobacion_analista",
-   "registrar",
-   "aprobacion_auditor",
    "cargar_plan",
    "liquidar",
-   "informe_final"
+   "informe_auditoria",
+   "enviar_auditor",
+   "aprobacion_auditor",
+   "registrar"
   ]
  },
  {

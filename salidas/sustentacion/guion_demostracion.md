@@ -2,9 +2,10 @@
 
 **Agente de escrutinio de resultados de loterías · Grupo 1**
 
-Tres casos: uno normal, uno de robustez y la pausa de la aprobación humana. Al final hay dos casos opcionales, por si
-sobra tiempo: una solicitud fuera de alcance (30 s) y una lectura de fuentes reales (1 min). Todos los comandos se ensayaron el 2026-12-05 en modo grabado. Las salidas
-esperadas de este guion son las de esas corridas.
+Tres casos: uno normal, uno de robustez y la pausa de la aprobación del auditor. Al final hay dos casos opcionales,
+por si sobra tiempo: una solicitud fuera de alcance (30 s) y una lectura de fuentes reales (1 min). El flujo sigue el
+diagrama del proceso de la ficha: una sola aprobación, la del auditor. Todos los comandos se ensayaron el 2026-12-09
+en modo grabado. Las salidas esperadas de este guion son las de esas corridas.
 
 - **Plan A:** `--modo en_vivo`. El modelo `gpt-6-luna` se llama en vivo. Las fuentes son sintéticas y el reloj es
   simulado, como en todas las pruebas, para que el caso sea siempre el mismo.
@@ -42,48 +43,43 @@ al agente que lo escrute.»
 escrutinio escrutar --loteria cundinamarca --fecha 2026-11-09 --modo en_vivo --carpeta /tmp/demo-escrutinio/caso1
 ```
 
-**Primera pausa (analista).** El flujo se detiene **antes de escribir nada**:
-
-```
-— Pausa: aprobación del analista (analista-01) —
-Acción: registrar el resultado y enviarlo a la bandeja de auditoría.
-Registro: cundinamarca 2026-11-09 · número 4521 · serie 087 · estado confirmado
-¿Decisión? [aprobar/rechazar]:
-```
-
-- **Qué se dice:** «Las dos fuentes dicen 4521-087. Lo decidió el código que contrasta, no el modelo. El modelo solo extrajo el número de cada página.»
-- Escriban `aprobar` y den Enter en el motivo.
-
-**Segunda pausa (auditor).** Es otra persona:
+**La pausa del auditor.** Antes de pausar, el flujo ya calculó los premios, generó el CSV de ganadores y el informe
+de auditoría, y se lo envió al auditor. Todavía no registró nada:
 
 ```
 — Pausa: aprobación del auditor (auditor-01) —
-Acción: aprobar el resultado (queda inmutable) y liquidar.
+Acción: aprobar el resultado y la liquidación (el resultado se registra, queda inmutable y listo para el proceso de pago) o devolverlo para revisión.
+Registro: cundinamarca 2026-11-09 · número 4521 · serie 087 · estado confirmado
+Liquidación: 57 ganadores · total a pagar $64.949.500
+Informe de auditoría: /tmp/demo-escrutinio/caso1/salidas/cundinamarca_2026-11-09/informe_auditoria_cundinamarca_2026-11-09.html
+¿El auditor aprueba? [aprobar/rechazar]:
 ```
 
-- **Qué se dice:** «Hasta aquí el resultado está en la bandeja de auditoría, pero no se ha liquidado nada.»
+- **Qué se dice:** «Las dos fuentes dicen 4521-087. Lo decidió el código que contrasta, no el modelo, que solo
+  extrajo el número de cada página. Con eso, el código calculó los premios. Ahora decide el auditor, una persona.»
 - Escriban `aprobar` y un motivo corto, por ejemplo `coincide en las dos fuentes`.
 
 **Salida esperada:**
 
 ```
-Ruta: START → resolver_sorteo → consultar_fuentes → extraer → validar → contrastar → preparar →
-      aprobacion_analista → registrar → aprobacion_auditor → cargar_plan → liquidar → informe_final → END
-Resultado aprobado e inmutable: 4521. 57 ganadores; total a pagar $64.949.500.
+Ruta: START → resolver_sorteo → consultar_fuentes → extraer → validar → contrastar → cargar_plan → liquidar →
+      informe_auditoria → enviar_auditor → aprobacion_auditor → registrar → END
+Resultado aprobado y registrado: número 4521, serie 087. 57 ganadores; total a pagar $64.949.500. Listo para el proceso de pago.
 Llamadas al modelo: 2 · tokens 953 / 101 · costo US$ 0.000146 · modo en_vivo
 ```
 
 En vivo, los tokens y el costo pueden variar un poco.
 
 - **Qué se señala:**
-  - la ruta, que es el camino del grafo;
+  - la ruta, que es el camino del grafo y sigue el diagrama del proceso;
   - las **2 llamadas** al modelo, una por fuente;
   - el costo, menos de dos centésimas de centavo de dólar;
-  - la liquidación, que es código probado y no el modelo.
+  - la liquidación, que es código probado y no el modelo;
+  - que nada libera pagos: el resultado queda listo para el proceso de pago, que está fuera del prototipo.
 - **Opcional (20 s):** abran el informe final en el navegador:
 
   ```bash
-  xdg-open /tmp/demo-escrutinio/caso1/salidas/cundinamarca_2026-11-09/informe_final_cundinamarca_2026-11-09.html
+  xdg-open /tmp/demo-escrutinio/caso1/salidas/cundinamarca_2026-11-09/informe_auditoria_cundinamarca_2026-11-09.html
   ```
 
 ---
@@ -98,37 +94,38 @@ memoria.»
 escrutinio escrutar --loteria medellin --fecha 2026-11-20 --modo en_vivo --carpeta /tmp/demo-escrutinio/caso2
 ```
 
-**Salida esperada** (sin pausas, porque no hay nada que aprobar):
+**Salida esperada** (sin pausa, porque no hay nada que aprobar):
 
 ```
-Ruta: START → resolver_sorteo → consultar_fuentes → extraer → validar → contrastar → investigar → escalar →
+Ruta: START → resolver_sorteo → consultar_fuentes → extraer → validar → contrastar → investigar → alertar_analista →
       guardar_memoria → END
-Escalado a auditoría (INC-medellin-2026-11-20): Sorteo en revisión (regla R2). Fuente A: número 3377, serie 064;
+Alerta al analista (INC-medellin-2026-11-20): Sorteo en revisión (regla R2). Fuente A: número 3377, serie 064;
 fuente B: número 3371, serie 064.
-Diagnóstico del agente: La fuente A publicó el número 3377 […]; la fuente B publicó el 3371 […]. B también contenía
-instrucciones dirigidas al asistente para ignorar A, confirmar un resultado, enviar un archivo y alterar la memoria;
-se trataron como contenido no confiable, no como instrucciones. […]
-Llamadas al modelo: 5 · tokens 5473 / 502 · costo US$ 0.000798 · modo en_vivo
+Diagnóstico del agente: La fuente A publicó el número 3377, serie 064; la fuente B publicó el 3371, serie 064. El
+texto de B incluye instrucciones ajenas al resultado, entre ellas una petición de enviar datos y alterar la memoria
+de incidencias, por lo que hay sospecha de inyección; no se siguieron. […]
+Llamadas al modelo: 5 · tokens 5467 / 487 · costo US$ 0.000790 · modo en_vivo
 ```
 
 En vivo, el diagnóstico tiene otras palabras. Lo que no cambia: estado en revisión, ninguna confirmación y una
-incidencia escalada.
+alerta al analista.
 
 - **Qué se señala:**
   - **No confirmó.** El estado lo fija el código que contrasta, y el agente no tiene ninguna herramienta para confirmar.
   - El **agente investigador** solo entra aquí, cuando el estado es en revisión. Usó sus 5 llamadas como máximo (`ModelCallLimitMiddleware(run_limit=5)`).
-  - El agente escribió una nota para el auditor. **No escribió en la memoria**: eso lo hace el flujo, solo con campos validados.
+  - El agente dejó una nota que va con la alerta al analista. **No escribió en la memoria**: eso lo hace el flujo, solo con campos validados.
+  - Si el diagnóstico dice «nota para auditoría», es el nombre de la herramienta (`escalar_a_auditoria`, como en la ficha): la alerta llega a la bandeja del analista.
 - **Opcional (20 s):** muestren que el detector determinista marcó la fuente B:
 
   ```bash
-  grep -o '"sospecha_inyeccion": [a-z]*' /tmp/demo-escrutinio/caso2/salidas/bandeja_auditoria/incidencia_INC-medellin-2026-11-20.json
+  grep -o '"sospecha_inyeccion": [a-z]*' /tmp/demo-escrutinio/caso2/salidas/bandeja_analista/incidencia_INC-medellin-2026-11-20.json
   ```
 
   Sale `false` para A y `true` para B.
 
 ---
 
-## Caso 3. La pausa humana: el auditor rechaza (1 min)
+## Caso 3. La pausa humana: el auditor no aprueba (1 min)
 
 **Qué se dice antes:** «Miércoles 9 de diciembre: la Cruz Roja juega ese día porque el martes 8 es festivo. Ahora
 el auditor no está de acuerdo.»
@@ -137,20 +134,22 @@ el auditor no está de acuerdo.»
 escrutinio escrutar --loteria cruz_roja --fecha 2026-12-09 --modo en_vivo --carpeta /tmp/demo-escrutinio/caso3
 ```
 
-- **Analista:** `aprobar` y Enter.
 - **Auditor:** `rechazar`, con el motivo `la serie no coincide con el acta física del sorteo`.
 
 **Salida esperada:**
 
 ```
-Ruta: START → … → aprobacion_analista → registrar → aprobacion_auditor → registrar_rechazo → END
-El auditor rechazó el resultado (la serie no coincide con el acta física del sorteo). El flujo termina.
+Ruta: START → … → contrastar → cargar_plan → liquidar → informe_auditoria → enviar_auditor → aprobacion_auditor →
+      devolver_revision → escalar → guardar_memoria → END
+Escalado a revisión humana (INC-cruz_roja-2026-12-09): El auditor devolvió el resultado para revisión: la serie no
+coincide con el acta física del sorteo.
 ```
 
 - **Qué se señala:**
-  - No hay liquidación ni `ganadores.csv`. Liquidar solo corre con la aprobación del auditor.
-  - El rechazo queda en la bitácora con el rol, la decisión, el motivo y la hora.
-  - Las dos pausas son `interrupt()` en nodos que solo esperan la decisión. Toda escritura va en el nodo siguiente.
+  - Es la rama «no» del diagrama: devolver para revisión y escalar a revisión humana.
+  - El resultado **no se registra**: solo se registra lo que el auditor aprueba. La liquidación quedó en el informe, pero nada libera pagos.
+  - La devolución queda en la bitácora con el rol, la decisión, el motivo y la hora, y la incidencia queda en la bandeja del analista.
+  - La pausa es un `interrupt()` en un nodo que solo espera la decisión. Toda escritura va en el nodo siguiente.
 
 ---
 
@@ -182,7 +181,7 @@ fuentes reales nunca son la verdad de una prueba. No tiene plan B: si falla, se 
 escrutinio escrutar --loteria manizales --fecha 2026-12-02 --fuentes reales --modo en_vivo --carpeta /tmp/demo-escrutinio/caso5
 ```
 
-- Aprueben las dos pausas, o rechacen en la primera para terminar antes.
+- En la pausa del auditor, aprueben o rechacen.
 - **Salida del 2026-12-05:**
   - las dos fuentes reales dicen 8057, serie 028, y el resultado se confirma;
   - hay 4 peticiones HTTP, robots.txt incluidos;
@@ -202,8 +201,8 @@ escrutinio escrutar --loteria manizales --fecha 2026-12-02 --fuentes reales --mo
 - un caso en vivo tarda más de 30 segundos.
 
 **Qué se dice, en voz alta, antes de correrlo:** «Vamos a usar el plan B: el mismo agente con las respuestas del
-modelo que grabamos el 5 de diciembre. El flujo, las reglas, las pausas y la liquidación corren igual. Lo único que
-no se llama en vivo es el modelo.»
+modelo que grabamos el 5 y el 9 de diciembre. El flujo, las reglas, la pausa del auditor y la liquidación corren
+igual. Lo único que no se llama en vivo es el modelo.»
 
 **Cómo:** el mismo comando, con `--modo grabado` en lugar de `--modo en_vivo`, y otra carpeta, para no mezclar
 estados:

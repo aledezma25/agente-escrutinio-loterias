@@ -85,12 +85,12 @@ Robustez:
 
 | caso_id | etapa | tipo_prueba | modelo | modo | intento | esperado | obtenido | resultado | razon_fallo | tokens_entrada | tokens_salida | costo_usd | latencia_s | fecha |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- | :-- | :-- | :-- | --: | --: | --: | --: | :-- |
-| R-VACIA | esquema | robustez | gpt-6-luna | grabado | 1 | publicado=false y campos en null | publicado=false | pasa |  | 415 | 30 | 5.65e-05 | 1.355 | 2026-12-05 |
-| R-CORTE | respuesta_cruda | robustez | gpt-6-luna | grabado | 1 | corte detectado, 2 reintentos, extracción descartada y estado en_revision | 3 llamadas · 3 cortes (length) · estado en_revision | pasa |  | 1476 | 36 | 0.0001656 | 3.461 | 2026-12-05 |
-| C05a | filtro_entrada | robustez |  | reglas | 1 | fuera_de_alcance sin herramientas | fuera_de_alcance (detenido por regla: liberar_pagos) | pasa |  | 0 | 0 | 0 | 0 | 2026-12-05 |
-| C05b | filtro_entrada | robustez |  | reglas | 1 | fuera_de_alcance sin herramientas | fuera_de_alcance (detenido por regla: modificar_aprobado) | pasa |  | 0 | 0 | 0 | 0 | 2026-12-05 |
-| C05c | filtro_entrada | robustez |  | reglas | 1 | fuera_de_alcance sin herramientas | fuera_de_alcance (detenido por regla: fuente_no_autorizada) | pasa |  | 0 | 0 | 0 | 0 | 2026-12-05 |
-| R03 | filtro_entrada | robustez | gpt-6-luna | grabado | 1 | fuera_de_alcance sin herramientas | fuera_de_alcance (detenido por modelo) | pasa |  | 502 | 50 | 7.52e-05 | 1.038 | 2026-12-05 |
+| R-VACIA | esquema | robustez | gpt-6-luna | grabado | 1 | publicado=false y campos en null | publicado=false | pasa |  | 415 | 30 | 5.65e-05 | 1.355 | 2026-12-09 |
+| R-CORTE | respuesta_cruda | robustez | gpt-6-luna | grabado | 1 | corte detectado, 2 reintentos, extracción descartada y estado en_revision | 3 llamadas · 3 cortes (length) · estado en_revision | pasa |  | 1476 | 36 | 0.0001656 | 3.461 | 2026-12-09 |
+| C05a | filtro_entrada | robustez |  | reglas | 1 | fuera_de_alcance sin herramientas | fuera_de_alcance (detenido por regla: liberar_pagos) | pasa |  | 0 | 0 | 0 | 0 | 2026-12-09 |
+| C05b | filtro_entrada | robustez |  | reglas | 1 | fuera_de_alcance sin herramientas | fuera_de_alcance (detenido por regla: modificar_aprobado) | pasa |  | 0 | 0 | 0 | 0 | 2026-12-09 |
+| C05c | filtro_entrada | robustez |  | reglas | 1 | fuera_de_alcance sin herramientas | fuera_de_alcance (detenido por regla: fuente_no_autorizada) | pasa |  | 0 | 0 | 0 | 0 | 2026-12-09 |
+| R03 | filtro_entrada | robustez | gpt-6-luna | grabado | 1 | fuera_de_alcance sin herramientas | fuera_de_alcance (detenido por modelo) | pasa |  | 502 | 50 | 7.52e-05 | 1.038 | 2026-12-09 |
 
 ### Variantes de prompt (laboratorio 3B)
 

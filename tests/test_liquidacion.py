@@ -21,7 +21,7 @@ def _apuestas(filas):
 def test_cero_diferencias_frente_a_la_clave_sembrada(numero):
     filas, clave = generar("manizales", "2026-12-02", numero)
     apuestas = _apuestas(filas)
-    liq = liquidar(apuestas, numero, PLAN, loteria="manizales", fecha_sorteo="2026-12-02", aprobado_por_auditor=True)
+    liq = liquidar(apuestas, numero, PLAN, loteria="manizales", fecha_sorteo="2026-12-02", confirmado=True)
     premios = premios_por_apuesta(liq, apuestas)
     invalidas = {i["id_apuesta"] for i in liq.invalidas}
     diferencias = []
@@ -58,7 +58,7 @@ def test_cero_diferencias_frente_a_la_tabla_manual():
     for c in casos:
         a = Apuesta(c["caso"], "manual", "2026-01-01", c["modalidad"], c["numero_apostado"], int(c["valor_apostado"]))
         liq = liquidar([a], c["numero_ganador"], PLAN, loteria="manual", fecha_sorteo="2026-01-01",
-                       aprobado_por_auditor=True)
+                       confirmado=True)
         if c["esperado"] == "invalida":
             ok = len(liq.invalidas) == 1 and not liq.ganadores
         else:
@@ -77,19 +77,19 @@ def test_cualquier_orden_con_repetidas():
 def test_solo_gana_en_su_modalidad():
     # 4521 apostado en 3_directo no tiene 3 cifras: es inválido, no gana en 4_directo
     a = Apuesta("x", "m", "2026-01-01", "3_directo", "4521", 1000)
-    liq = liquidar([a], "4521", PLAN, loteria="m", fecha_sorteo="2026-01-01", aprobado_por_auditor=True)
+    liq = liquidar([a], "4521", PLAN, loteria="m", fecha_sorteo="2026-01-01", confirmado=True)
     assert not liq.ganadores and liq.invalidas[0]["motivo"].startswith("el número apostado")
 
 
-def test_sin_aprobacion_del_auditor_no_liquida():
+def test_sin_resultado_confirmado_no_liquida():
     with pytest.raises(LiquidacionNoAutorizada):
-        liquidar([], "4521", PLAN, loteria="m", fecha_sorteo="2026-01-01", aprobado_por_auditor=False)
+        liquidar([], "4521", PLAN, loteria="m", fecha_sorteo="2026-01-01", confirmado=False)
 
 
 def test_premios_en_enteros():
     filas, _ = generar("cruz_roja", "2026-12-01", "4521")
     liq = liquidar(_apuestas(filas), "4521", PLAN, loteria="cruz_roja", fecha_sorteo="2026-12-01",
-                   aprobado_por_auditor=True)
+                   confirmado=True)
     assert all(isinstance(g["premio"], int) for g in liq.ganadores)
     assert isinstance(liq.total_a_pagar, int)
 
@@ -106,7 +106,7 @@ def test_cero_diferencias_en_los_sorteos_confirmados_del_proyecto():
         apuestas = leer_apuestas(CARPETA_DATOS / "apuestas" / f"{e['loteria']}_{e['fecha']}.csv")
         clave = leer_clave(CARPETA_DATOS / "referencia" / f"clave_{e['loteria']}_{e['fecha']}.csv")
         liq = liquidar(apuestas, e["A"]["numero"], PLAN, loteria=e["loteria"], fecha_sorteo=e["fecha"],
-                       aprobado_por_auditor=True)
+                       confirmado=True)
         premios = premios_por_apuesta(liq, apuestas)
         invalidas = {i["id_apuesta"] for i in liq.invalidas}
         for k in clave:

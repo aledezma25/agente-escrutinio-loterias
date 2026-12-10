@@ -6,8 +6,9 @@
 - Premio = valor apostado × pago por peso de la modalidad. Solo enteros: nada de punto flotante para dinero.
 - Una apuesta por debajo del valor mínimo es inválida: se reporta aparte y no se liquida.
 
-El modelo nunca calcula premios. Solo se liquida un resultado `confirmado` aprobado por el auditor: esa condición
-la garantiza el flujo, y `liquidar` la vuelve a exigir con el argumento `aprobado_por_auditor`.
+El modelo nunca calcula premios. Solo se liquida un resultado `confirmado` por las dos fuentes: esa condición la
+garantiza el flujo, y `liquidar` la vuelve a exigir con el argumento `confirmado`. La liquidación va en el informe de
+auditoría y queda pendiente hasta que el auditor la aprueba; nada de esto libera pagos.
 """
 from __future__ import annotations
 
@@ -22,7 +23,7 @@ COLUMNAS_GANADORES = COLUMNAS_APUESTAS + ["pago_por_peso", "premio"]
 
 
 class LiquidacionNoAutorizada(RuntimeError):
-    """Se intentó liquidar sin un resultado confirmado y aprobado por el auditor."""
+    """Se intentó liquidar un resultado que no está confirmado por las dos fuentes."""
 
 
 @dataclass(frozen=True)
@@ -88,10 +89,10 @@ def motivo_invalida(a: Apuesta, plan: dict) -> str | None:
 
 
 def liquidar(apuestas: list[Apuesta], numero: str, plan: dict, *, loteria: str, fecha_sorteo: str,
-             aprobado_por_auditor: bool) -> Liquidacion:
+             confirmado: bool) -> Liquidacion:
     """Liquida las apuestas de un sorteo con el número del premio mayor."""
-    if not aprobado_por_auditor:
-        raise LiquidacionNoAutorizada("Solo se liquida un resultado confirmado y aprobado por el auditor.")
+    if not confirmado:
+        raise LiquidacionNoAutorizada("Solo se liquida un resultado confirmado por las dos fuentes.")
     if not re.fullmatch(r"\d{4}", numero or ""):
         raise ValueError("El número ganador debe tener exactamente 4 cifras.")
     liq = Liquidacion(loteria=loteria, fecha_sorteo=fecha_sorteo, numero=numero, version_plan=str(plan["version"]),

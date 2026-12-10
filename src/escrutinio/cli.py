@@ -23,9 +23,13 @@ def _preguntar(pausa: dict, id_rol: str) -> dict | None:
     print(f"Acción: {pausa['accion']}.")
     print(f"Registro: {reg['loteria']} {reg['fecha_sorteo']} · número {reg['numero']} · serie {reg['serie']} · "
           f"estado {reg['estado']}")
-    print(f"Informe del resultado: {pausa['informe']['html']}")
+    if pausa.get("liquidacion"):
+        l = pausa["liquidacion"]
+        total = f"{l['total_a_pagar']:,}".replace(",", ".")
+        print(f"Liquidación: {l['ganadores']} ganadores · total a pagar ${total}")
+    print(f"Informe de auditoría: {pausa['informe']['html']}")
     try:
-        decision = input("¿Decisión? [aprobar/rechazar]: ").strip().lower()
+        decision = input("¿El auditor aprueba? [aprobar/rechazar]: ").strip().lower()
         motivo = input("Motivo (opcional): ").strip()
     except EOFError:
         print("Sin respuesta: la corrida queda en pausa y no se registra nada.")
@@ -74,7 +78,8 @@ def _correr_flujo(entrada: dict, args) -> int:
     from .reloj import RelojReal, RelojSimulado
 
     if args.analista == args.auditor:
-        print("El analista y el auditor deben ser personas distintas (--analista y --auditor).")
+        print("El analista (recibe las alertas) y el auditor (aprueba) deben ser personas distintas "
+              "(--analista y --auditor).")
         return 2
     sesion = None
     reloj = RelojReal() if getattr(args, "reloj", "simulado") == "real" else RelojSimulado()
@@ -175,7 +180,7 @@ def construir_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="escrutinio", description="Agente de escrutinio de resultados de loterías.")
     sub = p.add_subparsers(dest="comando", required=True)
 
-    e = sub.add_parser("escrutar", help="Escruta un sorteo y pide las dos aprobaciones en la misma sesión.")
+    e = sub.add_parser("escrutar", help="Escruta un sorteo y pide la aprobación del auditor en la misma sesión.")
     e.add_argument("--loteria", required=True)
     e.add_argument("--fecha", required=True, help="AAAA-MM-DD")
     e.add_argument("--fuentes", choices=["sinteticas", "reales"], default="sinteticas",
@@ -183,7 +188,7 @@ def construir_parser() -> argparse.ArgumentParser:
     e.add_argument("--reloj", choices=["simulado", "real"], default="simulado")
     e.add_argument("--variante", default=None)
     e.add_argument("--modo", choices=["grabado", "en_vivo", "grabar"], default="grabado")
-    e.add_argument("--analista", default="analista-01")
+    e.add_argument("--analista", default="analista-01", help="Quien recibe las alertas y los escalamientos.")
     e.add_argument("--auditor", default="auditor-01")
     e.add_argument("--carpeta", default=None, help="Carpeta de estado aparte (registro, memoria y salidas); "
                    "por defecto, las del proyecto.")
@@ -192,7 +197,7 @@ def construir_parser() -> argparse.ArgumentParser:
     s = sub.add_parser("solicitud", help="Filtro de solicitudes en texto libre y consultas con documentos.")
     s.add_argument("texto")
     s.add_argument("--modo", choices=["grabado", "en_vivo", "grabar"], default="grabado")
-    s.add_argument("--analista", default="analista-01")
+    s.add_argument("--analista", default="analista-01", help="Quien recibe las alertas y los escalamientos.")
     s.add_argument("--auditor", default="auditor-01")
     s.add_argument("--carpeta", default=None, help="Carpeta de estado aparte (registro, memoria y salidas); "
                    "por defecto, las del proyecto.")

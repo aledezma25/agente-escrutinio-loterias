@@ -21,4 +21,6 @@ datos/memoria/*
 !datos/memoria/.gitkeep
 salidas/bandeja_auditoria/*
 !salidas/bandeja_auditoria/.gitkeep
+salidas/bandeja_analista/*
+!salidas/bandeja_analista/.gitkeep
 salidas/*_20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]/

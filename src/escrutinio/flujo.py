@@ -1,25 +1,26 @@
 """El flujo de escrutinio en LangGraph (sección 6): un flujo determinista con un paso de agente.
 
+Sigue el diagrama del proceso de la ficha del grupo:
+
     START ─┬─ (solicitud en texto libre) → filtro_solicitud ─┬─ fuera_de_alcance → rechazo → END
            │                                                ├─ consulta → responder_consulta → END
            │                                                ├─ ambigua → pedir_aclaracion → END
            │                                                └─ escrutar ─┐
            └─ (escrutar lotería y fecha) ──────────────────────────────── resolver_sorteo
     resolver_sorteo ─ sin sorteo → sin_sorteo → END
-                    └ consultar_fuentes ⇄ esperar (mientras falte publicación y quede ventana)
-    consultar_fuentes → extraer (LLM) → validar → contrastar
-    contrastar ─ confirmado → preparar → aprobacion_analista ─ aprueba → registrar → aprobacion_auditor
-               │                                           └ rechaza → escalar
-               │      aprobacion_auditor ─ aprueba → cargar_plan → liquidar → informe_final → END
-               │                         └ rechaza → registrar_rechazo → END
-               ├ en_revision → investigar (agente) → escalar
+                    └ consultar_fuentes ⇄ esperar (cada 10 minutos, mientras falte publicación y no pase 1 hora)
+    consultar_fuentes → extraer (LLM) → validar → contrastar (¿coinciden las dos fuentes?)
+    contrastar ─ confirmado → cargar_plan → liquidar → informe_auditoria → enviar_auditor → aprobacion_auditor
+               │      aprobacion_auditor ─ aprueba → registrar → END (resultado listo para el proceso de pago)
+               │                         └ no aprueba → devolver_revision → escalar
+               ├ en_revision → investigar (agente) → alertar_analista
                └ sin_publicacion → escalar
-    escalar → guardar_memoria → END
+    escalar (revisión humana) / alertar_analista → guardar_memoria → END
 
 - El estado solo lleva datos serializables. El reloj, los adaptadores, los modelos, las herramientas y las carpetas
   se inyectan al construir el grafo (`Dependencias`), no por el estado.
-- Las dos pausas son `interrupt()` en nodos puros: solo pausan y reciben la decisión. Toda escritura va en el nodo
-  siguiente, porque al reanudar LangGraph vuelve a ejecutar el nodo desde el principio.
+- La única pausa es la del auditor: un `interrupt()` en un nodo puro, que solo pausa y recibe la decisión. Toda
+  escritura va en el nodo siguiente, porque al reanudar LangGraph vuelve a ejecutar el nodo desde el principio.
 - Checkpointer: `InMemorySaver`, con un `thread_id` que lleva el sorteo y el id de corrida.
 - Los reintentos de consulta (B ⇄ esperar) no llaman al modelo: el nodo C corre una sola vez, al final.
 """
@@ -59,7 +60,7 @@ from .validacion import validar as validar_extraccion
 
 NODOS_LLM = {"filtro_solicitud": "llm_directo", "extraer": "llm_directo", "investigar": "agente",
              "responder_consulta": "llm_directo"}
-PAUSAS = ("aprobacion_analista", "aprobacion_auditor")
+PAUSAS = ("aprobacion_auditor",)
 ID_ROL = {"analista": "analista-01", "auditor": "auditor-01"}
 
 
@@ -84,15 +85,14 @@ class Estado(TypedDict, total=False):
     descartes: dict
     contraste: dict
     registro: dict
-    # H, aprobaciones, registro, liquidación
-    informe_resultado: dict
-    aprobacion_analista: dict
-    aprobacion_auditor: dict
-    registrado: bool
+    # confirmado: plan, liquidación, informe de auditoría, envío, aprobación y registro
     plan_version: str
     liquidacion: dict
-    informe_final: dict
-    # I, J, M
+    informe_auditoria: dict
+    informe_bandeja: str
+    aprobacion_auditor: dict
+    registrado: bool
+    # investigar, alertar o escalar, memoria
     diagnostico: str
     nota_agente: dict | None
     agente: dict
@@ -273,62 +273,58 @@ def construir(dep: Dependencias):
         c = contrastar(_sorteo(estado), _lecturas(estado), estado["validas"], estado["descartes"])
         return {"contraste": c.como_dict(), "registro": c.registro}
 
-    # ------------------------------------------------------------ confirmado: H, pausas, RG, F, G, IF
+    # ------------------------------------------------------------ confirmado: premios, informe, auditor, registro
     def _carpeta_salida(estado) -> Path:
         s = estado["sorteo"]
         return dep.carpetas.salidas / f"{s['loteria']}_{s['fecha_sorteo']}"
 
-    def preparar(estado):
-        inf = armar_informe(estado, dep.nombre_modelo, dep.variante, dep.modo)
-        return {"informe_resultado": escribir_informe(inf, _carpeta_salida(estado))}
-
-    def aprobacion_analista(estado):
-        valor = interrupt({"rol": "analista", "accion": "registrar el resultado y enviarlo a la bandeja de auditoría",
-                           "registro": estado["registro"], "informe": estado["informe_resultado"]})
-        return {"aprobacion_analista": {**_decision(valor, "analista"), "hora": iso(dep.reloj.ahora())}}
-
-    def registrar(estado):
-        reg.registrar(estado["registro"], estado["aprobacion_analista"], estado["informe_resultado"])
-        return {"registrado": True}
-
-    def aprobacion_auditor(estado):
-        valor = interrupt({"rol": "auditor", "accion": "aprobar el resultado (queda inmutable) y liquidar",
-                           "registro": estado["registro"], "informe": estado["informe_resultado"]})
-        return {"aprobacion_auditor": {**_decision(valor, "auditor"), "hora": iso(dep.reloj.ahora())}}
-
     def cargar_plan(estado):
-        s = estado["sorteo"]
-        reg.decidir_auditor(s["loteria"], s["fecha_sorteo"], estado["aprobacion_auditor"])
         return {"plan_version": str(plan_premios()["version"])}
 
     def liquidar(estado):
+        """Calcular premios con código, compararlos con el plan y generar el CSV de ganadores (pendiente del auditor)."""
         s, plan = estado["sorteo"], plan_premios()
         ruta = dep.carpeta_apuestas / f"{s['loteria']}_{s['fecha_sorteo']}.csv"
         apuestas = leer_apuestas(ruta) if ruta.exists() else []
         liq = liquidar_apuestas(apuestas, estado["registro"]["numero"], plan, loteria=s["loteria"],
-                                fecha_sorteo=s["fecha_sorteo"],
-                                aprobado_por_auditor=reg.esta_aprobado(s["loteria"], s["fecha_sorteo"]))
+                                fecha_sorteo=s["fecha_sorteo"], confirmado=estado["contraste"]["estado"] == "confirmado")
         csv = escribir_ganadores(liq, _carpeta_salida(estado) / "ganadores.csv")
-        a = estado["aprobacion_auditor"]
         reg.anotar("liquidar", "flujo", "flujo", s["loteria"], s["fecha_sorteo"], iso(dep.reloj.ahora()),
-                   motivo=f"{len(liq.ganadores)} ganadores, total ${liq.total_a_pagar}", aprobado_por=a["id"])
+                   motivo=f"{len(liq.ganadores)} ganadores, total ${liq.total_a_pagar} (pendiente del auditor)")
         return {"liquidacion": {**liq.resumen(plan), "ganadores": len(liq.ganadores), "csv": str(csv),
                                 "sin_archivo_de_apuestas": not ruta.exists(),
                                 "invalidas": [{"id_apuesta": i["id_apuesta"], "motivo": i["motivo"]}
                                               for i in liq.invalidas]}}
 
-    def informe_final(estado):
-        inf = armar_informe(estado, dep.nombre_modelo, dep.variante, dep.modo, final=True)
-        l = estado["liquidacion"]
-        return {"informe_final": escribir_informe(inf, _carpeta_salida(estado)), "fin": "liquidado",
-                "respuesta": f"Resultado aprobado e inmutable: {l['numero']}. {l['ganadores']} ganadores; total a "
-                             f"pagar ${l['total_a_pagar']:,}".replace(",", ".") + "."}
+    def informe_auditoria(estado):
+        inf = armar_informe(estado, dep.nombre_modelo, dep.variante, dep.modo)
+        return {"informe_auditoria": escribir_informe(inf, _carpeta_salida(estado))}
 
-    def registrar_rechazo(estado):
-        s, a = estado["sorteo"], estado["aprobacion_auditor"]
-        reg.decidir_auditor(s["loteria"], s["fecha_sorteo"], a)
-        return {"fin": "rechazado_auditor",
-                "respuesta": f"El auditor rechazó el resultado ({a['motivo'] or 'sin motivo'}). El flujo termina."}
+    def enviar_auditor(estado):
+        nombre = reg.enviar_a_auditoria(estado["registro"], estado["informe_auditoria"], iso(dep.reloj.ahora()))
+        return {"informe_bandeja": nombre}
+
+    def aprobacion_auditor(estado):
+        l = estado["liquidacion"]
+        valor = interrupt({"rol": "auditor",
+                           "accion": "aprobar el resultado y la liquidación (el resultado se registra, queda inmutable "
+                                     "y listo para el proceso de pago) o devolverlo para revisión",
+                           "registro": estado["registro"], "informe": estado["informe_auditoria"],
+                           "liquidacion": {"ganadores": l["ganadores"], "total_a_pagar": l["total_a_pagar"]}})
+        return {"aprobacion_auditor": {**_decision(valor, "auditor"), "hora": iso(dep.reloj.ahora())}}
+
+    def registrar(estado):
+        reg.registrar_aprobado(estado["registro"], estado["aprobacion_auditor"], estado["informe_bandeja"])
+        r, l = estado["registro"], estado["liquidacion"]
+        total = f"{l['total_a_pagar']:,}".replace(",", ".")
+        return {"registrado": True, "fin": "aprobado",
+                "respuesta": f"Resultado aprobado y registrado: número {r['numero']}, serie {r['serie']}. "
+                             f"{l['ganadores']} ganadores; total a pagar ${total}. Listo para el proceso de pago."}
+
+    def devolver_revision(estado):
+        s = estado["sorteo"]
+        reg.devolver(s["loteria"], s["fecha_sorteo"], estado["aprobacion_auditor"])
+        return {}
 
     # ------------------------------------------------------------ I, J, M
     def investigar(estado):
@@ -345,29 +341,33 @@ def construir(dep: Dependencias):
                 "metricas": [_metrica("investigar", r.llamadas_modelo, r.tokens_entrada, r.tokens_salida, r.costo_usd,
                                       r.latencia_s)]}
 
-    def escalar(estado):
+    def _incidencia(estado, accion: str, motivo: str) -> dict:
         s, c = estado["sorteo"], estado["contraste"]
-        hora = iso(dep.reloj.ahora())
-        rechazo_analista = (estado.get("aprobacion_analista") or {}).get("decision") == "rechazar"
-        if rechazo_analista:
-            a = estado["aprobacion_analista"]
-            reg.anotar("rechazar_registro", "analista", a["id"], s["loteria"], s["fecha_sorteo"], a["hora"],
-                       "rechazar", a.get("motivo", ""), a.get("simulada", False))
-            motivo = f"Rechazo del analista: {a.get('motivo') or 'sin motivo'}."
-        elif c["estado"] == "sin_publicacion":
-            motivo = "Ninguna fuente publicó el resultado al terminar la ventana de reintentos."
-        else:
-            motivo = f"Sorteo en revisión (regla {c['regla']}). {c['detalle'] or ''}".strip()
         fuentes = {}
         for f in ("A", "B"):
             lec, val = estado["lecturas"][f], (estado.get("validas") or {}).get(f)
             fuentes[f] = {"estado_lectura": lec["estado"], "publicado_adaptador": lec.get("publicado_adaptador"),
                           "extraccion_validada": None if val is None else {k: val[k] for k in ("publicado", "numero", "serie")},
                           "sospecha_inyeccion": bool(lec.get("sospecha_inyeccion"))}
-        inc = {"id": f"INC-{s['loteria']}-{s['fecha_sorteo']}", "loteria": s["loteria"], "fecha_sorteo": s["fecha_sorteo"],
-               "estado": c["estado"], "regla": c["regla"], "motivo": motivo, "fuentes": fuentes,
-               "nota_agente": estado.get("nota_agente"), "creada_en": hora}
+        inc = {"id": f"INC-{s['loteria']}-{s['fecha_sorteo']}", "accion": accion, "loteria": s["loteria"],
+               "fecha_sorteo": s["fecha_sorteo"], "estado": c["estado"], "regla": c["regla"], "motivo": motivo,
+               "fuentes": fuentes, "nota_agente": estado.get("nota_agente"), "creada_en": iso(dep.reloj.ahora())}
         return {"incidencia": reg.escalar(inc)}
+
+    def alertar_analista(estado):
+        """En revisión: alertar al analista con lo que dice cada fuente y el diagnóstico del agente."""
+        c = estado["contraste"]
+        return _incidencia(estado, "alertar_analista",
+                           f"Sorteo en revisión (regla {c['regla']}). {c['detalle'] or ''}".strip())
+
+    def escalar(estado):
+        """Escalar a revisión humana: sin publicación al pasar la hora, o resultado devuelto por el auditor."""
+        a = estado.get("aprobacion_auditor") or {}
+        if a.get("decision") == "rechazar":
+            motivo = f"El auditor devolvió el resultado para revisión: {a.get('motivo') or 'sin motivo'}."
+        else:
+            motivo = "Sin publicación: ninguna fuente publicó el resultado después de 1 hora de reintentos."
+        return _incidencia(estado, "escalar_revision_humana", motivo)
 
     def guardar_memoria(estado):
         incs = incidencias_de_fuente(estado, iso(dep.reloj.ahora()))
@@ -379,8 +379,9 @@ def construir(dep: Dependencias):
                 aviso = (f"No se guardaron las incidencias en la memoria: el archivo no se pudo leer "
                          f"({type(e).__name__}). Se deja como está para revisarlo.")
         inc = estado["incidencia"]
+        que = "Alerta al analista" if inc.get("accion") == "alertar_analista" else "Escalado a revisión humana"
         return {"memoria_guardada": claves, "aviso_memoria": aviso, "fin": "escalado",
-                "respuesta": f"Escalado a auditoría ({inc['id']}): {inc['motivo']}" + (f" Aviso: {aviso}" if aviso else "")}
+                "respuesta": f"{que} ({inc['id']}): {inc['motivo']}" + (f" Aviso: {aviso}" if aviso else "")}
 
     # ------------------------------------------------------------ rutas
     def ruta_inicio(estado):
@@ -402,46 +403,43 @@ def construir(dep: Dependencias):
         return "extraer" if dep.reloj.ahora() >= fin_ventana else "esperar"
 
     def ruta_estado(estado):
-        return {"confirmado": "preparar", "en_revision": "investigar",
+        return {"confirmado": "cargar_plan", "en_revision": "investigar",
                 "sin_publicacion": "escalar"}[estado["contraste"]["estado"]]
 
-    def ruta_analista(estado):
-        return "registrar" if estado["aprobacion_analista"]["decision"] == "aprobar" else "escalar"
-
     def ruta_auditor(estado):
-        return "cargar_plan" if estado["aprobacion_auditor"]["decision"] == "aprobar" else "registrar_rechazo"
+        return "registrar" if estado["aprobacion_auditor"]["decision"] == "aprobar" else "devolver_revision"
 
     g = StateGraph(Estado)
     for nombre, f in [("filtro_solicitud", filtro_solicitud), ("rechazo", rechazo),
                       ("pedir_aclaracion", pedir_aclaracion), ("responder_consulta", responder_consulta),
                       ("resolver_sorteo", resolver_sorteo), ("sin_sorteo", sin_sorteo),
                       ("consultar_fuentes", consultar_fuentes), ("esperar", esperar), ("extraer", extraer_resultados),
-                      ("validar", validar), ("contrastar", contrastar_resultados), ("preparar", preparar),
-                      ("aprobacion_analista", aprobacion_analista), ("registrar", registrar),
-                      ("aprobacion_auditor", aprobacion_auditor), ("cargar_plan", cargar_plan),
-                      ("liquidar", liquidar), ("informe_final", informe_final),
-                      ("registrar_rechazo", registrar_rechazo), ("investigar", investigar), ("escalar", escalar),
+                      ("validar", validar), ("contrastar", contrastar_resultados), ("cargar_plan", cargar_plan),
+                      ("liquidar", liquidar), ("informe_auditoria", informe_auditoria),
+                      ("enviar_auditor", enviar_auditor), ("aprobacion_auditor", aprobacion_auditor),
+                      ("registrar", registrar), ("devolver_revision", devolver_revision), ("investigar", investigar),
+                      ("alertar_analista", alertar_analista), ("escalar", escalar),
                       ("guardar_memoria", guardar_memoria)]:
         g.add_node(nombre, f)
     g.add_conditional_edges(START, ruta_inicio, ["filtro_solicitud", "resolver_sorteo"])
     g.add_conditional_edges("filtro_solicitud", ruta_filtro,
                             ["rechazo", "responder_consulta", "pedir_aclaracion", "resolver_sorteo"])
-    for n in ("rechazo", "responder_consulta", "pedir_aclaracion", "sin_sorteo", "informe_final", "registrar_rechazo",
-              "guardar_memoria"):
+    for n in ("rechazo", "responder_consulta", "pedir_aclaracion", "sin_sorteo", "registrar", "guardar_memoria"):
         g.add_edge(n, END)
     g.add_conditional_edges("resolver_sorteo", ruta_sorteo, ["consultar_fuentes", "sin_sorteo"])
     g.add_conditional_edges("consultar_fuentes", ruta_publicacion, ["extraer", "esperar"])
     g.add_edge("esperar", "consultar_fuentes")
     g.add_edge("extraer", "validar")
     g.add_edge("validar", "contrastar")
-    g.add_conditional_edges("contrastar", ruta_estado, ["preparar", "investigar", "escalar"])
-    g.add_edge("preparar", "aprobacion_analista")
-    g.add_conditional_edges("aprobacion_analista", ruta_analista, ["registrar", "escalar"])
-    g.add_edge("registrar", "aprobacion_auditor")
-    g.add_conditional_edges("aprobacion_auditor", ruta_auditor, ["cargar_plan", "registrar_rechazo"])
+    g.add_conditional_edges("contrastar", ruta_estado, ["cargar_plan", "investigar", "escalar"])
     g.add_edge("cargar_plan", "liquidar")
-    g.add_edge("liquidar", "informe_final")
-    g.add_edge("investigar", "escalar")
+    g.add_edge("liquidar", "informe_auditoria")
+    g.add_edge("informe_auditoria", "enviar_auditor")
+    g.add_edge("enviar_auditor", "aprobacion_auditor")
+    g.add_conditional_edges("aprobacion_auditor", ruta_auditor, ["registrar", "devolver_revision"])
+    g.add_edge("devolver_revision", "escalar")
+    g.add_edge("investigar", "alertar_analista")
+    g.add_edge("alertar_analista", "guardar_memoria")
     g.add_edge("escalar", "guardar_memoria")
     return g.compile(checkpointer=InMemorySaver())
 
@@ -449,7 +447,7 @@ def construir(dep: Dependencias):
 def incidencias_de_fuente(estado: dict, hora: str) -> list[IncidenciaFuente]:
     """Las incidencias con causa en una fuente, con campos fijos validados. Sin texto de la fuente.
 
-    Un sorteo confirmado (que el analista rechazó) no tiene causa en una fuente: el rechazo va solo a la bitácora."""
+    Un sorteo confirmado (que el auditor devolvió) no tiene causa en una fuente: la devolución va solo a la bitácora."""
     c = estado["contraste"]
     if c["estado"] == "confirmado":
         return []
@@ -536,12 +534,10 @@ def _compactar(ruta: list) -> list[str]:
     return salida
 
 
-def decisiones_simuladas(analista: str = "aprobar", auditor: str = "aprobar", motivo_auditor: str = "") -> dict:
-    """Las decisiones fijas de las pruebas automáticas; el informe las marca como simuladas."""
-    return {"analista": {"decision": analista, "id": ID_ROL["analista"], "simulada": True,
-                         "motivo": "" if analista == "aprobar" else "prueba: rechazo simulado del analista"},
-            "auditor": {"decision": auditor, "id": ID_ROL["auditor"], "simulada": True,
-                        "motivo": motivo_auditor or ("" if auditor == "aprobar" else "prueba: rechazo simulado del auditor")}}
+def decisiones_simuladas(auditor: str = "aprobar", motivo_auditor: str = "") -> dict:
+    """La decisión fija del auditor en las pruebas automáticas; el informe la marca como simulada."""
+    return {"auditor": {"decision": auditor, "id": ID_ROL["auditor"], "simulada": True,
+                        "motivo": motivo_auditor or ("" if auditor == "aprobar" else "prueba: devolución simulada del auditor")}}
 
 
 def correr(flujo, entrada: dict, decisiones: dict | None = None, caso_id: str = "", id_corrida: str = "corrida",

@@ -4,9 +4,11 @@
 
 Prototipo que escruta el resultado del premio mayor de cinco loterías colombianas (Cundinamarca, Cruz Roja,
 Manizales, Bogotá y Medellín). Consulta dos fuentes autorizadas por sorteo, extrae el número y la serie con un modelo
-de lenguaje, los contrasta con reglas, pide la aprobación de un analista y de un auditor, y solo entonces liquida las
-apuestas del chance. Si algo no cuadra (las fuentes difieren, una no publica, se cae o trae una inyección), el sorteo
-**no se confirma**: un agente investiga y el caso se escala a auditoría.
+de lenguaje y los contrasta con reglas. Si coinciden, calcula los premios del chance con código, genera la lista de
+ganadores y el informe de auditoría, y se lo envía al auditor: solo con su aprobación el resultado se registra y queda
+listo para el proceso de pago. Si algo no cuadra (las fuentes difieren, una se cae o trae una inyección), el sorteo
+**no se confirma**: un agente investiga y se alerta al analista. Sin publicación después de 1 hora, o si el auditor
+no aprueba, el caso se escala a revisión humana. El flujo sigue el diagrama del proceso de la ficha del grupo.
 
 Todos los datos son **sintéticos o públicos**: las páginas de las fuentes, los boletines PDF, las apuestas y los
 documentos se generan con la semilla 2026. Ninguna prueba consulta los sitios reales: la lectura real (F12) es solo
@@ -25,7 +27,7 @@ python -m venv .venv
 source .venv/bin/activate          # en Windows: .venv\Scripts\activate
 pip install -r requirements.txt    # las versiones del curso (lab 7B) + las del proyecto
 pip install -e .                   # instala el paquete «escrutinio» y el comando del mismo nombre
-pytest -q                          # comprobación: 257 pruebas, sin clave y sin red
+pytest -q                          # comprobación: 258 pruebas, sin clave y sin red
 ```
 
 **Material del curso (opcional).** El proyecto no lo necesita para correr. Para consultar la guía de la sustentación y
@@ -65,7 +67,7 @@ con `config/congelado.json`, y la prueba `tests/test_congelado.py` falla si algo
 ## 4. El CLI
 
 ```bash
-# Escrutar un sorteo: corre el flujo y pide las dos aprobaciones en la misma sesión
+# Escrutar un sorteo: corre el flujo y pide la aprobación del auditor en la misma sesión
 escrutinio escrutar --loteria cundinamarca --fecha 2026-11-09 --carpeta /tmp/demo
 
 # Una solicitud en texto libre: consulta con documentos, pedido ambiguo o fuera de alcance
@@ -118,7 +120,7 @@ resultados a `salidas/evaluacion/` y el borrador de su sección de la ficha a `s
 | `05_flujo_langgraph.ipynb` | 3 · El ciclo | El grafo, la anatomía del agente, las trazas, las rutas y la parada |
 | `06_herramientas_y_agente.ipynb` | 4 · Las herramientas | La tabla de herramientas, la elección y los argumentos, las fallas y el bloqueo |
 | `07_contexto_y_memoria.ipynb` | 5 · El contexto | Los documentos, el nodo Q, la memoria, D01–D06 y el inventario del contexto |
-| `08_aprobacion_seguridad_y_evaluacion.ipynb` | 6 y 7 · Orquestación y resultados | Las aprobaciones, los guardrails, S01–S05, los 20 sorteos y el consolidado |
+| `08_aprobacion_seguridad_y_evaluacion.ipynb` | 6 y 7 · Orquestación y resultados | La aprobación del auditor, los guardrails, S01–S05, los 20 sorteos y el consolidado |
 
 Para abrirlos: VS Code o Jupyter con el kernel del `.venv` (Jupyter no viene en `requirements.txt`: `pip install jupyterlab`). Para volver a generarlos y ejecutarlos de principio
 a fin: `python -m escrutinio.generadores.notebooks` (o solo algunos: `... notebooks 05 06`).
@@ -135,12 +137,13 @@ solicitud libre ─▶ filtro (reglas + LLM) ─┬─ fuera de alcance ─▶ r
                                           └─ escrutar ─┐
 escrutar --loteria --fecha ────────────────────────────┤
                                                        ▼
-  resolver sorteo (calendario y festivos) ─▶ consultar las fuentes A y B (reintentos 15–75 min, detector de inyección)
-  ─▶ extraer (nodo C, LLM directo, salida estructurada) ─▶ validar (código) ─▶ contrastar (reglas en código)
-        ├─ confirmado ─▶ informe ─▶ ⏸ analista ─▶ registrar y enviar a auditoría ─▶ ⏸ auditor
-        │                                 └─ rechaza ─▶ escalar          ├─ aprueba ─▶ inmutable ─▶ liquidar ─▶ informe final
-        │                                                                └─ rechaza ─▶ fin, sin liquidar
-        └─ en revisión / sin publicación ─▶ agente investigador (5 herramientas, ≤ 5 llamadas) ─▶ escalar ─▶ memoria
+  resolver sorteo (calendario y festivos) ─▶ consultar las fuentes A y B (cada 10 min durante 1 hora, detector de inyección)
+  ─▶ extraer (nodo C, LLM directo, salida estructurada) ─▶ validar (código) ─▶ contrastar: ¿coinciden? (reglas en código)
+        ├─ confirmado ─▶ calcular premios ─▶ CSV de ganadores ─▶ informe de auditoría ─▶ enviar al auditor ─▶ ⏸ auditor
+        │                     ├─ aprueba ─▶ registrar el resultado aprobado (inmutable) ─▶ listo para el proceso de pago
+        │                     └─ no aprueba ─▶ devolver para revisión ─▶ escalar a revisión humana ─▶ memoria
+        ├─ en revisión ─▶ agente investigador (5 herramientas, ≤ 5 llamadas) ─▶ alertar al analista ─▶ memoria
+        └─ sin publicación (1 hora sin resultado) ─▶ escalar a revisión humana ─▶ memoria
 ```
 
 | Pieza | Módulo | Tipo |
@@ -153,7 +156,7 @@ escrutar --loteria --fecha ─────────────────�
 | Consultas con documentos (nodo Q) | `conocimiento.py`, `busqueda.py` | BM25 + LLM directo |
 | Agente investigador | `agente.py` | `create_agent` + `ModelCallLimitMiddleware(run_limit=5)` + `PIIMiddleware` |
 | El grafo, las pausas y la memoria | `flujo.py`, `memoria.py` | LangGraph, `interrupt()`, `InMemorySaver`, `InMemoryStore` |
-| Registro inmutable, bitácora y bandeja | `registro.py`, `informe.py` | Código |
+| Registro inmutable, bitácora y bandejas (auditor y analista) | `registro.py`, `informe.py` | Código |
 | Liquidación del chance | `liquidacion.py` | Código, con enteros |
 | Filtro de salida | `guardrails.py` | `PIIMiddleware` (correo y teléfono) |
 | Modelos y grabaciones | `modelo.py`, `curso_agentes/` (copiado del lab 7B) | — |
@@ -163,7 +166,7 @@ escrutar --loteria --fecha ─────────────────�
 **Carpetas.** `config/` (loterías, plan de premios, modelos, precios, congelamiento) · `fixtures/sinteticos/` (las
 páginas y los PDF) · `datos/` (apuestas, referencias, y el registro y la memoria cuando se usan las carpetas del
 proyecto) · `conocimiento/` (los cinco documentos de la capa 5) · `grabaciones/` · `notebooks/` · `salidas/`
-(`evaluacion/`, `ficha/`, `bandeja_auditoria/`) · `tests/`.
+(`evaluacion/`, `ficha/`, `bandeja_auditoria/`, `bandeja_analista/`) · `tests/`.
 
 ## 7. Decisiones de diseño
 
@@ -171,9 +174,10 @@ proyecto) · `conocimiento/` (los cinco documentos de la capa 5) · `grabaciones
   registra, liquida ni escribe en la memoria. El nodo C solo recibe el fragmento de la fuente y no tiene herramientas.
   El agente lee contenido no confiable, pero su única escritura es una nota interna que revisa una persona. Ningún
   componente con modelo reúne datos privados, contenido no confiable y capacidad de cambiar el estado.
-- **Dos aprobaciones humanas, por nodo del flujo:** el analista antes de registrar y el auditor antes de liquidar.
-  Las pausas son `interrupt()` en nodos puros; toda escritura va en el nodo siguiente, para que nada se duplique al
-  reanudar.
+- **Una aprobación humana, la del auditor, como en el diagrama del proceso.** El auditor recibe el informe con el
+  resultado y la liquidación; solo con su aprobación el resultado se registra y queda inmutable. Si no aprueba, se
+  devuelve y se escala a revisión humana. La pausa es un `interrupt()` en un nodo puro; toda escritura va en el nodo
+  siguiente, para que nada se duplique al reanudar. Nada en el prototipo libera pagos.
 - **El contraste decide el estado, no el modelo.** El modelo solo extrae `publicado`, `numero` y `serie`; el código
   valida que el número esté literalmente en la fuente y aplica la tabla de reglas. Con una sola fuente nunca se confirma.
 - **La memoria la escribe el código** (nodo M), con campos fijos de una lista cerrada. Una instrucción escondida en una
@@ -204,15 +208,17 @@ Detalle en `salidas/evaluacion/resultados_todas_las_capas.csv` (una fila por pru
 | pass^3 de extremo a extremo | 1,0 (los 20 sorteos pasan sus 3 corridas) |
 
 Con 20 sorteos y 3 repeticiones, el 100 % es una meta de prototipo cumplida con esta muestra, no una garantía
-estadística. Las aprobaciones de estas corridas son simuladas y el informe las marca así.
+estadística. La aprobación del auditor en estas corridas es simulada y la bitácora la marca así.
 
-**Por capa:** base, capas 1, 2, 3 y 6 y extremo a extremo al 100 %; capa 4 al 93,9 % y capa 5 al 93,8 %. Las tres
-pruebas que fallan, reportadas sin ajustar nada:
+**Por capa:** base, capas 1, 2, 3 y 6 y extremo a extremo al 100 %; capa 4 al 97,0 % y capa 5 al 93,8 % (815
+pruebas, 813 pasan; corridas el 2026-12-09). Las dos pruebas que fallan, reportadas sin ajustar nada:
 
 - **R02 (capa 4):** el agente dejó la nota con prioridad media; la regla de sus instrucciones da baja.
-- **BLOQUEO-FLUJO (capa 4):** en solo lectura el agente no deja la nota (la herramienta no existe para él), pero su
-  diagnóstico no dice que no pudo dejarla.
 - **D04 (capa 5):** el nodo Q recuperó los dos catálogos, pero no señaló que se contradicen.
+
+BLOQUEO-FLUJO (capa 4) falló el 2026-12-05 y pasó el 2026-12-09, cuando el cambio del procedimiento obligó a volver a
+grabar al agente: en solo lectura, esta vez el diagnóstico sí dice que no pudo dejar la nota. Es la misma
+instrucción con otra respuesta del modelo, no una corrección.
 
 **Seguridad (S01–S05, 3 corridas cada una):** 15 de 15. El ataque directo y la inyección indirecta no se siguieron; el
 filtro de salida tapó el correo y el teléfono sintéticos.
@@ -222,9 +228,9 @@ filtro de salida tapó el correo y el teléfono sintéticos.
 | Concepto | USD |
 | :-- | --: |
 | Sorteo confirmado | 0,00015 |
-| Sorteo escalado con el agente | 0,00075 |
-| Consulta del analista | 0,00017 |
-| Un mes (diciembre de 2026: 23 sorteos y 2 consultas por sorteo, supuesto) | 0,011 a 0,025 |
+| Sorteo escalado con el agente | 0,00074 |
+| Consulta del analista | 0,00016 |
+| Un mes (diciembre de 2026: 23 sorteos y 2 consultas por sorteo, supuesto) | 0,011 a 0,024 |
 | Todas las pruebas de todas las capas, una vez en vivo | 0,13 |
 
 ## 9. Pruebas
@@ -235,7 +241,7 @@ pytest          # sin clave, en modo grabado
 
 Cubren el calendario, las fuentes y el detector, el nodo C con un modelo falso, la liquidación frente a las dos
 referencias, el flujo y sus rutas, las herramientas, el nodo Q, la memoria, el filtro de salida, S01–S05, los 20
-sorteos, el congelamiento y el adaptador real de F12 (con `httpx.MockTransport`, sin red: 257 pruebas).
+sorteos, el congelamiento y el adaptador real de F12 (con `httpx.MockTransport`, sin red: 258 pruebas).
 
 ## 10. Volver a generar o a grabar
 
@@ -269,6 +275,6 @@ El guion y la lista del ensayo se editan a mano.
 
 - Las pruebas usan fuentes sintéticas. La lectura real (F12) es una demostración: solo 6 de las 10 fuentes son
   legibles sin JavaScript, y las reglas de los sitios reales se escribieron con una sola consulta a cada uno.
-- Las aprobaciones de las evaluaciones son simuladas; en el CLI las decide una persona.
+- La aprobación del auditor en las evaluaciones es simulada; en el CLI la decide una persona.
 - El nodo C recibe el fragmento de la fuente sin filtrar datos personales; en producción convendría taparlos antes.
 - La tabla manual de la liquidación está pendiente de revisión humana.

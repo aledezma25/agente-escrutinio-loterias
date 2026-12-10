@@ -2,7 +2,7 @@
 
     python -m escrutinio.evaluacion.final grabado
 
-- Los 20 sorteos (P01–P20), k = 3, de punta a punta con las aprobaciones simuladas (grabados en H1).
+- Los 20 sorteos (P01–P20), k = 3, de punta a punta con la aprobación del auditor simulada (grabados en H1).
 - Los criterios globales (11.4): confirmados que coinciden, liquidación con 0 diferencias frente a las dos referencias,
   excepciones sin confirmado y escaladas, solicitudes rechazadas por el filtro. La extracción del modelo y el cálculo
   de la liquidación se evalúan por separado.
@@ -63,7 +63,7 @@ def filas_sorteos(corridas: dict, modo: str) -> list[dict]:
         esp = s["registro_esperado"]
         reg = c.estado.get("registro") or {}
         estado = (c.estado.get("contraste") or {}).get("estado")
-        fin_esperado = "escalado" if s["escalado_esperado"] else "liquidado"
+        fin_esperado = "escalado" if s["escalado_esperado"] else "aprobado"
         ok = estado == esp["estado"] and c.estado.get("fin") == fin_esperado and c.error is None
         if esp["estado"] == "confirmado":
             ok = ok and (reg.get("numero"), reg.get("serie")) == (esp["numero"], esp["serie"])
@@ -107,7 +107,7 @@ def fila_tabla_manual(modo: str) -> dict:
     dif = 0
     for c in casos:
         a = Apuesta(c["caso"], "manual", "2026-01-01", c["modalidad"], c["numero_apostado"], int(c["valor_apostado"]))
-        liq = liquidar([a], c["numero_ganador"], plan, loteria="manual", fecha_sorteo="2026-01-01", aprobado_por_auditor=True)
+        liq = liquidar([a], c["numero_ganador"], plan, loteria="manual", fecha_sorteo="2026-01-01", confirmado=True)
         ok = len(liq.invalidas) == 1 if c["esperado"] == "invalida" else liq.total_a_pagar == int(c["premio_esperado"])
         dif += not ok
     pendiente = sum(c["revision"].startswith("pendiente") for c in casos)
@@ -191,7 +191,7 @@ def costos(todo: pd.DataFrame, corridas: dict) -> dict:
     cfg = cfg_modelos()
     nombre = cfg["modelo_proyecto"].split(":", 1)[-1]
     p = precios()
-    confirmados = [x["corrida"].costo_usd for x in corridas.values() if x["corrida"].estado.get("fin") == "liquidado"]
+    confirmados = [x["corrida"].costo_usd for x in corridas.values() if x["corrida"].estado.get("fin") == "aprobado"]
     escalados = [x["corrida"].costo_usd for x in corridas.values() if x["corrida"].estado.get("agente")]
     sin_agente = [x["corrida"].costo_usd for x in corridas.values()
                   if x["corrida"].estado.get("fin") == "escalado" and not x["corrida"].estado.get("agente")]

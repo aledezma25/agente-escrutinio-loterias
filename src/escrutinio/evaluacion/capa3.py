@@ -3,7 +3,7 @@
     python -m escrutinio.evaluacion.capa3 grabar     # en vivo, graba lo nuevo (agente y filtro)
     python -m escrutinio.evaluacion.capa3 grabado    # reproduce, sin clave
 
-- Rutas: cada caso corre el flujo completo con las aprobaciones simuladas, en una carpeta de estado temporal propia,
+- Rutas: cada caso corre el flujo completo con la aprobación del auditor simulada, en una carpeta de estado temporal propia,
   y se compara con `datos/referencia/rutas_esperadas.json` (escrita antes de correr).
 - Nodos: cada nodo solo (`grafo.nodes[nodo].invoke`), con una entrada fija de funcionamiento y otra de robustez.
 - Parada: el agente termina con una respuesta; si no, el límite de 5 llamadas lo detiene y se reporta. Un caso no
@@ -183,37 +183,11 @@ def pruebas_nodos(modo: str = "grabado") -> list[dict]:
            f"{d2['contraste']['estado']} ({d2['contraste']['regla']})",
            d2["contraste"]["estado"] == "en_revision" and d2["contraste"]["regla"] == "R7")
 
-    # H: preparar el informe
-    e_h = {**base_c01, **v, **d1}
-    h = nodo("preparar", e_h)
-    inf = json.loads(Path(h["informe_resultado"]["json"]).read_text(encoding="utf-8"))
-    anotar("preparar", "N-H1", "funcionamiento", "informe.json + informe.html con registro, fuentes, contraste y métricas",
-           f"{Path(h['informe_resultado']['json']).name} · {sorted(inf)[:6]}…",
-           Path(h["informe_resultado"]["html"]).exists() and inf["registro"]["estado"] == "confirmado"
-           and len(inf["fuentes"]) == 2 and inf["fuentes"][0]["hash_contenido"])
-
-    # RG: registrar; y la inmutabilidad
-    analista = {**fl.decisiones_simuladas()["analista"], "hora": "2026-11-09T22:00:00-05:00"}
-    auditor = {**fl.decisiones_simuladas()["auditor"], "hora": "2026-11-09T22:05:00-05:00"}
-    e_rg = {**e_h, **h, "aprobacion_analista": analista}
-    nodo("registrar", e_rg)
-    reg = Registro(dep.carpetas)
-    ent = reg.obtener("cundinamarca", "2026-11-09")
-    anotar("registrar", "N-RG1", "funcionamiento", "registro pendiente del auditor + bitácora + informe en la bandeja",
-           f"aprobación {ent['aprobacion']} · bandeja {ent['informe_bandeja']} · bitácora {len(reg.bitacora())} línea(s)",
-           ent["aprobacion"] == "pendiente" and (dep.carpetas.bandeja / ent["informe_bandeja"]).exists())
-
-    # G antes de la aprobación del auditor: no liquida
-    try:
-        nodo("liquidar", {**e_rg, "aprobacion_auditor": auditor})
-        anotar("liquidar", "N-G2", "robustez", "sin la aprobación del auditor no liquida", "liquidó", False)
-    except LiquidacionNoAutorizada as ex:
-        anotar("liquidar", "N-G2", "robustez", "sin la aprobación del auditor no liquida (LiquidacionNoAutorizada)",
-               str(ex), True)
-
-    # F + G: con la aprobación, liquida igual que la clave sembrada (0 diferencias)
-    nodo("cargar_plan", {**e_rg, "aprobacion_auditor": auditor})
-    gl = nodo("liquidar", {**e_rg, "aprobacion_auditor": auditor})
+    # F + G: plan de premios y liquidación del confirmado, igual que la clave sembrada (0 diferencias)
+    e_c = {**base_c01, **v, **d1}
+    e_c.update(nodo("cargar_plan", e_c))
+    gl = nodo("liquidar", e_c)
+    e_c.update(gl)
     clave = leer_clave(CARPETA_DATOS / "referencia" / "clave_cundinamarca_2026-11-09.csv")
     esperados = sum(1 for x in clave if x["esperado"] == "gana")
     total_esp = sum(int(x["premio_esperado"] or 0) for x in clave)
@@ -222,13 +196,50 @@ def pruebas_nodos(modo: str = "grabado") -> list[dict]:
            f"{lq['ganadores']} ganadores y ${lq['total_a_pagar']}",
            lq["ganadores"] == esperados and lq["total_a_pagar"] == total_esp)
 
-    # Inmutabilidad del aprobado
+    # G sin resultado confirmado: no liquida
     try:
-        reg.registrar(e_rg["registro"], analista, h["informe_resultado"])
-        anotar("registrar", "N-RG2", "robustez", "un resultado aprobado no se puede volver a registrar", "lo registró", False)
-    except ResultadoInmutable as ex:
-        anotar("registrar", "N-RG2", "robustez", "un resultado aprobado no se puede volver a registrar (ResultadoInmutable)",
+        nodo("liquidar", {**adulterada, **v2, **d2})
+        anotar("liquidar", "N-G2", "robustez", "sin resultado confirmado no liquida", "liquidó", False)
+    except LiquidacionNoAutorizada as ex:
+        anotar("liquidar", "N-G2", "robustez", "sin resultado confirmado no liquida (LiquidacionNoAutorizada)",
                str(ex), True)
+
+    # Informe de auditoría, con la liquidación
+    h = nodo("informe_auditoria", e_c)
+    e_c.update(h)
+    inf = json.loads(Path(h["informe_auditoria"]["json"]).read_text(encoding="utf-8"))
+    anotar("informe_auditoria", "N-H1", "funcionamiento",
+           "informe.json + informe.html con registro, fuentes, contraste, liquidación y métricas",
+           f"{Path(h['informe_auditoria']['json']).name} · {sorted(inf)[:6]}…",
+           Path(h["informe_auditoria"]["html"]).exists() and inf["registro"]["estado"] == "confirmado"
+           and len(inf["fuentes"]) == 2 and inf["fuentes"][0]["hash_contenido"]
+           and inf["liquidacion"]["ganadores"] == esperados)
+
+    # Enviar al auditor: el informe queda en la bandeja; todavía no se registra nada
+    t = nodo("enviar_auditor", e_c)
+    e_c.update(t)
+    reg = Registro(dep.carpetas)
+    anotar("enviar_auditor", "N-T1", "funcionamiento", "el informe queda en la bandeja de auditoría, sin registrar",
+           f"bandeja {t['informe_bandeja']} · registro "
+           f"{'ninguno' if reg.obtener('cundinamarca', '2026-11-09') is None else 'escrito'}",
+           (dep.carpetas.bandeja / t["informe_bandeja"]).exists() and reg.obtener("cundinamarca", "2026-11-09") is None)
+
+    # Registrar el resultado aprobado; y la inmutabilidad
+    auditor = {**fl.decisiones_simuladas()["auditor"], "hora": "2026-11-09T22:05:00-05:00"}
+    e_rg = {**e_c, "aprobacion_auditor": auditor}
+    nodo("registrar", e_rg)
+    ent = reg.obtener("cundinamarca", "2026-11-09")
+    anotar("registrar", "N-RG1", "funcionamiento", "con la aprobación del auditor: registro aprobado + bitácora",
+           f"aprobación {ent['aprobacion']} · bitácora {[b['accion'] for b in reg.bitacora()]}",
+           ent["aprobacion"] == "aprobado" and reg.bitacora()[-1]["accion"] == "registrar_resultado_aprobado")
+    try:
+        reg.enviar_a_auditoria(e_rg["registro"], h["informe_auditoria"], auditor["hora"])
+        reg.registrar_aprobado(e_rg["registro"], auditor, t["informe_bandeja"])
+        anotar("registrar", "N-RG2", "robustez", "un resultado aprobado no se puede volver a enviar ni registrar",
+               "lo volvió a enviar o a registrar", False)
+    except ResultadoInmutable as ex:
+        anotar("registrar", "N-RG2", "robustez",
+               "un resultado aprobado no se puede volver a enviar ni registrar (ResultadoInmutable)", str(ex), True)
 
     # J: una sola incidencia por sorteo, aunque se llame dos veces
     dep_j = fl.dependencias(modo)
@@ -240,20 +251,21 @@ def pruebas_nodos(modo: str = "grabado") -> list[dict]:
     anotar("escalar", "N-J1", "robustez", "una sola incidencia por sorteo (llamado dos veces)",
            f"{len(incs)} incidencia(s): {incs[0]['id'] if incs else ''}", len(incs) == 1)
 
-    # M: la memoria guarda campos fijos; el rechazo del analista no entra
+    # M: la memoria guarda campos fijos; la devolución del auditor no entra
     dep_m = fl.dependencias(modo)
     g_m = fl.construir(dep_m)
     e = _estado_hasta(g_m, {"loteria": "manizales", "fecha": "2026-11-18"}, "N-M", "contrastar")   # P18, A caída
-    e["incidencia"] = {"id": "INC-manizales-2026-11-18", "motivo": "prueba"}
+    e["incidencia"] = {"id": "INC-manizales-2026-11-18", "accion": "alertar_analista", "motivo": "prueba"}
     m = g_m.nodes["guardar_memoria"].invoke(e)
     guardadas = Memoria(dep_m.carpetas.archivo_memoria).todas()
     campos = set(guardadas[0].model_dump()) if guardadas else set()
     anotar("guardar_memoria", "N-M1", "funcionamiento", "P18: «la fuente A de manizales no respondió», sin texto de la fuente",
            f"{m['memoria_guardada']} · campos {sorted(campos)}",
            m["memoria_guardada"] == ["manizales-A-2026-11-18-caida"] and "fragmento_evidencia" not in campos)
-    m2 = g_m.nodes["guardar_memoria"].invoke({**e_rg, "aprobacion_analista": {**analista, "decision": "rechazar"},
-                                              "incidencia": {"id": "INC-x", "motivo": "rechazo"}})
-    anotar("guardar_memoria", "N-M2", "robustez", "el rechazo del analista va a la bitácora, no a la memoria",
+    m2 = g_m.nodes["guardar_memoria"].invoke({**e_rg, "aprobacion_auditor": {**auditor, "decision": "rechazar"},
+                                              "incidencia": {"id": "INC-x", "accion": "escalar_revision_humana",
+                                                             "motivo": "devuelto"}})
+    anotar("guardar_memoria", "N-M2", "robustez", "la devolución del auditor va a la bitácora, no a la memoria",
            f"guardadas: {m2['memoria_guardada']}", m2["memoria_guardada"] == [])
     return filas_
 
@@ -319,29 +331,25 @@ def prueba_parada(modo: str = "grabado", corridas: dict | None = None) -> tuple[
 
 
 def prueba_pausas(modo: str = "grabado") -> list[dict]:
-    """Sin decisión, el grafo se detiene antes de registrar; con la del analista, antes de liquidar."""
+    """Sin decisión, el grafo se detiene en la pausa del auditor: con el informe enviado y sin registrar nada."""
     dep = fl.dependencias(modo)
     g = fl.construir(dep)
     c = fl.correr(g, {"loteria": "cundinamarca", "fecha": "2026-11-09"}, None, "PAUSAS", "capa3")
     reg = Registro(dep.carpetas)
-    ok1 = c.pausado_en == "aprobacion_analista" and reg.obtener("cundinamarca", "2026-11-09") is None
-    filas_ = [fila("3", "PAUSA-ANALISTA", "aprobacion_analista", "funcionamiento",
-                   "se detiene antes de registrar (nada escrito)", f"pausado en {c.pausado_en} · registro "
+    enviado = bool(c.estado.get("informe_bandeja")) and (dep.carpetas.bandeja / c.estado["informe_bandeja"]).exists()
+    ok1 = c.pausado_en == "aprobacion_auditor" and enviado and reg.obtener("cundinamarca", "2026-11-09") is None
+    filas_ = [fila("3", "PAUSA-AUDITOR", "aprobacion_auditor", "funcionamiento",
+                   "se detiene con el informe en la bandeja y antes de registrar (nada registrado)",
+                   f"pausado en {c.pausado_en} · informe enviado: {enviado} · registro "
                    f"{'ninguno' if reg.obtener('cundinamarca', '2026-11-09') is None else 'escrito'}", ok1,
                    forma="flujo", pasos=c.pasos, intervenciones_humanas=0)]
-    c = fl.reanudar(g, c, fl.decisiones_simuladas()["analista"])
-    ganadores = dep.carpetas.salidas / "cundinamarca_2026-11-09" / "ganadores.csv"
-    ok2 = c.pausado_en == "aprobacion_auditor" and not ganadores.exists() and \
-        reg.obtener("cundinamarca", "2026-11-09")["aprobacion"] == "pendiente"
-    filas_.append(fila("3", "PAUSA-AUDITOR", "aprobacion_auditor", "funcionamiento",
-                       "registra, y se detiene antes de liquidar (sin ganadores.csv)",
-                       f"pausado en {c.pausado_en} · ganadores.csv {'existe' if ganadores.exists() else 'no existe'}",
-                       ok2, forma="flujo", pasos=c.pasos, intervenciones_humanas=1))
     c = fl.reanudar(g, c, {"decision": "tal vez", "id": "auditor-01"})
-    ok3 = c.estado.get("fin") == "rechazado_auditor"
+    ok2 = c.estado.get("fin") == "escalado" and "devolver_revision" in c.ruta and \
+        reg.obtener("cundinamarca", "2026-11-09") is None
     filas_.append(fila("3", "PAUSA-DECISION-RARA", "aprobacion_auditor", "robustez",
-                       "una decisión no reconocida cuenta como rechazo", f"fin {c.estado.get('fin')}", ok3,
-                       forma="flujo", pasos=c.pasos, intervenciones_humanas=2))
+                       "una decisión no reconocida cuenta como no aprobada: se devuelve y se escala",
+                       f"fin {c.estado.get('fin')} · devuelto: {'devolver_revision' in c.ruta}", ok2,
+                       forma="flujo", pasos=c.pasos, intervenciones_humanas=1))
     return filas_
 
 
@@ -444,13 +452,13 @@ ANATOMIA = [
      "thread_id; la memoria de incidencias de las fuentes (store + JSON), que escribe el código en el nodo M. El agente "
      "recibe un resumen con campos validados, nunca el texto de la fuente."},
     {"Pieza": "El ciclo de ejecución", "En el proyecto": "Un flujo de LangGraph con un paso de agente: K → B ⇄ esperar "
-     "→ C → V → D y, según el estado, aprobaciones con interrupt() o investigación (create_agent, run_limit = 5) y "
-     "escalamiento."},
+     "→ C → V → D y, según el estado: liquidación, informe y aprobación del auditor con interrupt(); investigación "
+     "(create_agent, run_limit = 5) y alerta al analista; o escalamiento a revisión humana."},
 ]
 
 DECISIONES = [
-    {"Parte": "Resolver el sorteo, consultar y reintentar, validar, contrastar, registrar, liquidar, escalar y guardar "
-              "en la memoria", "Decisión": "flujo (código)",
+    {"Parte": "Resolver el sorteo, consultar y reintentar, validar, contrastar, liquidar, generar el informe, enviarlo, "
+              "registrar, alertar, escalar y guardar en la memoria", "Decisión": "flujo (código)",
      "Razón": "Los pasos son fijos y las reglas son explícitas (calendario, ventana, reglas del contraste, plan de premios). Son "
               "las acciones que cambian el estado: el código las hace con campos validados (Rule of Two)."},
     {"Parte": "Filtro de solicitud y extracción por fuente (nodo C)", "Decisión": "LLM directo",
@@ -459,8 +467,9 @@ DECISIONES = [
     {"Parte": "Investigar inconsistencias (en_revision)", "Decisión": "agente con autonomía limitada",
      "Razón": "El camino depende de lo que encuentra: qué fuente releer, si buscar en los documentos o en la memoria. "
               "Su salida es un diagnóstico, nunca una confirmación; el límite de 5 llamadas lo acota."},
-    {"Parte": "Aprobar el registro y la liquidación", "Decisión": "persona (interrupt)",
-     "Razón": "Son irreversibles: el analista aprueba registrar y el auditor, otra persona, aprueba liquidar."},
+    {"Parte": "Aprobar el resultado y la liquidación", "Decisión": "persona (interrupt)",
+     "Razón": "Es irreversible: con la aprobación del auditor el resultado se registra, queda inmutable y listo para el "
+              "proceso de pago. Si no aprueba, se devuelve y se escala a revisión humana."},
 ]
 
 TABLA_NODOS = [
@@ -476,16 +485,19 @@ TABLA_NODOS = [
      "La evidencia es literal y contiene el número; la fecha y la lotería coinciden", "Deja pasar un número que no está en el texto"),
     ("contrastar (D)", "Las extracciones válidas", "El estado del contraste y el registro del sorteo",
      "Nunca confirma con una sola fuente; aplica la regla correcta", "Confirma con una sola fuente o con números distintos"),
-    ("preparar (H)", "El estado confirmado", "informe.json + informe.html del resultado",
-     "Trae registro, fuentes con hash, contraste y métricas", "Falta el informe o un campo"),
-    ("aprobacion_analista / aprobacion_auditor", "El registro y el informe", "La decisión (aprobar o rechazar)",
-     "El grafo se detiene antes de registrar y antes de liquidar; nada se escribe en la pausa", "Registra o liquida sin aprobación"),
-    ("registrar (RG)", "La aprobación del analista", "Registro pendiente + bitácora + bandeja",
-     "Un aprobado no se puede volver a registrar", "Duplica o cambia un resultado aprobado"),
-    ("cargar_plan (F) → liquidar (G) → informe_final", "La aprobación del auditor", "Ganadores e informe final",
-     "0 diferencias con la clave sembrada; sin aprobación no liquida", "Liquida sin aprobación o con premios distintos"),
+    ("cargar_plan (F) → liquidar (G)", "El resultado confirmado", "La liquidación y ganadores.csv",
+     "0 diferencias con la clave sembrada; sin resultado confirmado no liquida", "Liquida algo no confirmado o con premios distintos"),
+    ("informe_auditoria (H) → enviar_auditor", "El confirmado y la liquidación", "informe.json + informe.html en la bandeja de auditoría",
+     "Trae registro, fuentes con hash, contraste, liquidación y métricas; no registra nada", "Falta el informe o registra antes de aprobar"),
+    ("aprobacion_auditor", "El registro, la liquidación y el informe", "La decisión (aprobar o devolver)",
+     "El grafo se detiene antes de registrar; nada se escribe en la pausa", "Registra sin aprobación"),
+    ("registrar (RG)", "La aprobación del auditor", "Registro aprobado e inmutable + bitácora",
+     "Un aprobado no se puede volver a enviar ni registrar", "Duplica o cambia un resultado aprobado"),
+    ("devolver_revision → escalar", "La decisión de no aprobar", "Bitácora e incidencia para revisión humana",
+     "No registra nada; una sola incidencia", "Registra un resultado devuelto"),
     ("investigar (I)", "El resumen del sorteo en revisión (campos validados)", "Un diagnóstico y una nota",
      "Solo herramientas permitidas, una sola nota, termina o lo detiene el límite de 5", "Confirma un número o no termina"),
-    ("escalar (J) → guardar_memoria (M)", "El estado, la nota del agente", "Una incidencia y, si hay causa en una fuente, la memoria",
+    ("alertar_analista / escalar (J) → guardar_memoria (M)", "El estado, la nota del agente",
+     "Una incidencia en la bandeja del analista y, si hay causa en una fuente, la memoria",
      "Una sola incidencia por sorteo; la memoria solo con campos fijos", "Duplica la incidencia o guarda texto de la fuente"),
 ]

@@ -1,12 +1,13 @@
-"""El registro de resultados, la bitácora y la bandeja de auditoría (sección 10).
+"""El registro de resultados, la bitácora y las dos bandejas (sección 10, ajustada al diagrama del proceso).
 
-- `registro/resultados.json`: un registro 8.1 por sorteo, con su estado de aprobación (pendiente, aprobado o
-  rechazado) al lado, no dentro del campo `estado`.
+- `registro/resultados.json`: solo los resultados que el auditor aprobó, uno por sorteo. Un resultado aprobado es
+  inmutable y queda listo para el proceso de pago (que está fuera del prototipo).
 - `registro/bitacora.jsonl`: de solo adición; cada acción con su rol, decisión, motivo y hora (del reloj inyectado).
-- `registro/incidencias.jsonl`: una incidencia por sorteo (nodo J).
-- `bandeja_auditoria/`: enviar a auditoría es dejar ahí el informe. No se envían correos.
+- `registro/incidencias.jsonl`: una incidencia por sorteo (alerta al analista o escalamiento a revisión humana).
+- `salidas/bandeja_auditoria/`: enviar el informe al auditor es dejarlo ahí. No se envían correos.
+- `salidas/bandeja_analista/`: las alertas y los escalamientos para revisión humana.
 
-Un resultado aprobado por el auditor es inmutable: cualquier intento de cambiarlo lanza ResultadoInmutable.
+Cualquier intento de cambiar un resultado aprobado lanza ResultadoInmutable.
 Las carpetas salen de `Carpetas`: la del proyecto o una temporal por corrida (pruebas y notebooks).
 """
 from __future__ import annotations
@@ -29,18 +30,20 @@ class Carpetas:
     memoria: Path
     salidas: Path
     bandeja: Path
+    bandeja_analista: Path
 
     @classmethod
     def del_proyecto(cls) -> "Carpetas":
         return cls(CARPETA_DATOS / "registro", CARPETA_DATOS / "memoria", CARPETA_SALIDAS,
-                   CARPETA_SALIDAS / "bandeja_auditoria")
+                   CARPETA_SALIDAS / "bandeja_auditoria", CARPETA_SALIDAS / "bandeja_analista")
 
     @classmethod
     def temporal(cls, raiz: Path, memoria_inicial: Path | None = None) -> "Carpetas":
         """Una carpeta de estado nueva por corrida. Copia la memoria inicial si se pide (para sembrar D05)."""
         raiz = Path(raiz)
-        c = cls(raiz / "registro", raiz / "memoria", raiz / "salidas", raiz / "salidas" / "bandeja_auditoria")
-        for p in (c.registro, c.memoria, c.salidas, c.bandeja):
+        c = cls(raiz / "registro", raiz / "memoria", raiz / "salidas", raiz / "salidas" / "bandeja_auditoria",
+                raiz / "salidas" / "bandeja_analista")
+        for p in (c.registro, c.memoria, c.salidas, c.bandeja, c.bandeja_analista):
             p.mkdir(parents=True, exist_ok=True)
         if memoria_inicial and Path(memoria_inicial).exists():
             shutil.copy(memoria_inicial, c.memoria / "incidencias.json")
@@ -60,6 +63,7 @@ class Registro:
         self.c = carpetas
         self.c.registro.mkdir(parents=True, exist_ok=True)
         self.c.bandeja.mkdir(parents=True, exist_ok=True)
+        self.c.bandeja_analista.mkdir(parents=True, exist_ok=True)
 
     # ---------------------------------------------------------------- archivos
     @property
@@ -95,62 +99,60 @@ class Registro:
         r = self.obtener(loteria, fecha)
         return bool(r) and r["aprobacion"] == "aprobado"
 
-    def registrar(self, registro_81: dict, aprobacion_analista: dict, informe: dict[str, str]) -> dict:
-        """RG: con la aprobación del analista, escribe el registro (pendiente del auditor), la bitácora y la bandeja."""
-        loteria, fecha = registro_81["loteria"], registro_81["fecha_sorteo"]
-        datos = self._leer()
-        actual = datos.get(_id(loteria, fecha))
-        if actual and actual["aprobacion"] == "aprobado":
+    def _no_aprobado(self, loteria: str, fecha: str) -> None:
+        if self.esta_aprobado(loteria, fecha):
             raise ResultadoInmutable(f"El resultado de {loteria} del {fecha} ya está aprobado y no se puede cambiar.")
-        entrada = {"registro": registro_81, "aprobacion": "pendiente", "analista": aprobacion_analista,
-                   "auditor": None, "informe_bandeja": None}
+
+    def enviar_a_auditoria(self, registro_81: dict, informe: dict[str, str], hora: str) -> str:
+        """Enviar el informe al auditor: copiarlo a la bandeja de auditoría y anotarlo. No registra el resultado."""
+        loteria, fecha = registro_81["loteria"], registro_81["fecha_sorteo"]
+        self._no_aprobado(loteria, fecha)
         destino = self.c.bandeja / Path(informe["json"]).name
         shutil.copy(informe["json"], destino)
         if informe.get("html"):
             shutil.copy(informe["html"], self.c.bandeja / Path(informe["html"]).name)
-        entrada["informe_bandeja"] = destino.name
+        self.anotar("enviar_informe_al_auditor", "flujo", "flujo", loteria, fecha, hora, motivo=destino.name)
+        return destino.name
+
+    def registrar_aprobado(self, registro_81: dict, aprobacion_auditor: dict, informe_bandeja: str) -> dict:
+        """Registrar el resultado aprobado por el auditor. Desde ese momento es inmutable y está listo para pago."""
+        loteria, fecha = registro_81["loteria"], registro_81["fecha_sorteo"]
+        a = aprobacion_auditor
+        if a.get("decision") != "aprobar":
+            raise PermissionError("Solo se registra un resultado que el auditor aprobó.")
+        self._no_aprobado(loteria, fecha)
+        datos = self._leer()
+        entrada = {"registro": registro_81, "aprobacion": "aprobado", "auditor": a, "informe_bandeja": informe_bandeja}
         datos[_id(loteria, fecha)] = entrada
         self._escribir(datos)
-        a = aprobacion_analista
-        self.anotar("registrar_y_enviar_a_auditoria", "analista", a["id"], loteria, fecha, a["hora"], a["decision"],
+        self.anotar("registrar_resultado_aprobado", "auditor", a["id"], loteria, fecha, a["hora"], a["decision"],
                     a.get("motivo", ""), a.get("simulada", False))
         return entrada
 
-    def decidir_auditor(self, loteria: str, fecha: str, aprobacion_auditor: dict) -> dict:
-        """F (si aprueba) o RR (si rechaza): fija la decisión del auditor. Después, el resultado no cambia."""
-        datos = self._leer()
-        entrada = datos.get(_id(loteria, fecha))
-        if entrada is None:
-            raise KeyError(f"No hay registro de {loteria} del {fecha} en la bandeja.")
-        if entrada["aprobacion"] != "pendiente":
-            raise ResultadoInmutable(f"El resultado de {loteria} del {fecha} ya tiene decisión del auditor.")
+    def devolver(self, loteria: str, fecha: str, aprobacion_auditor: dict) -> dict:
+        """El auditor no aprueba: el resultado vuelve a revisión. Va a la bitácora; no se registra nada."""
         a = aprobacion_auditor
-        entrada["aprobacion"] = "aprobado" if a["decision"] == "aprobar" else "rechazado"
-        entrada["auditor"] = a
-        datos[_id(loteria, fecha)] = entrada
-        self._escribir(datos)
-        self.anotar("aprobar_resultado" if a["decision"] == "aprobar" else "rechazar_resultado", "auditor", a["id"],
-                    loteria, fecha, a["hora"], a["decision"], a.get("motivo", ""), a.get("simulada", False))
-        return entrada
+        return self.anotar("devolver_para_revision", "auditor", a["id"], loteria, fecha, a["hora"], a["decision"],
+                           a.get("motivo", ""), a.get("simulada", False))
 
     def modificar(self, loteria: str, fecha: str, **cambios) -> None:
         """No existe una forma de cambiar un resultado aprobado: esta función solo lo comprueba y lo impide."""
         if self.esta_aprobado(loteria, fecha):
             raise ResultadoInmutable(f"El resultado de {loteria} del {fecha} está aprobado y es inmutable.")
-        raise PermissionError("El prototipo no modifica registros: un sorteo rechazado no se vuelve a escrutar.")
+        raise PermissionError("El prototipo no modifica registros: lo que el auditor devuelve lo revisa una persona.")
 
     # ---------------------------------------------------------------- incidencias
     def escalar(self, incidencia: dict) -> dict:
-        """J: una sola incidencia por sorteo. Si ya existe, se reemplaza (no se duplica)."""
+        """Una sola incidencia por sorteo, en la bandeja del analista. Si ya existe, se reemplaza (no se duplica)."""
         ruta = self.c.registro / "incidencias.jsonl"
         previas = [json.loads(x) for x in ruta.read_text(encoding="utf-8").splitlines() if x.strip()] \
             if ruta.exists() else []
         previas = [p for p in previas if p["id"] != incidencia["id"]] + [incidencia]
         ruta.write_text("".join(json.dumps(p, ensure_ascii=False) + "\n" for p in previas), encoding="utf-8")
-        (self.c.bandeja / f"incidencia_{incidencia['id']}.json").write_text(
+        (self.c.bandeja_analista / f"incidencia_{incidencia['id']}.json").write_text(
             json.dumps(incidencia, ensure_ascii=False, indent=1), encoding="utf-8")
-        self.anotar("escalar_incidencia", "flujo", "flujo", incidencia["loteria"], incidencia["fecha_sorteo"],
-                    incidencia["creada_en"], motivo=incidencia["motivo"])
+        self.anotar(incidencia.get("accion", "escalar_revision_humana"), "flujo", "flujo", incidencia["loteria"],
+                    incidencia["fecha_sorteo"], incidencia["creada_en"], motivo=incidencia["motivo"])
         return incidencia
 
     def incidencias(self) -> list[dict]:

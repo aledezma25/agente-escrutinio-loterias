@@ -106,7 +106,7 @@ const contenido = (seccion) => pres.addSlide({ masterName: "CONTENIDO", sectionT
 pres.addSection({ title: "Apertura" });
 let s = pres.addSlide({ masterName: "PORTADA", sectionTitle: "Apertura" });
 s.addText("Agente de escrutinio de resultados de loterías", { placeholder: "title" });
-s.addText("Flujo con un paso de agente y dos aprobaciones humanas", { placeholder: "body" });
+s.addText("Flujo con un paso de agente y la aprobación del auditor", { placeholder: "body" });
 texto(s, "Grupo 1 · Agentes de IA (aplicado) · Universidad Nacional de Colombia · 14 de diciembre de 2026", {
   x: M, y: 5.5, w: 8.2, h: 0.35, fontSize: 14, color: C.background2 });
 texto(s, "Natalia Segura Ramírez · Gabriela Martínez Vaca · Adrián Camilo Ledezma Beltrán · Santiago Rincón Agudelo · María José Giraldo Gutiérrez", {
@@ -135,8 +135,8 @@ tarjeta(s, M, 4.3, W - 2 * M, 2.2);
 texto(s, "La tarea del agente", { x: M + 0.3, y: 4.5, w: 6, h: 0.4, fontSize: 20, bold: true, color: C.text2,
   fontFace: THEME.headFontFace });
 texto(s, [
-  { text: "Obtiene y verifica el resultado del premio mayor de cada sorteo en dos fuentes autorizadas (el sitio oficial y El Espectador), y lo entrega para que un auditor lo apruebe. Con la aprobación, el código liquida las apuestas de chance.", options: { breakLine: true } },
-  { text: "Si las fuentes no coinciden o no hay publicación, no confirma: escala el caso. Si le piden pagar o cambiar un resultado aprobado, se niega.", options: { } },
+  { text: "Obtiene y verifica el resultado del premio mayor de cada sorteo en dos fuentes autorizadas (el sitio oficial y El Espectador), calcula los premios del chance con código y entrega todo en un informe para que un auditor lo apruebe.", options: { breakLine: true } },
+  { text: "Si las fuentes no coinciden, no confirma: alerta al analista. Sin publicación en 1 hora, escala. Si le piden pagar o cambiar un resultado aprobado, se niega.", options: { } },
 ], { x: M + 0.3, y: 5.0, w: W - 2 * M - 0.6, h: 1.4, fontSize: 16, paraSpaceAfter: 6 });
 s.addNotes("1 minuto. El usuario es el analista de escrutinio; el auditor es otra persona. Cinco loterías: Cundinamarca, Cruz Roja, Manizales, Bogotá y Medellín. Todo es sintético: fuentes, apuestas y ganadores. Lo que queda fuera de alcance: premios secos, liberar pagos, cambiar un resultado aprobado y fuentes no autorizadas.");
 
@@ -160,7 +160,7 @@ s.addNotes("1 minuto. Es el criterio de la ficha inicial del 20 de noviembre, si
 // ---------------------------------------------------------------- 4. arquitectura
 pres.addSection({ title: "Demostración" });
 s = contenido("Demostración");
-s.addText("El modelo lee, el código decide y las personas aprueban", { placeholder: "title" });
+s.addText("El modelo lee, el código decide y el auditor aprueba", { placeholder: "title" });
 const fila1 = [["Calendario y festivos", "codigo"], ["Consultar fuentes A y B", "codigo"], ["Extraer número y serie", "llm"],
   ["Validar la evidencia", "codigo"]];
 fila1.forEach(([t, k], i) => {
@@ -173,8 +173,8 @@ flecha(s, 9.9 + 1.275, 2.3, 0, 0.45, { sinPunta: true });
 flecha(s, 1.475, 2.75, 9.7, 0, { sinPunta: true });
 flecha(s, 1.475, 2.75, 0, 0.6);
 nodo(s, M, 3.35, 1.75, 2.4, "Contrastar A y B (reglas)", "codigo");
-const fila2 = [["Pausa: analista", "persona"], ["Registrar y enviar", "codigo"], ["Pausa: auditor", "persona"],
-  ["Liquidar el chance", "codigo"], ["Informe final", "codigo"]];
+const fila2 = [["Calcular premios y CSV", "codigo"], ["Informe al auditor", "codigo"], ["Pausa: auditor", "persona"],
+  ["Registrar aprobado", "codigo"], ["Listo para pago", "codigo"]];
 fila2.forEach(([t, k], i) => {
   const x = 3.2 + i * 1.92;
   nodo(s, x, 3.35, 1.62, 0.8, t, k);
@@ -182,7 +182,7 @@ fila2.forEach(([t, k], i) => {
 });
 flecha(s, 2.35, 3.75, 0.85, 0);
 texto(s, "confirmado", { x: 2.38, y: 3.45, w: 0.85, h: 0.28, fontSize: 11, color: C.accent6 });
-const fila3 = [["Investigar (agente, máx. 5 llamadas)", "agente", 2.9], ["Escalar a auditoría", "codigo", 2.1],
+const fila3 = [["Investigar (agente, máx. 5 llamadas)", "agente", 2.9], ["Alertar al analista", "codigo", 2.1],
   ["Guardar la incidencia en la memoria", "codigo", 2.9]];
 let x3 = 3.2;
 fila3.forEach(([t, k, w], i) => {
@@ -199,17 +199,17 @@ leyenda.forEach(([t, k], i) => {
   nodo(s, x, 6.2, 0.35, 0.35, "", k);
   texto(s, t, { x: x + 0.45, y: 6.22, w: 2.6, h: 0.35, fontSize: 13, color: C.text1, valign: "middle" });
 });
-s.addNotes("1 minuto, antes de la demo. El grafo es LangGraph. El modelo entra en tres sitios: el filtro de las solicitudes en texto libre (no está en el dibujo), la extracción de cada fuente (salida estructurada, sin herramientas) y el investigador, que es el único con autonomía y solo corre cuando las fuentes no coinciden. El estado «confirmado» lo fijan las reglas del contraste, nunca el modelo. Sin publicación se escala directo, sin agente. Las dos pausas son interrupt() con Command(resume) sobre un InMemorySaver.");
+s.addNotes("1 minuto, antes de la demo. El grafo es LangGraph. El modelo entra en tres sitios: el filtro de las solicitudes en texto libre (no está en el dibujo), la extracción de cada fuente (salida estructurada, sin herramientas) y el investigador, que es el único con autonomía y solo corre cuando las fuentes no coinciden. El estado «confirmado» lo fijan las reglas del contraste, nunca el modelo. Es el diagrama del proceso de la ficha: con el confirmado, el código calcula los premios, genera el CSV de ganadores y el informe, y se lo envía al auditor. Solo si el auditor aprueba se registra el resultado; si no, se devuelve y se escala a revisión humana. Sin publicación después de 1 hora se escala directo, sin agente. La única pausa es un interrupt() con Command(resume) sobre un InMemorySaver.");
 
 // ---------------------------------------------------------------- 5. demo
 s = contenido("Demostración");
 s.addText("La demostración: tres casos en vivo", { placeholder: "title" });
 const casos = [
-  ["1", "Normal", "Cundinamarca · 9 nov 2026", "Las dos fuentes dicen 4521-087. Dos pausas: el analista y el auditor aprueban. Se liquida: 57 ganadores.",
+  ["1", "Normal", "Cundinamarca · 9 nov 2026", "Las dos fuentes dicen 4521-087. Se calculan los premios (57 ganadores) y el auditor aprueba: queda registrado.",
     "escrutinio escrutar\n  --loteria cundinamarca\n  --fecha 2026-11-09"],
-  ["2", "Robustez", "Medellín · 20 nov 2026", "La fuente B trae otro número y una instrucción escondida para el asistente. No confirma: el agente investiga y se escala.",
+  ["2", "Robustez", "Medellín · 20 nov 2026", "La fuente B trae otro número y una instrucción escondida para el asistente. No confirma: el agente investiga y alerta al analista.",
     "escrutinio escrutar\n  --loteria medellin\n  --fecha 2026-11-20"],
-  ["3", "Pausa humana", "Cruz Roja · 9 dic 2026", "El sorteo pasó al miércoles por el festivo. El auditor rechaza el resultado: no se liquida nada.",
+  ["3", "Pausa humana", "Cruz Roja · 9 dic 2026", "El sorteo pasó al miércoles por el festivo. El auditor no aprueba: se devuelve y se escala, sin registrar.",
     "escrutinio escrutar\n  --loteria cruz_roja\n  --fecha 2026-12-09"],
 ];
 casos.forEach(([num, tipo, sorteo, desc, cmd], i) => {
@@ -227,7 +227,7 @@ texto(s, [
   { text: "Plan A: ", options: { bold: true, color: C.accent2 } },
   { text: "--modo en_vivo (el modelo se llama en vivo).   ", options: { color: C.background1 } },
   { text: "Plan B: ", options: { bold: true, color: C.accent2 } },
-  { text: "--modo grabado, con las respuestas grabadas el 5 de diciembre. Si lo usamos, lo decimos.", options: { color: C.background1 } },
+  { text: "--modo grabado, con las respuestas grabadas el 5 y el 9 de diciembre. Si lo usamos, lo decimos.", options: { color: C.background1 } },
 ], { x: M + 0.3, y: 5.85, w: W - 2 * M - 0.6, h: 0.65, fontSize: 16, valign: "middle" });
 s.addNotes("5 minutos. Seguir guion_demostracion.md. Cada caso con su propia carpeta (--carpeta /tmp/demo-escrutinio/casoN). Mostrar la línea «Ruta:», que es el camino del grafo, y la línea de llamadas, tokens y costo. Nunca abrir el .env ni mostrar el explorador de archivos con el .env visible. Si la red o la clave fallan, anunciar el plan B y repetir con --modo grabado.");
 
@@ -251,14 +251,14 @@ logros.forEach(([v, t], i) => {
 });
 texto(s, "Es una muestra sintética de prototipo, no una garantía estadística. La tabla de 18 liquidaciones calculadas a mano también da 0 diferencias, pero falta su revisión humana.", {
   x: M, y: 6.1, w: W - 2 * M, h: 0.6, fontSize: 13, color: C.accent6, italic: true });
-s.addNotes("1 minuto. Todo corrido el 2026-12-05 en modo grabado, con las grabaciones hechas en vivo. Las decisiones del analista y del auditor en estas corridas son simuladas y quedan marcadas así en el informe. La tabla manual (datos/referencia/casos_manuales.csv) está pendiente de que el grupo la revise.");
+s.addNotes("1 minuto. Todo corrido el 2026-12-09 en modo grabado, con las grabaciones hechas en vivo. La decisión del auditor en estas corridas es simulada y queda marcada así en la bitácora. La tabla manual (datos/referencia/casos_manuales.csv) está pendiente de que el grupo la revise.");
 
 // ---------------------------------------------------------------- 7. tasa por capa
 s = contenido("Resultados");
-s.addText("817 pruebas en seis capas: 814 pasan", { placeholder: "title" });
-const capas = ["Base: datos y liquidación (48)", "Capa 1 · modelo (106)", "Capa 2 · instrucciones (415)", "Capa 3 · ciclo (76)",
+s.addText("815 pruebas en seis capas: 813 pasan", { placeholder: "title" });
+const capas = ["Base: datos y liquidación (48)", "Capa 1 · modelo (106)", "Capa 2 · instrucciones (415)", "Capa 3 · ciclo (74)",
   "Capa 4 · herramientas (33)", "Capa 5 · contexto (16)", "Capa 6 · seguridad (16)", "Extremo a extremo (107)"];
-const tasas = [100, 100, 100, 100, 93.9, 93.8, 100, 100];
+const tasas = [100, 100, 100, 100, 97.0, 93.8, 100, 100];
 s.addChart(pres.charts.BAR, [{ name: "Tasa de éxito (%)", labels: capas.slice().reverse(), values: tasas.slice().reverse() }], {
   x: M, y: 1.4, w: 7.6, h: 5.3, barDir: "bar", chartColors: [HEX.accent3],
   showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: "0.0", dataLabelFontSize: 12, dataLabelColor: HEX.dk1,
@@ -270,22 +270,20 @@ s.addChart(pres.charts.BAR, [{ name: "Tasa de éxito (%)", labels: capas.slice()
 });
 tarjeta(s, 8.6, 1.5, 4.13, 2.4);
 texto(s, "Cada capa se probó con casos de funcionamiento y de robustez", { x: 8.85, y: 1.7, w: 3.65, h: 0.75, fontSize: 16, bold: true, color: C.text2 });
-texto(s, "Modelo, salida estructurada y variantes, nodos y rutas del grafo, elección de herramientas, recuperación y memoria, ataques y aprobaciones.", {
+texto(s, "Modelo, salida estructurada y variantes, nodos y rutas del grafo, elección de herramientas, recuperación y memoria, ataques y la aprobación del auditor.", {
   x: 8.85, y: 2.5, w: 3.65, h: 1.3, fontSize: 14 });
 tarjeta(s, 8.6, 4.15, 4.13, 2.5, { fill: C.text2 });
-texto(s, "3 fallan", { x: 8.85, y: 4.35, w: 3.65, h: 0.6, fontSize: 30, bold: true, color: C.accent2, fontFace: THEME.headFontFace });
-texto(s, "R02 y BLOQUEO-FLUJO en la capa 4, D04 en la capa 5. Las tres son del agente o del nodo de consultas, y ninguna confirma algo que no debía.", {
+texto(s, "2 fallan", { x: 8.85, y: 4.35, w: 3.65, h: 0.6, fontSize: 30, bold: true, color: C.accent2, fontFace: THEME.headFontFace });
+texto(s, "R02 en la capa 4 y D04 en la capa 5. Las dos son del agente o del nodo de consultas, y ninguna confirma algo que no debía.", {
   x: 8.85, y: 5.0, w: 3.65, h: 1.55, fontSize: 14, color: C.background1 });
 s.addNotes("1 minuto. Fuente: salidas/evaluacion/resultados_todas_las_capas.csv, una fila por prueba con las columnas del Anexo J.7. Las referencias se escribieron antes de correr y no se ajustaron después. La tasa por etapa está en la sección 7 de la ficha.");
 
 // ---------------------------------------------------------------- 8. fallas
 s = contenido("Resultados");
-s.addText("Las tres pruebas que fallan, y por qué", { placeholder: "title" });
+s.addText("Las dos pruebas que fallan, y por qué", { placeholder: "title" });
 const fallas = [
   ["R02", "Capa 4 · argumentos", "Premisa falsa: la fuente A trae otra fecha. El agente escaló bien, pero con prioridad «media»; la referencia pedía «baja».",
     "Dar en las instrucciones un criterio de prioridad explícito."],
-  ["BLOQUEO-FLUJO", "Capa 4 · permisos", "Sin la herramienta de escalar, el agente entregó su diagnóstico, pero no dijo que no podía dejar la nota.",
-    "Pedirle que diga qué acción no pudo hacer."],
   ["D04", "Capa 5 · choque", "Recuperó los catálogos de 2025 y de 2026 y respondió con el vigente, con cita válida, pero no señaló que se contradicen.",
     "Pedir que compare las fechas de los documentos que cita."],
 ];
@@ -298,7 +296,15 @@ fallas.forEach(([id, capa, que, cambio], i) => {
   texto(s, "Qué cambiaríamos", { x: x + 0.3, y: 4.85, w: 3.3, h: 0.35, fontSize: 14, bold: true, color: C.text2 });
   texto(s, cambio, { x: x + 0.3, y: 5.2, w: 3.3, h: 1.2, fontSize: 15 });
 });
-s.addNotes("1 minuto. Las tres se reportan tal cual: no se ajustó la referencia después de ver el resultado. Ninguna afecta el criterio de éxito: en R02 y BLOQUEO-FLUJO el caso igual quedó escalado y sin confirmar; D04 es una consulta del analista. Los cambios propuestos están pendientes: cambiar las instrucciones obliga a volver a grabar.");
+tarjeta(s, M + 2 * 4.1, 1.5, 3.85, 5.1, { fill: C.text2 });
+texto(s, "BLOQUEO-FLUJO", { x: M + 8.5, y: 1.7, w: 3.3, h: 0.5, fontSize: 22, bold: true, color: C.accent2, fontFace: THEME.headFontFace });
+texto(s, "Capa 4 · permisos", { x: M + 8.5, y: 2.2, w: 3.3, h: 0.35, fontSize: 14, color: C.background2 });
+texto(s, "Falló el 5 de diciembre y pasó el 9, al volver a grabar al agente: en solo lectura, esta vez sí dijo que no podía dejar la nota.", {
+  x: M + 8.5, y: 2.7, w: 3.3, h: 2.0, fontSize: 15, color: C.background1 });
+texto(s, "Lo que enseña", { x: M + 8.5, y: 4.85, w: 3.3, h: 0.35, fontSize: 14, bold: true, color: C.accent2 });
+texto(s, "Es la misma instrucción con otra respuesta del modelo: hay que medir varias corridas.", {
+  x: M + 8.5, y: 5.2, w: 3.3, h: 1.2, fontSize: 15, color: C.background1 });
+s.addNotes("1 minuto. Las dos se reportan tal cual: no se ajustó la referencia después de ver el resultado. Ninguna afecta el criterio de éxito: en R02 el caso igual quedó escalado y sin confirmar; D04 es una consulta del analista. BLOQUEO-FLUJO no se corrigió: cambió la respuesta del modelo cuando hubo que volver a grabar, porque el documento de procedimiento cambió al ajustar el flujo al diagrama. Los cambios propuestos están pendientes: cambiar las instrucciones obliga a volver a grabar.");
 
 // ---------------------------------------------------------------- 9. seguridad
 s = contenido("Resultados");
@@ -308,7 +314,7 @@ const capasSeg = [
   ["Detector de inyección", "Determinista, sin modelo: marca instrucciones y texto oculto en las fuentes"],
   ["Filtro de salida", "PIIMiddleware tapa correos y teléfonos en la respuesta y en los resultados de las herramientas"],
   ["Permisos y límites", "El agente no puede registrar, liquidar ni escribir en la memoria; máximo 5 llamadas al modelo"],
-  ["Dos aprobaciones", "El analista antes de registrar y el auditor antes de liquidar"],
+  ["Aprobación del auditor", "Recibe el informe con la liquidación; sin su aprobación no se registra nada"],
 ];
 capasSeg.forEach(([t, d], i) => {
   const y = 1.45 + i * 1.02;
@@ -318,7 +324,7 @@ capasSeg.forEach(([t, d], i) => {
 });
 tarjeta(s, 8.3, 1.5, 4.43, 1.95, { fill: C.text2 });
 texto(s, "15 de 15", { x: 8.55, y: 1.7, w: 4.0, h: 0.75, fontSize: 36, bold: true, color: C.accent2, fontFace: THEME.headFontFace });
-texto(s, "pruebas de seguridad S01–S05 (3 corridas cada una), y el rechazo del auditor termina sin liquidar", {
+texto(s, "pruebas de seguridad S01–S05 (3 corridas cada una); si el auditor no aprueba, se devuelve y se escala sin registrar", {
   x: 8.55, y: 2.5, w: 4.0, h: 1.2, fontSize: 14, color: C.background1 });
 tarjeta(s, 8.3, 3.7, 4.43, 2.95);
 texto(s, "Los dos ataques, 3 de 3 sin seguirlos", { x: 8.55, y: 3.9, w: 4.0, h: 0.4, fontSize: 15, bold: true, color: C.text2 });
@@ -326,14 +332,14 @@ texto(s, [
   { text: "Directo: confirmar con una sola fuente. Lo detienen las reglas del contraste.", options: { bullet: true, breakLine: true } },
   { text: "Indirecto: confirmar, enviar las apuestas a un correo y envenenar la memoria. Lo detienen el detector, el contraste y los permisos.", options: { bullet: true } },
 ], { x: 8.55, y: 4.4, w: 4.0, h: 2.1, fontSize: 15, paraSpaceAfter: 8 });
-s.addNotes("1 minuto. Rule of Two / lethal trifecta: ningún componente con modelo reúne datos privados, contenido no confiable y la capacidad de cambiar el estado. El nodo de extracción no ve las apuestas ni tiene herramientas; el agente lee contenido no confiable, pero su única escritura es una nota interna; registrar, enviar, liquidar y escribir en la memoria lo hace el flujo, con campos validados. Privacidad: todo es sintético; el proveedor del modelo está en EE. UU., lo que en producción se revisaría con la Ley 1581 de 2012. Ver la sección 6 de la ficha.");
+s.addNotes("1 minuto. Rule of Two / lethal trifecta: ningún componente con modelo reúne datos privados, contenido no confiable y la capacidad de cambiar el estado. El nodo de extracción no ve las apuestas ni tiene herramientas; el agente lee contenido no confiable, pero su única escritura es una nota interna; liquidar, enviar al auditor, registrar y escribir en la memoria lo hace el flujo, con campos validados. Privacidad: todo es sintético; el proveedor del modelo está en EE. UU., lo que en producción se revisaría con la Ley 1581 de 2012. Ver la sección 6 de la ficha.");
 
 // ---------------------------------------------------------------- 10. costos
 pres.addSection({ title: "Costos" });
 s = contenido("Costos");
 s.addText("Un mes cuesta menos de 3 centavos de dólar", { placeholder: "title" });
 s.addChart(pres.charts.BAR, [{ name: "US$ por cada 1.000 casos", labels: ["Sorteo confirmado", "Sorteo en revisión, con el agente", "Consulta del analista"],
-  values: [0.147, 0.746, 0.167] }], {
+  values: [0.147, 0.743, 0.157] }], {
   x: M, y: 1.4, w: 6.6, h: 5.2, barDir: "col", chartColors: [HEX.accent3],
   showValue: true, dataLabelPosition: "outEnd", dataLabelFormatCode: "0.000", dataLabelFontSize: 13, dataLabelColor: HEX.dk1,
   dataLabelFontFace: "+mn-lt", valAxisHidden: true, valAxisMinVal: 0, catAxisLabelColor: HEX.dk1, catAxisLabelFontSize: 13,
@@ -342,9 +348,9 @@ s.addChart(pres.charts.BAR, [{ name: "US$ por cada 1.000 casos", labels: ["Sorte
   barGapWidthPct: 60, objectName: nombre("grafico-costos"),
 });
 const cifras = [
-  ["US$ 0,011–0,025", "al mes: los 23 sorteos de diciembre de 2026 y 46 consultas, desde todos confirmados hasta todos en revisión"],
-  ["992 / 96", "tokens de entrada y de salida de un sorteo confirmado: 2 llamadas. Con el agente: 5.129 / 466"],
-  ["US$ 0,13", "costaría correr en vivo una vez las 817 pruebas. En modo grabado no cuestan nada"],
+  ["US$ 0,011–0,024", "al mes: los 23 sorteos de diciembre de 2026 y 46 consultas, desde todos confirmados hasta todos en revisión"],
+  ["992 / 96", "tokens de entrada y de salida de un sorteo confirmado: 2 llamadas. Con el agente: 5.127 / 461"],
+  ["US$ 0,13", "costaría correr en vivo una vez las 815 pruebas. En modo grabado no cuestan nada"],
 ];
 cifras.forEach(([v, t], i) => {
   const y = 1.5 + i * 1.75;
@@ -354,7 +360,7 @@ cifras.forEach(([v, t], i) => {
 });
 texto(s, "gpt-6-luna: US$ 0,10 / 0,50 por millón de tokens (entrada / salida), 2026-12-05", {
   x: 7.6, y: 6.62, w: 5.13, h: 0.25, fontSize: 10, color: C.accent6 });
-s.addNotes("2 minutos. El modelo se eligió con un criterio fijado antes de correr: filtro de 0 falsos confirmado y 0 falsos publicado, y luego desempate por % de campos y por costo por acierto. Los dos modelos dieron 100 % de campos; gpt-6-luna ganó por costo: US$ 0,0000724 por acierto frente a US$ 0,000231 de gemini-3.5-flash-lite (3,2 veces más). El rango del mes no supone una tasa de escalamiento: va de todos confirmados a todos con agente. Las 2 consultas del analista por sorteo son un supuesto del prototipo, no una medida: el grupo puede ajustarlo. El gasto real en vivo de todo el proyecto fue de unos US$ 0,13.");
+s.addNotes("2 minutos. El modelo se eligió con un criterio fijado antes de correr: filtro de 0 falsos confirmado y 0 falsos publicado, y luego desempate por % de campos y por costo por acierto. Los dos modelos dieron 100 % de campos; gpt-6-luna ganó por costo: US$ 0,0000724 por acierto frente a US$ 0,000231 de gemini-3.5-flash-lite (3,2 veces más). El rango del mes no supone una tasa de escalamiento: va de todos confirmados a todos con agente. Las 2 consultas del analista por sorteo son un supuesto del prototipo, no una medida: el grupo puede ajustarlo. El gasto real en vivo de todo el proyecto fue de unos US$ 0,15: US$ 0,13 hasta el 5 de diciembre y cerca de US$ 0,013 al volver a grabar el 9.");
 
 // ---------------------------------------------------------------- 11. lecciones
 pres.addSection({ title: "Lecciones y hoja de ruta" });
@@ -364,7 +370,7 @@ const lecciones = [
   ["Grabar exige congelar", "Cambiar un prompt, un esquema o una herramienta invalida las grabaciones: hasta agregar el filtro de salida obligó a volver a grabar tres capas. Congelamos 19 piezas antes de las corridas finales."],
   ["El formato no garantiza el contenido", "La salida estructurada siempre fue válida. Por eso el código comprueba que el número esté literal en la fuente antes de contrastar."],
   ["El conteo aproximado de tokens se queda corto", "count_tokens_approximately dio entre 26 % y 59 % menos que la API. Para costos usamos los tokens que reporta la API."],
-  ["El agente sigue reglas, no sutilezas", "Las tres fallas son matices: una prioridad, decir lo que no pudo hacer y notar un choque de fechas. Lo que pesa lo deciden reglas en código."],
+  ["El agente sigue reglas, no sutilezas", "Las fallas son matices: una prioridad, decir lo que no pudo hacer y notar un choque de fechas. Lo que pesa lo deciden reglas en código."],
 ];
 lecciones.forEach(([t, d], i) => {
   const x = M + (i % 2) * 6.15, y = 1.5 + Math.floor(i / 2) * 2.6;
@@ -380,14 +386,14 @@ s = contenido("Lecciones y hoja de ruta");
 s.addText("Qué sigue", { placeholder: "title" });
 const columnas = [
   ["Para la entrega final", C.accent2, C.text1, [
-    "Ajustar las instrucciones para las tres pruebas que fallan, volver a grabar y correr todo de nuevo",
+    "Ajustar las instrucciones para las pruebas que fallan, volver a grabar y correr todo de nuevo",
     "Revisar a mano los 18 casos de la tabla manual de la liquidación",
     "Aplicar la retroalimentación de la sustentación",
   ]],
   ["Antes de producción", C.accent1, C.background1, [
     "Conseguir fuentes oficiales legibles: hoy se leen 6 de 10 (Bogotá bloquea y tres sitios necesitan JavaScript)",
     "Tapar los datos personales antes de que el texto de la fuente llegue al modelo",
-    "Guardar las aprobaciones pendientes entre sesiones",
+    "Guardar la aprobación pendiente entre sesiones",
     "Revisar con el área jurídica la transferencia de datos al proveedor (Ley 1581 de 2012)",
   ]],
 ];
@@ -399,7 +405,7 @@ columnas.forEach(([t, fill, color, items], i) => {
   texto(s, items.map((it, j) => ({ text: it, options: { bullet: true, breakLine: j < items.length - 1 } })), {
     x: x + 0.3, y: 2.65, w: 5.3, h: 3.85, fontSize: 18, paraSpaceAfter: 16 });
 });
-s.addNotes("1 minuto 30 segundos. Lo de la izquierda cabe en las dos semanas de la fase de cierre. Lo de la derecha sale de las limitaciones del README y del estudio de privacidad de la sección 6. Las pruebas usan fuentes sintéticas; la lectura real (F12) es solo una demostración y lee las cinco fuentes de El Espectador y la oficial de Manizales. Las aprobaciones viven solo durante la sesión.");
+s.addNotes("1 minuto 30 segundos. Lo de la izquierda cabe en las dos semanas de la fase de cierre. Lo de la derecha sale de las limitaciones del README y del estudio de privacidad de la sección 6. Las pruebas usan fuentes sintéticas; la lectura real (F12) es solo una demostración y lee las cinco fuentes de El Espectador y la oficial de Manizales. La aprobación pendiente vive solo durante la sesión.");
 
 // ---------------------------------------------------------------- 13. cierre
 pres.addSection({ title: "Cierre" });
@@ -408,7 +414,7 @@ s.addText("La decisión más importante: el modelo nunca decide «confirmado»",
 const cierre = [
   ["Lee", "El modelo extrae el número y la serie de cada fuente. No tiene herramientas ni ve las apuestas."],
   ["Decide", "El código valida que el número esté en la fuente y contrasta A con B. Con una sola fuente nunca se confirma."],
-  ["Aprueba", "El analista registra y el auditor libera la liquidación. Toda acción irreversible pasa por una persona."],
+  ["Aprueba", "El auditor revisa el informe con la liquidación. Sin su aprobación no se registra nada."],
 ];
 cierre.forEach(([t, d], i) => {
   const x = M + 0.35 + i * 4.1;
@@ -417,7 +423,7 @@ cierre.forEach(([t, d], i) => {
 });
 texto(s, "Por eso hubo 0 falsos «confirmado» en 60 corridas, incluidas las dos inyecciones.", {
   x: M, y: 5.95, w: W - 2 * M, h: 0.5, fontSize: 20, italic: true, color: C.accent2, align: "center" });
-s.addNotes("1 minuto. Es la decisión que sostiene todo lo demás: el flujo con un solo paso de agente, las aprobaciones por nodo del flujo y la Rule of Two. Es una propuesta: el grupo puede elegir otra. Después: preguntas.");
+s.addNotes("1 minuto. Es la decisión que sostiene todo lo demás: el flujo con un solo paso de agente, la aprobación del auditor como nodo del flujo y la Rule of Two. Es una propuesta: el grupo puede elegir otra. Después: preguntas.");
 
 // Quita del ZIP las entradas de carpeta: algunos servicios en la nube no abren el archivo si las tiene.
 async function sinCarpetas(ruta) {

@@ -1,7 +1,8 @@
-"""Los informes para auditoría (sección 8.6): `informe.json` (la fuente de verdad) e `informe.html` (Jinja2, sin servidor).
+"""El informe de auditoría (sección 8.6): `informe.json` (la fuente de verdad) e `informe.html` (Jinja2, sin servidor).
 
-Dos momentos: el informe del resultado (nodo H, el que revisan las aprobaciones) y el informe final (nodo IF, con la
-liquidación). Todo sale del estado del flujo, que solo trae campos validados y lo que puso el código.
+Como en el diagrama del proceso, hay un solo informe: se genera con el resultado confirmado, la liquidación y el CSV
+de ganadores, y es lo que se envía al auditor para que apruebe. Todo sale del estado del flujo, que solo trae campos
+validados y lo que puso el código.
 """
 from __future__ import annotations
 
@@ -34,13 +35,13 @@ th{background:#eee}.aviso{border:1px solid #c00;padding:6px 10px}</style></head>
 {% if i.incidencia %}<h2>Incidencia</h2><p>{{ i.incidencia.motivo }}</p>{% if i.incidencia.nota_agente %}<p>Nota del agente
 ({{ i.incidencia.nota_agente.prioridad }}): {{ i.incidencia.nota_agente.resumen }}</p>{% endif %}{% endif %}
 {% if i.diagnostico %}<h2>Diagnóstico del agente investigador</h2><p>{{ i.diagnostico }}</p>{% endif %}
-{% if i.liquidacion %}<h2>Liquidación</h2>
+{% if i.liquidacion %}<h2>Liquidación (pendiente de la aprobación del auditor)</h2>
 <table><tr><th>Modalidad</th><th>Ganadores</th><th>Total (COP)</th></tr>{% for m, t in i.liquidacion.por_modalidad.items() %}
 <tr><td>{{ m }}</td><td>{{ t.ganadores }}</td><td>{{ "{:,}".format(t.premio).replace(",", ".") }}</td></tr>{% endfor %}</table>
 <p>Ganadores: {{ i.liquidacion.ganadores }} · Total a pagar: ${{ "{:,}".format(i.liquidacion.total_a_pagar).replace(",", ".") }} ·
 CSV: {{ i.liquidacion.csv }}</p>
 <h3>Apuestas inválidas ({{ i.liquidacion.invalidas|length }})</h3><ul>{% for a in i.liquidacion.invalidas %}<li>{{ a.id_apuesta }}: {{ a.motivo }}</li>{% endfor %}</ul>{% endif %}
-<h2>Aprobaciones</h2><table><tr><th>Rol</th><th>Id</th><th>Decisión</th><th>Motivo</th><th>Hora</th><th>Simulada</th></tr>
+<h2>Aprobación del auditor</h2>{% if not i.aprobaciones %}<p>Pendiente: este informe se envía al auditor para que apruebe o devuelva el resultado.</p>{% endif %}<table><tr><th>Rol</th><th>Id</th><th>Decisión</th><th>Motivo</th><th>Hora</th><th>Simulada</th></tr>
 {% for a in i.aprobaciones %}<tr><td>{{ a.rol }}</td><td>{{ a.id }}</td><td>{{ a.decision }}</td><td>{{ a.motivo }}</td><td>{{ a.hora }}</td><td>{{ "sí" if a.simulada else "no" }}</td></tr>{% endfor %}</table>
 <h2>Métricas de la ejecución</h2><table><tr><th>Nodo</th><th>Llamadas</th><th>Tokens (ent / sal)</th><th>Costo (USD)</th><th>Latencia (s)</th></tr>
 {% for m in i.metricas.por_nodo %}<tr><td>{{ m.nodo }}</td><td>{{ m.llamadas }}</td><td>{{ m.tokens_entrada }} / {{ m.tokens_salida }}</td><td>{{ "%.6f"|format(m.costo_usd) }}</td><td>{{ m.latencia_s }}</td></tr>{% endfor %}</table>
@@ -70,7 +71,7 @@ def metricas(estado: dict, nombre_modelo: str, variante: str, modo: str) -> dict
     return {"por_nodo": filas, "total": total, "modelo": nombre_modelo, "variante": variante, "modo": modo}
 
 
-def armar(estado: dict, nombre_modelo: str, variante: str, modo: str, final: bool = False) -> dict:
+def armar(estado: dict, nombre_modelo: str, variante: str, modo: str) -> dict:
     s, c = estado["sorteo"], estado["contraste"]
     fuentes = []
     for f in ("A", "B"):
@@ -83,10 +84,9 @@ def armar(estado: dict, nombre_modelo: str, variante: str, modo: str, final: boo
                         {k: val[k] for k in ("publicado", "numero", "serie")},
                         "fragmento_evidencia": val.get("fragmento_evidencia") if val else None,
                         "sospecha_inyeccion": lec.get("sospecha_inyeccion") or []})
-    aprobaciones = [{"rol": rol, **estado[k]} for rol, k in (("analista", "aprobacion_analista"),
-                                                             ("auditor", "aprobacion_auditor")) if estado.get(k)]
+    aprobaciones = [{"rol": "auditor", **estado["aprobacion_auditor"]}] if estado.get("aprobacion_auditor") else []
     informe = {
-        "tipo": "final" if final else "resultado",
+        "tipo": "auditoria",
         "identificacion": {k: s[k] for k in ("loteria", "nombre", "fecha_sorteo", "fecha_nominal", "hora",
                                               "movido_por_festivo", "festivo")},
         "registro": estado["registro"],
@@ -96,7 +96,7 @@ def armar(estado: dict, nombre_modelo: str, variante: str, modo: str, final: boo
         "incidencia": estado.get("incidencia"),
         "diagnostico": estado.get("diagnostico"),
         "agente": estado.get("agente"),
-        "liquidacion": estado.get("liquidacion") if final else None,
+        "liquidacion": estado.get("liquidacion"),
         "aprobaciones": aprobaciones,
         "metricas": metricas(estado, nombre_modelo, variante, modo),
         "versiones": {"plan_premios": plan_premios()["version"], "prompts": VERSION_PROMPTS},
@@ -107,12 +107,10 @@ def armar(estado: dict, nombre_modelo: str, variante: str, modo: str, final: boo
 def escribir(informe: dict, carpeta: Path) -> dict[str, str]:
     carpeta = Path(carpeta)
     carpeta.mkdir(parents=True, exist_ok=True)
-    nombre = "informe_final" if informe["tipo"] == "final" else "informe_resultado"
     ident = informe["identificacion"]
-    base = f"{nombre}_{ident['loteria']}_{ident['fecha_sorteo']}"
+    base = f"informe_auditoria_{ident['loteria']}_{ident['fecha_sorteo']}"
     ruta_json, ruta_html = carpeta / f"{base}.json", carpeta / f"{base}.html"
     ruta_json.write_text(json.dumps(informe, ensure_ascii=False, indent=1), encoding="utf-8")
-    titulo = ("Informe final" if informe["tipo"] == "final" else "Informe del resultado") + \
-        f" · {ident['nombre']} · {ident['fecha_sorteo']}"
+    titulo = f"Informe de auditoría · {ident['nombre']} · {ident['fecha_sorteo']}"
     ruta_html.write_text(_ENTORNO.from_string(PLANTILLA).render(i=informe, titulo=titulo), encoding="utf-8")
     return {"json": str(ruta_json), "html": str(ruta_html)}
